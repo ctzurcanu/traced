@@ -1,0 +1,44 @@
+number: '15.1'
+title: The covenant sworn over cut animals
+status: draft
+ref: Genesis 15:7-21
+elsewhere:
+- ref: Jeremiah 34:18-20
+  says: Those who passed between the parts of the calf and broke the covenant will become like it.
+summary: A promise is sealed by killing or cutting up animals, so that the breaker may share their fate.
+parts:
+- animals killed or cut in two
+- a promise or grant of land
+- a curse, spoken or acted, on the one who breaks it
+hebrew: Abram lays out halved animals; a smoking oven and a torch pass between the pieces, and the land is promised.
+greek: 'In 15:11 Abram “sat with” the birds of prey instead of driving them off: the translator read the Hebrew verb differently.'
+variants:
+- text: abban-deed
+  where: the oath
+  says: King Abba-El grants a city and cuts the neck of a lamb as he swears.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-covenant
+    backs: tie
+    says: Covenants were often sealed by severing an animal; Genesis 15 is compared with the deed of Abba-El.
+- text: sefire
+  where: stele I A
+  says: As this calf is cut in two, so may the king who breaks the treaty be cut.
+  tie: shared
+  sure: high
+  sources:
+  - id: quick
+    backs: tie
+    says: The Sefire treaties have curses in which what is done to an object will happen to the partner; Jeremiah 34 likens covenant-breakers to a calf cut in two.
+- text: esarhaddon-treaty
+  where: lines 547–554
+  says: As young sheep are cut open, so may the entrails of the oath-breaker’s children roll at their feet.
+  tie: shared
+  sure: medium
+  sources: []
+origin: A real legal custom of Syria and Mesopotamia. In Genesis it is God, not the weaker party, who takes the oath upon himself.
+sources: []
+literature: []
+related:
+- '15.2'

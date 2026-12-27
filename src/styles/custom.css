@@ -1,0 +1,103 @@
+/* ✡ ✝ ☪ look the same on every device: three characters cut from Noto Sans Symbols (SIL Open Font License). */
+@font-face {
+	font-family: 'Scripture Symbols';
+	src: url('../assets/fonts/scripture-symbols.woff') format('woff');
+	font-display: swap;
+	unicode-range: U+2721, U+271D, U+262A;
+}
+/* Roboto Condensed wherever it has the glyphs (Latin, Greek); Hebrew falls back to the system font. */
+:root {
+	--sl-font: 'Scripture Symbols', 'Roboto Condensed';
+	/* Narrow sidebar (2/3 of Starlight's default). */
+	--sl-sidebar-width: 12.5rem;
+	--sl-sidebar-pad-x: 0.5rem;
+	/* Header at 2/3 of Starlight's height (3.5rem, 4rem on wider screens). */
+	--sl-nav-height: 2.33rem;
+	--sl-nav-pad-y: 0.4rem;
+}
+@media (min-width: 50em) {
+	:root {
+		--sl-nav-height: 2.66rem;
+	}
+}
+
+/* The (hidden) page title still had its own padded panel: drop it. */
+.content-panel:has(> .sl-container > h1.sr-only) {
+	padding: 0 !important;
+	border: 0 !important;
+}
+/* Sidebar: no gap above the first tree. */
+.sidebar-content {
+	padding-top: 0.5rem !important;
+}
+
+/* Formulas: a wide one scrolls sideways inside its column. */
+.katex-display {
+	overflow: auto hidden;
+	padding-block: 0.4em;
+}
+
+/* Diagrams: drawn in both themes, shown in the page's own. In a narrow column a diagram shrinks to 70%, then scrolls sideways. */
+.diagram {
+	--mermaid-fontFamily: var(--sl-font);
+	margin-block: 1em;
+	overflow: auto hidden;
+}
+.diagram svg {
+	display: block;
+	width: max(100%, 0.7 * var(--diagram-width));
+	margin-inline: auto;
+}
+.diagram-dark,
+[data-theme='dark'] .diagram-light {
+	display: none;
+}
+[data-theme='dark'] .diagram-dark {
+	display: block;
+}
+.diagram-error {
+	color: #cc0000;
+	white-space: pre-wrap;
+}
+
+/* The index of ideas. */
+.idea-index {
+	display: table !important;
+	width: 100%;
+}
+.idea-index td.part {
+	padding-inline-start: 1.5rem;
+}
+.sure::before {
+	content: '';
+	display: inline-block;
+	width: 0.6em;
+	height: 0.6em;
+	margin-inline-end: 0.4em;
+	border-radius: 50%;
+	background: var(--dot, transparent);
+	border: 1px solid var(--dot, var(--sl-color-gray-4));
+}
+.sure-high {
+	--dot: #2f9e44;
+}
+.sure-medium {
+	--dot: #f08c00;
+}
+.sure-low {
+	--dot: #e03131;
+}
+.sure-similar {
+	--dot: #868e96;
+}
+@media (min-width: 72rem) {
+	.idea-index {
+		width: calc(100% + 12rem) !important;
+		margin-inline: -6rem !important;
+		max-width: none;
+	}
+}
+.idea-index td:not(:nth-child(2), :nth-child(4)),
+.sure {
+	white-space: nowrap;
+}

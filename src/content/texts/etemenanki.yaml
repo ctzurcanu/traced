@@ -1,0 +1,17 @@
+title: Building inscriptions of Etemenanki
+tradition: Babylonian
+language: Akkadian
+start: -625
+end: -562
+when: c. 610–562 BC
+disputed: false
+place:
+  name: Babylon
+  lat: 32.536
+  lon: 44.421
+  note: the temple tower itself
+about: Nabopolassar and Nebuchadnezzar II describe rebuilding Babylon’s tower to rival the heavens.
+edition:
+  label: 'A. R. George, “The Tower of Babel: Archaeology, History and Cuneiform Texts” (2005)'
+  url: https://en.wikipedia.org/wiki/Etemenanki
+  reproduced: false

@@ -1,0 +1,62 @@
+number: '6.1'
+title: The decision to destroy humankind
+status: draft
+ref: Genesis 6:5-8, 11-13
+summary: The god or gods who made humans decide to wipe them out.
+parts:
+- humans increase
+- something about them offends
+- a decision to destroy, with one exception
+hebrew: God sees human evil, regrets having made humans, and decides to end all life.
+greek: 'God does not “regret”: he “considered” that he had made humankind.'
+variants:
+- text: atrahasis
+  where: Tablets I–II
+  says: Human noise robs Enlil of sleep. He sends plague and famine, then the flood.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-atrahasis
+    backs: telling
+    says: Human noise disturbs the gods; Enlil sends plague and then the flood.
+- text: sumerian-flood
+  where: column IV
+  says: The flood is “the word of the assembly” of the gods, commanded by An and Enlil.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-eridu
+    backs: telling
+    says: Enlil, kept awake by human noise, decides on a flood.
+- text: gilgamesh-xi
+  where: Tablet XI, 171–194
+  says: Enlil caused the flood; the other gods reproach him for destroying the innocent with the guilty.
+  tie: shared
+  sure: high
+  excerpt: |-
+    How couldst thou, not accepting counsel, make a cyclone?
+    He who is sinful, on him lay his sin,
+    He who transgresseth, on him lay his transgression.
+    But be merciful that [everything] be not destroyed; be long-suffering that [man be not blotted out].
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Sets the decision of the great gods beside “I have determined to make an end of all flesh”.
+links:
+- from: atrahasis
+  to: gilgamesh-xi
+  tie: borrowed
+  sure: high
+  note: Tablet XI adapts the Atrahasis flood and leaves out the reason for it.
+origin: The plot is Mesopotamian. Genesis changes the reason from noise to violence and joins the destroyer and the rescuer in one God.
+literature:
+- lambert-millard
+- moran
+- day
+related:
+- '2.4'
+- '6.2'
+- '6.6'
+motifs:
+- id: A1018
+  name: Flood as punishment

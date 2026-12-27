@@ -1,0 +1,28 @@
+number: '17.5'
+title: The trees choose a king
+status: draft
+ref: Judges 9:7-15
+elsewhere:
+- ref: 2 Kings 14:8-10
+  says: The thistle asks for the cedar’s daughter.
+- ref: Ezekiel 17:1-24
+  says: Eagles, cedar and vine as a riddle.
+summary: Plants talk and quarrel to show something about people.
+parts:
+- speaking trees
+- each names its own worth
+- the worthless one accepts
+hebrew: Olive, fig and vine decline to reign; the thornbush accepts.
+greek: The same fable.
+variants:
+- text: ahiqar
+  where: sayings
+  says: The bramble and the pomegranate argue over which is of more use.
+  tie: shared
+  sure: high
+  sources: []
+origin: Disputes between trees were a loved form in Sumer and Babylon (tamarisk against palm). The fable here turns it against kings.
+sources: []
+literature: []
+related:
+- '19.3'

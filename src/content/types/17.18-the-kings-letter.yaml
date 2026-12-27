@@ -1,0 +1,11 @@
+number: '17.18'
+title: The king’s letter
+status: draft
+ref: Ezra 1:1-6
+summary: A royal decree is quoted word for word, to destroy a people or to save it.
+variants:
+- text: cyrus-cylinder
+  where: lines 28–36
+  says: The king announces what he has done for the temples of the conquered.
+  tie: shared
+  sure: high

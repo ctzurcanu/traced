@@ -1,0 +1,54 @@
+number: '1.1.1'
+title: The waters before the world
+status: draft
+ref: Genesis 1:2
+summary: Before creation there is only dark, deep water.
+parts:
+- water without limits
+- darkness
+- a god or divine wind above it
+hebrew: The deep (tehom) lies in darkness while God’s wind or spirit moves over it. The deep is not a goddess and does not fight.
+greek: Tehom becomes “abyss” (abyssos), a word with no link to the name Tiamat.
+variants:
+- text: enuma-elish
+  where: Tablet I, 3–5
+  says: The first beings are two waters, Apsu and Tiamat, mingled together.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    Apsu, the oldest of beings, their progenitor,
+    Mummu Tiâmat, who bare each and all of them--
+    Their waters were merged into a single mass.
+  sources:
+  - id: yale-3
+    backs: tie
+    says: The Hebrew word for the deep, tehom, is “exactly the same word as Tiamat”.
+  - id: wp-enuma
+    backs: telling
+    says: The waters of Apsu and Tiamat mix as one body before the gods form.
+- text: bilingual-creation
+  where: line 10
+  says: “All the lands were sea.”
+  tie: shared
+  sure: medium
+  excerpt: All the lands were sea
+  sources: []
+- text: baal-cycle
+  where: KTU 1.2
+  says: Baal defeats Prince Sea. Other biblical poems remember such a fight; Genesis 1 does not.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Baal defeats Yam, the sea.
+origin: The picture is shared. The words tehom and Tiamat are related, but most scholars now derive both from an older common word rather than one from the other.
+literature:
+- tsumura
+- lambert-myths
+- day
+related:
+- '1.3'
+motifs:
+- id: A810
+  name: Primeval water

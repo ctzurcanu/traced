@@ -1,0 +1,29 @@
+number: '2.4.1'
+title: Animals as companions, but not enough
+status: draft
+ref: Genesis 2:18-20
+summary: The first human lives among the animals before finding a human partner.
+parts:
+- a man alone
+- animals around him
+- no true match among them
+hebrew: God brings the animals to the man, who names them but finds no partner.
+greek: Follows the Hebrew closely.
+variants:
+- text: gilgamesh-ob
+  where: Pennsylvania tablet
+  says: Enkidu lives and eats with the animals until a woman brings him to human life.
+  tie: similar
+  sure: medium
+  sources:
+  - id: kynes
+    backs: tie
+    says: Enkidu is made to match Gilgamesh “as Eve was for Adam”; the helper is set against the animals.
+origin: The similarity is one of theme. Naming the animals has no known earlier parallel.
+literature:
+- bailey
+- westermann
+related:
+- '2.1.1'
+- '3.4'
+motifs: []

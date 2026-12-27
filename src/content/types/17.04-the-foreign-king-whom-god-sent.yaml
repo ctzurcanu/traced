@@ -1,0 +1,40 @@
+number: '17.4'
+title: The foreign king whom God sent
+status: draft
+ref: Isaiah 44:24-45:7
+elsewhere:
+- ref: Ezra 1:1-11
+  says: The decree of Cyrus.
+- ref: 2 Chronicles 36:22-23
+  says: The last words of the Hebrew Bible in the Jewish order.
+- ref: 1 Esdras 2:1-15
+  says: The decree again.
+- ref: Jeremiah 27:1-11
+  says: Nebuchadnezzar, “my servant”.
+summary: A conqueror from abroad is the chosen tool of the local god, who takes his hand and opens the city for him.
+parts:
+- a god angry with his land’s king
+- a search for a just ruler
+- the hand taken, the name called
+- gates open without battle
+- exiles and gods go home
+hebrew: Cyrus is the Lord’s “anointed”, though he does not know him.
+greek: “To my anointed Cyrus” (christos).
+variants:
+- text: cyrus-cylinder
+  where: lines 9–22, 30–34
+  says: Marduk looked for a just king, took Cyrus by the hand, called his name, and let him enter Babylon without battle.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-cyrus
+    backs: telling
+    says: Marduk sought a righteous king and “took the hand of Cyrus”.
+origin: Two temples explain the same event of 539 BC in almost the same phrases, each for its own god. Both draw on the court language of Babylon.
+sources:
+- id: wp-cyrus
+  backs: tie
+  says: Some scholars link the Cylinder with the edict in Ezra; it never names Jews or Jerusalem.
+literature: []
+related:
+- '17.2'

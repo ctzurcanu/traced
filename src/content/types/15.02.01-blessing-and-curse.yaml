@@ -1,0 +1,15 @@
+number: '15.2.1'
+title: Blessing and curse
+status: draft
+summary: Whoever keeps the terms will prosper; whoever breaks them will lose everything.
+variants:
+- text: esarhaddon-treaty
+  where: sections 39–56
+  says: Skin disease, blindness, hunger, exile and dead bodies for the birds await whoever breaks the oath.
+  tie: shared
+  sure: high
+- text: hammurabi
+  where: epilogue
+  says: Blessing for the king who keeps the laws, and a long curse by all the gods on the one who changes them.
+  tie: shared
+  sure: high

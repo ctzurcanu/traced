@@ -1,0 +1,66 @@
+number: '6.5'
+title: The sacrifice after the flood
+status: draft
+ref: Genesis 8:13-21
+summary: The survivor leaves the boat and offers a sacrifice, and the god smells it.
+parts:
+- leaving the boat
+- an altar or offering
+- the pleasing smell
+hebrew: Noah builds an altar, and the LORD smells the pleasing aroma.
+greek: 'Follows the Hebrew: “a smell of fragrance”.'
+variants:
+- text: atrahasis
+  where: Tablet III
+  says: The hungry gods smell the offering and gather like flies.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-atrahasis
+    backs: telling
+    says: The starving gods swarm around the offering like flies.
+- text: sumerian-flood
+  where: column V
+  says: Ziusudra offers an ox and a sheep to the sun god.
+  tie: shared
+  sure: high
+  excerpt: |-
+    Ziusudu, the king,
+    Bows himself down before the Sun-god;
+    The king sacrifices an ox, a sheep he slaughters(?).
+  sources:
+  - id: wp-eridu
+    backs: telling
+    says: Ziusudra sacrifices an ox and a sheep.
+- text: gilgamesh-xi
+  where: Tablet XI, 156–162
+  says: The gods smell the sweet savour and crowd around like flies.
+  tie: shared
+  sure: high
+  excerpt: |-
+    Then I brought out everything to the four winds and offered up a sacrifice;
+    I poured out a libation on the peak of the mountain.
+    Seven by seven I set out the vessels,
+    Under them I piled reeds, cedarwood and myrtle (?).
+    The gods smelt the savour,
+    The gods smelt the sweet savour.
+    The gods gathered together like flies over him that sacrificed.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: The gods smelled the savour; YHWH smelled the odour.
+links:
+- from: atrahasis
+  to: gilgamesh-xi
+  tie: borrowed
+  sure: high
+  note: The image of the gods gathering like flies is taken over.
+origin: A god smelling the offering at the same point in the story is one of the closest matches between Genesis and the Mesopotamian accounts. The hungry gods are gone.
+literature:
+- lambert-millard
+- george
+- westermann
+related:
+- '6.4.1'
+- '6.6'
+motifs: []

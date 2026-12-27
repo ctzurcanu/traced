@@ -1,0 +1,35 @@
+number: '2.4'
+title: Living things given to humans
+status: draft
+ref: Genesis 1:26-30; 9:1-3
+summary: The creator puts animals and plants at human disposal.
+parts:
+- rule over the animals
+- plants given as food
+- later, meat allowed as well
+hebrew: Humans are to fill the earth and rule the animals. Food is plants at first; meat is allowed after the flood.
+greek: Follows the Hebrew closely.
+variants:
+- text: merikare
+  where: closing hymn
+  says: The god made plants, cattle, birds and fish to feed human beings.
+  tie: similar
+  sure: medium
+  sources: []
+- text: atrahasis
+  where: Tablet I and Tablet III
+  says: 'The opposite: human increase disturbs the gods, who finally limit it.'
+  tie: similar
+  sure: medium
+  sources:
+  - id: yale-3
+    backs: tie
+    says: 'Genesis 1 turns round the view that humans exist to serve the gods: “almost like a polemical inversion”.'
+origin: “Be fruitful and multiply” is often read as a deliberate answer to Atrahasis, where human increase is the problem.
+literature:
+- moran
+- day
+related:
+- '2.2'
+- '6.1'
+motifs: []

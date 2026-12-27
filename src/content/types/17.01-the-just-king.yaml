@@ -1,0 +1,45 @@
+number: '17.1'
+title: The just king
+status: draft
+ref: Psalms 72:1-20
+elsewhere:
+- ref: Isaiah 11:1-5
+  says: The branch of Jesse judges the poor with righteousness.
+- ref: Jeremiah 22:13-19
+  says: '“He defended the cause of the poor: is this not to know Me?”'
+- ref: Proverbs 31:1-9
+  says: A king’s mother teaches him.
+- ref: Wisdom 6:1-11
+  says: Rulers will be judged harder.
+summary: A king is there to give justice to the poor; then even the fields prosper.
+parts:
+- help for the needy
+- peace from sea to sea
+- rain and grain
+- long life for the king
+hebrew: “May he vindicate the afflicted among the people.”
+greek: The same; “before the sun his name remains”.
+variants:
+- text: hammurabi
+  where: prologue and epilogue
+  says: To make justice shine in the land; under him people lay down in green pastures.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-hammurabi
+    backs: telling
+    says: He was to rule “to prevent the strong from oppressing the weak”.
+- text: ur-nammu
+  where: prologue
+  says: He set the poor man free from the rich.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ur-nammu
+    backs: telling
+    says: The orphan was not handed to the rich man, nor the widow to the powerful.
+origin: The oldest and most widespread royal ideal of the Near East.
+sources: []
+literature: []
+related:
+- '15.6'

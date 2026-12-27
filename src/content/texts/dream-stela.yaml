@@ -1,0 +1,17 @@
+title: Dream Stela of Thutmose IV
+tradition: Egyptian
+language: Egyptian
+start: -1401
+end: -1390
+when: c. 1401 BC
+disputed: true
+place:
+  name: Giza
+  lat: 29.975
+  lon: 31.138
+  note: stands between the paws of the Sphinx
+about: A prince sleeps by the Sphinx and is promised the throne.
+edition:
+  label: Wikipedia, “Dream Stele”
+  url: https://en.wikipedia.org/wiki/Dream_Stele
+  reproduced: false

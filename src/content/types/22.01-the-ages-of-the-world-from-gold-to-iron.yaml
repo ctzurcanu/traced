@@ -1,0 +1,33 @@
+number: '22.1'
+title: The ages of the world, from gold to iron
+status: draft
+ref: Daniel 2:31-45
+elsewhere:
+- ref: Daniel 7:1-28
+  says: Four beasts from the sea.
+- ref: Tobit 14:3-7
+  says: What must happen, time after time, until the house is built.
+summary: History is a series of ages or empires, each worse than the last, and then something new.
+parts:
+- four ages or kingdoms
+- metals
+- decline
+- an end set by God
+hebrew: A statue of gold, silver, bronze, iron and clay is broken by a stone that becomes a mountain.
+greek: The same (Theodotion).
+variants:
+- text: works-days
+  where: 109–201
+  says: Races of gold, silver, bronze, heroes and iron.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-daniel2
+    backs: tie
+    says: Four world empires come from Greek theories of history, the four metals from Persian writings; Hesiod and the Bahman Yasht are named as parallels.
+origin: Greek and Persian thought meet here. The Persian text, a dream of a tree with four branches of metal, is known only from late copies.
+sources: []
+literature: []
+related:
+- '10.2'
+- '1.6'

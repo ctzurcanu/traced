@@ -1,0 +1,40 @@
+number: '3.4'
+title: Clothing marks the change to human life
+status: draft
+ref: Genesis 2:25; 3:7, 21
+summary: A naked being gains understanding and is clothed.
+parts:
+- naked and unaware
+- a woman’s part in the change
+- new understanding, then clothing
+hebrew: The couple are naked without shame. After eating they know it, and God makes them clothes of skin.
+greek: Follows the Hebrew closely.
+variants:
+- text: gilgamesh-ob
+  where: Pennsylvania tablet
+  says: After six days and seven nights with Enkidu, the woman tells him he is like a god and shares her clothing with him.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    She stripped off a garment,
+    Clothed him with one.
+    Another garment
+    She kept on herself.
+    …
+    He put on a garment,
+    He was like a man.
+  sources:
+  - id: vdtoorn
+    backs: tie
+    says: Shamhat clothes Enkidu; his change is compared with that of Adam and Eve.
+  - id: wp-gilgamesh
+    backs: tie
+    says: Scholars compare Enkidu and Shamhat with Adam and Eve.
+origin: The sequence of woman, knowledge, “like a god” and clothing is close. Whether Genesis knew the epic is debated.
+literature:
+- bailey
+- george
+related:
+- '2.4.1'
+- '3.2.1'
+motifs: []

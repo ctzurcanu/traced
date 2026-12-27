@@ -1,0 +1,17 @@
+title: Iliad
+tradition: Greek
+language: Greek
+start: -760
+end: -650
+when: 8th or early 7th century BC
+disputed: true
+place:
+  name: Ionia
+  lat: 38.42
+  lon: 27.14
+  note: the traditional region of Homer (shown at Smyrna)
+about: The poem of the war at Troy.
+edition:
+  label: Wikipedia, “Goliath”
+  url: https://en.wikipedia.org/wiki/Goliath
+  reproduced: false

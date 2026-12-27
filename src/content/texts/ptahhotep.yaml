@@ -1,0 +1,17 @@
+title: Maxims of Ptahhotep
+tradition: Egyptian
+language: Egyptian
+start: -1990
+end: -1800
+when: probably Middle Kingdom, set c. 2400 BC
+disputed: true
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.25
+  note: setting of the work
+about: An old vizier teaches his son.
+edition:
+  label: Wikipedia, “The Maxims of Ptahhotep”
+  url: https://en.wikipedia.org/wiki/The_Maxims_of_Ptahhotep
+  reproduced: false

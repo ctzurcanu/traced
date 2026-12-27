@@ -1,0 +1,17 @@
+title: Sumerian flood story (Eridu Genesis)
+tradition: Sumerian
+language: Sumerian
+start: -1650
+end: -1550
+when: tablet c. 1600 BC
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: find place of the main tablet
+about: 'One broken tablet: the making of humans, the first cities, and the flood that King Ziusudra survives.'
+edition:
+  label: L. W. King, Legends of Babylon and Egypt in Relation to Hebrew Tradition (1918), public domain
+  url: https://github.com/GITenberg/Legends-of-Babylon-and-Egypt-in-Relation-to-Hebrew-Tradition_2030
+  reproduced: true

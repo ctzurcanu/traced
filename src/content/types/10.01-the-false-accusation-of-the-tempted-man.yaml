@@ -1,0 +1,43 @@
+number: '10.1'
+title: The false accusation of the tempted man
+status: draft
+ref: Genesis 39:1-20
+elsewhere:
+- ref: Susanna 1:19-41
+  says: 'Turned around: two elders want a married woman, she refuses, and they accuse her.'
+- ref: Wisdom 10:13-14
+  says: Wisdom did not leave the righteous man who was sold.
+summary: A married woman of rank wants a younger man; he refuses, and she accuses him of the very thing.
+parts:
+- a trusted young man
+- the wife’s offer
+- refusal
+- false accusation
+- punishment without fault
+hebrew: Potiphar’s wife seizes Joseph’s garment and shows it as proof; he is imprisoned.
+greek: The same story.
+variants:
+- text: two-brothers
+  where: Papyrus d’Orbiney
+  says: The wife of Bata’s elder brother accuses him after he refuses her; he must flee.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-two-brothers
+    backs: tie
+    says: The story of Joseph and Potiphar’s wife has the same pattern.
+- text: iliad
+  where: 6.155–195
+  says: The wife of Proetus accuses Bellerophon, who is sent away to be killed.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-bellerophon
+    backs: tie
+    says: The plot is compared with Joseph and Potiphar’s wife.
+origin: The Egyptian tale is older and set in the same country as the Joseph story, so it is often named as its model; the motif is also common in folktales.
+sources: []
+literature: []
+related:
+- '10.3'
+- '10.2'

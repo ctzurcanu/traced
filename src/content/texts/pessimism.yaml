@@ -1,0 +1,17 @@
+title: Dialogue of Pessimism
+tradition: Babylonian
+language: Akkadian
+start: -1000
+end: -700
+when: soon after 1000 BC
+disputed: true
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: region of the work
+about: A slave finds reasons for and against everything his master wants to do.
+edition:
+  label: Wikipedia, “Dialogue of Pessimism”
+  url: https://en.wikipedia.org/wiki/Dialogue_of_Pessimism
+  reproduced: false

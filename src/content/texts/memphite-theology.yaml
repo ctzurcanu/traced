@@ -1,0 +1,17 @@
+title: Memphite Theology (Shabaka Stone)
+tradition: Egyptian
+language: Egyptian
+start: -722
+end: -700
+when: stone c. 710 BC; the text is not older than c. 1300 BC
+disputed: true
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.255
+  note: the temple of Ptah
+about: The god Ptah creates by what his heart plans and his tongue commands.
+edition:
+  label: M. Lichtheim, Ancient Egyptian Literature I (1973)
+  url: https://en.wikipedia.org/wiki/Shabaka_Stone
+  reproduced: false

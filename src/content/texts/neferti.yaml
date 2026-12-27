@@ -1,0 +1,17 @@
+title: Prophecy of Neferti
+tradition: Egyptian
+language: Egyptian
+start: -1980
+end: -1900
+when: early Twelfth Dynasty
+disputed: false
+place:
+  name: Lisht
+  lat: 29.57
+  lon: 31.23
+  note: the capital of the time; the place of writing is not known
+about: A sage foretells chaos and the king who will end it.
+edition:
+  label: Wikipedia, “Prophecy of Neferti”
+  url: https://en.wikipedia.org/wiki/Prophecy_of_Neferti
+  reproduced: false

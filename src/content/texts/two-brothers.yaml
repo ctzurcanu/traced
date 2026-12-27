@@ -1,0 +1,17 @@
+title: Tale of Two Brothers
+tradition: Egyptian
+language: Egyptian
+start: -1200
+end: -1190
+when: c. 1197 BC
+disputed: false
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.25
+  note: home of the scribe’s circle is uncertain
+about: Bata is falsely accused by his brother’s wife.
+edition:
+  label: Wikipedia, “Tale of Two Brothers”
+  url: https://en.wikipedia.org/wiki/Tale_of_Two_Brothers
+  reproduced: false

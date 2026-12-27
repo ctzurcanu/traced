@@ -1,0 +1,29 @@
+number: '10.6'
+title: The priests’ footprints and the dragon
+status: draft
+ref: Bel and the Dragon 1:1-27
+elsewhere:
+- ref: Jeremiah 51:34-44
+  says: “I will punish Bel in Babylon, and make him spew out what he swallowed.”
+summary: A clever man shows with ashes on the floor who really eats the god’s food, and kills a holy snake without a sword.
+parts:
+- food set before a statue
+- a sealed door
+- footprints
+- a living serpent honoured as a god
+- it bursts
+greek: Daniel strews ashes in the temple of Bel, and feeds the dragon cakes of pitch, fat and hair.
+variants:
+- text: enuma-elish
+  where: tablet IV
+  says: Marduk drives the winds into Tiamat’s belly, so that it swells, and splits her.
+  tie: similar
+  sure: medium
+  sources: []
+origin: 'One of the first detective stories. The dragon’s death may mock Marduk’s own victory: Bel is Marduk, and the dragon is his animal.'
+sources: []
+literature: []
+related:
+- '16.5'
+- '16.2'
+- '13.1'

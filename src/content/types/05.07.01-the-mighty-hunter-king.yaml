@@ -1,0 +1,33 @@
+number: '5.7.1'
+title: The mighty hunter king
+status: draft
+ref: Genesis 10:8-12
+summary: The first great king is a hunter and a founder of cities.
+parts:
+- a hero-king
+- hunting
+- cities in Babylonia and Assyria
+hebrew: Nimrod, a mighty hunter, rules Babel, Erech and Akkad and builds Nineveh and Kalhu.
+greek: Nebrod is a “giant” and a “giant hunter”.
+variants:
+- text: assyrian-kings
+  where: royal inscriptions
+  says: The king boasts of the lions he has killed and of rebuilding Kalhu.
+  tie: similar
+  sure: medium
+  sources:
+  - id: levin-nimrod
+    backs: tie
+    says: Y. Levin sees Sargon of Akkad and Naram-Sin behind Nimrod; others name other rulers.
+- text: gilgamesh-ob
+  where: epic tradition
+  says: Gilgamesh of Uruk (Erech) is hero, hunter and city king.
+  tie: similar
+  sure: low
+  sources: []
+origin: Nimrod has been matched with the god Ninurta, with Sargon of Akkad, with Assyrian kings and with Gilgamesh. None is generally accepted.
+literature:
+- levin
+- westermann
+related: []
+motifs: []

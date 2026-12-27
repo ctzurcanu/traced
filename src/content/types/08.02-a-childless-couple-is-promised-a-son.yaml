@@ -1,0 +1,43 @@
+number: '8.2'
+title: A childless couple is promised a son
+status: draft
+ref: Genesis 18:1-15; 21:1-7
+elsewhere:
+- ref: Judges 13:2-24
+  says: An angel promises Samson to a woman without children.
+- ref: 1 Samuel 1:1-20
+  says: Hannah prays at the shrine and Samuel is born.
+- ref: 2 Kings 4:8-17
+  says: Elisha promises a son to the woman of Shunem who feeds him.
+summary: Divine visitors, or a god, promise a son to a couple who have none and are past hoping.
+parts:
+- a couple without an heir
+- a meal or offering for the divine guest
+- a promise with a set time
+- the birth
+hebrew: Three men eat under Abraham’s tree and promise Sarah a son. She laughs, and the son is called “he laughs”.
+greek: The same story; the visitors are “three men”, and the speaker is “the Lord”.
+variants:
+- text: aqhat
+  where: Aqhat, tablet 1
+  says: Danel, who has no son, makes offerings for days; El blesses him and Aqhat is born.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-aqhat
+    backs: telling
+    says: Danel has no son; after six days of offerings Baal asks El for one, and Aqhat is born.
+- text: kirta
+  where: Kirta, tablets 1–2
+  says: The king’s line has died out; El promises him children.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-kirta
+    backs: tie
+    says: F. M. Cross compares Kirta with Abraham, who is blessed, promised a son and helped in war.
+origin: A set scene of Syria and Canaan, told in both Ugaritic epics about kings and in the Bible about ancestors and prophets.
+sources: []
+literature: []
+related:
+- '8.3'

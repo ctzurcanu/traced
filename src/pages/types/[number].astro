@@ -1,0 +1,54 @@
+---
+/**
+ * One page per idea, at /types/<number with hyphens>: its description, the older texts that have it, its passages, a map and a timeline.
+ * A general idea without passages of its own lists the ideas below it and their older texts.
+ */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getCollection } from 'astro:content';
+import IdeaTree from '../../components/IdeaTree.astro';
+import StudySurface from '../../components/StudySurface.astro';
+import { byNumber, mainRef, motifList, parentOf, typePath, typeSlug, typeSurface } from '../../lib/types';
+
+export async function getStaticPaths() {
+	const all = byNumber(await getCollection('types'));
+	return all.map((x, i) => ({ params: { number: typeSlug(x.data.number) }, props: { type: x.data, all, prev: all[i - 1]?.data, next: all[i + 1]?.data } }));
+}
+const { type, all, prev, next } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const texts = new Map((await getCollection('texts')).map((x) => [x.id, x.data]));
+const link = (x?: typeof type) => x && { href: base + typePath(x.number), label: `${x.number} ${x.title}` };
+const up = link(all.find((x) => x.data.number === parentOf(type.number))?.data);
+const below = all.filter((x) => x.data.number.startsWith(`${type.number}.`));
+const older = [...new Set(below.flatMap((x) => x.data.variants.map((v) => v.text)))].map((id) => ({ id, ...texts.get(id)! })).sort((a, b) => a.start + a.end - b.start - b.end);
+---
+
+<StarlightPage frontmatter={{ title: `${type.number} ${type.title}`, description: type.summary, tableOfContents: false, pagefind: true, prev: false, next: false }}>
+	{
+		mainRef(type) ? (
+			<StudySurface data={typeSurface(type, all, texts, base)} lang="en" nav={{ prev: link(prev), next: link(next) }} />
+		) : (
+			<div class="general">
+				<h1>{type.number} {type.title}</h1>
+				<p>{type.summary}</p>
+				{up && <p>Part of <a href={up.href}>{up.label}</a></p>}
+				<IdeaTree from={type.number} types={all} />
+				<Fragment set:html={motifList(type.number, base)} />
+				{older.length > 0 && <h2>Older texts</h2>}
+				<ul>
+					{older.map((x) => (
+						<li><a href={`${base}texts#${x.id}`}>{x.title}</a>, {x.when}</li>
+					))}
+				</ul>
+			</div>
+		)
+	}
+</StarlightPage>
+
+<style>
+	.general {
+		padding: 2rem 1rem;
+	}
+	.general h1 {
+		font-size: var(--sl-text-h2);
+	}
+</style>

@@ -1,0 +1,11 @@
+number: '17.10'
+title: The rejected king
+status: draft
+ref: 1 Samuel 15:1-35
+summary: A king disobeys once, and the god takes his favour from him.
+variants:
+- text: weidner
+  where: whole text
+  says: Kings who neglect Marduk’s temple lose their rule to others.
+  tie: shared
+  sure: medium

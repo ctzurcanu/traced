@@ -1,0 +1,17 @@
+title: Gilgamesh and the forest guardian
+tradition: Sumerian and Babylonian
+language: Sumerian and Akkadian
+start: -2100
+end: -1100
+when: Sumerian poem, later the standard epic
+disputed: false
+place:
+  name: Uruk
+  lat: 31.32
+  lon: 45.64
+  note: the hero’s city
+about: Two friends encourage each other with the saying of the threefold rope.
+edition:
+  label: Wikipedia, “Epic of Gilgamesh”
+  url: https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+  reproduced: false

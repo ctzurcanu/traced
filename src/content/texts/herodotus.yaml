@@ -1,0 +1,17 @@
+title: Herodotus, Histories
+tradition: Greek
+language: Greek
+start: -440
+end: -425
+when: c. 430 BC
+disputed: false
+place:
+  name: Halicarnassus
+  lat: 37.04
+  lon: 27.42
+  note: the author’s birthplace
+about: Inquiries into the wars of Greeks and Persians and the peoples around them.
+edition:
+  label: Wikipedia, “Assyrian siege of Jerusalem”
+  url: https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem
+  reproduced: false

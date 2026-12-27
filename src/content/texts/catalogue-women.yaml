@@ -1,0 +1,17 @@
+title: Catalogue of Women (attributed to Hesiod)
+tradition: Greek
+language: Greek
+start: -600
+end: -530
+when: probably 6th century BC
+disputed: true
+place:
+  name: Athens
+  lat: 37.984
+  lon: 23.728
+  note: uncertain; Attica has been proposed
+about: Fragments of a poem that orders peoples and heroes as families descended from Deucalion, survivor of the Greek flood.
+edition:
+  label: M. L. West, The Hesiodic Catalogue of Women (1985)
+  url: https://en.wikipedia.org/wiki/Catalogue_of_Women
+  reproduced: false

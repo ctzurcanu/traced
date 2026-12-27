@@ -1,0 +1,31 @@
+number: '19.6'
+title: Reason rules the passions
+status: draft
+ref: 4 Maccabees 1:1-3:18
+elsewhere:
+- ref: Wisdom 8:7
+  says: The four virtues, taught by Wisdom.
+- ref: Proverbs 16:32
+  says: “He who controls his temper is greater than one who captures a city.”
+summary: The mind can master anger, fear and desire; four virtues are its tools.
+parts:
+- reason and passion
+- prudence, justice, courage, self-control
+- examples of heroes
+greek: “Pious reason is absolute master of the passions”, shown by Joseph, Moses, David and the martyrs.
+variants:
+- text: plato
+  where: Republic IV; Phaedo
+  says: The soul is well ordered when reason rules; the four virtues belong to its parts.
+  tie: borrowed
+  sure: high
+  sources:
+  - id: wp-4macc
+    backs: tie
+    says: It has a clearly Stoic stamp and resonates with Platonism, but the mastery comes from piety under the Jewish Law.
+origin: Greek school philosophy, used to show that the Law of Moses is the best training.
+sources: []
+literature: []
+related:
+- '9.10'
+- '4.6'

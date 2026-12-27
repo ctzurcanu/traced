@@ -1,0 +1,43 @@
+number: '9.3.1'
+title: The champion and the youth
+status: draft
+ref: 1 Samuel 17:1-58
+elsewhere:
+- ref: Psalm 151 1:1-7
+  says: David tells it himself.
+- ref: Sirach 47:2-7
+  says: “In his youth did he not kill a giant?”
+- ref: 2 Samuel 21:19
+  says: Here Elhanan kills Goliath.
+summary: Two armies let one man each decide; a young man without armour beats the giant.
+parts:
+- a boastful giant
+- an army afraid
+- a youth who volunteers
+- a victory with simple weapons
+- the giant killed with his own weapon
+hebrew: David kills Goliath, six cubits and a span tall, with a sling and cuts off his head with his own sword.
+greek: 'Much shorter: David’s arrival from home (17:12–31) and the talk with Saul after the fight are missing, and Goliath is four cubits and a span tall.'
+variants:
+- text: sinuhe
+  where: B 109–146
+  says: A strong man of Syria challenges Sinuhe, who dodges his arrows, shoots him in the neck and kills him with his own axe.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-sinuhe
+    backs: tie
+    says: The fight is compared with David and Goliath.
+- text: iliad
+  where: 7.132–156
+  says: Old Nestor tells how as the youngest he killed the giant Ereuthalion.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-goliath
+    backs: tie
+    says: Both giants challenge an army, seasoned men are afraid, and a youth steps up. Some doubt that the writers knew the Iliad.
+origin: Duels of champions are told in Egypt, Anatolia and Greece. The Egyptian fight has the same ending with the enemy’s own weapon and is a thousand years older.
+sources: []
+literature: []
+related: []

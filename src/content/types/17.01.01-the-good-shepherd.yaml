@@ -1,0 +1,37 @@
+number: '17.1.1'
+title: The good shepherd
+status: draft
+ref: Psalms 23:1-6
+elsewhere:
+- ref: Ezekiel 34:1-31
+  says: Bad shepherds, and God as the good one.
+- ref: Isaiah 40:10-11
+  says: He carries the lambs.
+- ref: Jeremiah 23:1-6
+  says: A new David as shepherd.
+- ref: Zechariah 11:4-17
+  says: The worthless shepherd.
+- ref: Sirach 18:13-14
+  says: The Lord’s mercy brings back his flock.
+summary: A god or king leads his people as a shepherd leads his flock.
+parts:
+- pasture and water
+- the staff
+- no fear in the dark
+- the lost brought back
+hebrew: “The Lord is my shepherd.”
+greek: “Your cup makes me drunk like the best wine.”
+variants:
+- text: hammurabi
+  where: prologue
+  says: “I am Hammurabi, the shepherd, called by Enlil.”
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-hammurabi
+    backs: telling
+    says: In the prologue the king calls himself a shepherd.
+origin: A title of gods and kings in Mesopotamia from the 3rd millennium BC on.
+sources: []
+literature: []
+related: []

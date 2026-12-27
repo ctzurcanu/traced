@@ -1,0 +1,17 @@
+title: Great Hymn to the Aten
+tradition: Egyptian
+language: Egyptian
+start: -1350
+end: -1330
+when: mid-14th century BC
+disputed: false
+place:
+  name: Amarna
+  lat: 27.645
+  lon: 30.9
+  note: carved in the tomb of Ay
+about: A hymn to the sun as the one maker of all life.
+edition:
+  label: Wikipedia, “Great Hymn to the Aten”
+  url: https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten
+  reproduced: false

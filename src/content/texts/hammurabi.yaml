@@ -1,0 +1,17 @@
+title: Laws of Hammurabi
+tradition: Babylonian
+language: Akkadian
+start: -1755
+end: -1750
+when: c. 1750 BC
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: the king’s capital; the main stele was carried off to Susa
+about: The best preserved of the Babylonian law collections, framed by a prologue and an epilogue.
+edition:
+  label: Wikipedia, “Code of Hammurabi”
+  url: https://en.wikipedia.org/wiki/Code_of_Hammurabi
+  reproduced: false

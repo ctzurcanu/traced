@@ -1,0 +1,17 @@
+title: Adapa
+tradition: Babylonian
+language: Akkadian
+start: -1400
+end: -1330
+when: tablet from the 14th century BC; a Sumerian version is several centuries older
+disputed: false
+place:
+  name: Tell el-Amarna
+  lat: 27.645
+  lon: 30.896
+  note: find place of the oldest Akkadian tablet, a school text in Egypt; the story belongs to Eridu
+about: A sage of Eridu is offered the food and water of life in heaven and refuses them on his god’s advice.
+edition:
+  label: S. Izre’el, Adapa and the South Wind (2001); in copyright, summarised only
+  url: https://en.wikipedia.org/wiki/Adapa
+  reproduced: false

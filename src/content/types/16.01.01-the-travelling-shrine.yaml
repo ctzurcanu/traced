@@ -1,0 +1,42 @@
+number: '16.1.1'
+title: The travelling shrine
+status: draft
+ref: Exodus 25:10-22; 26:1-37
+elsewhere:
+- ref: 1 Samuel 4:1-7:1
+  says: The ark in battle and among the Philistines.
+- ref: 2 Samuel 7:1-7
+  says: “I have been moving about in a tent.”
+- ref: 2 Maccabees 2:4-8
+  says: Jeremiah hides tent and ark in a cave.
+summary: The god has no fixed house but goes with his people, in a tent and on a carried chest.
+parts:
+- a tent of cloth and frames
+- a chest on poles
+- winged guardians
+hebrew: The ark with cherubim, in a tent of dyed cloth.
+greek: The ark’s cover is “the place of atonement” (hilasterion).
+variants:
+- text: barque
+  where: temple reliefs
+  says: The god’s boat is carried on poles by priests.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ark
+    backs: tie
+    says: S. Noegel finds the Egyptian barque a plausible model for the ark.
+- text: timna
+  where: the shrine of the 12th century BC
+  says: Remains of cloth suggest a tent over an older shrine; a copper snake was found there.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-tabernacle
+    backs: tie
+    says: Names the Midianite tent shrine at Timna and portable shrines of Canaan, Babylonia and Egypt.
+origin: Tents and carried shrines were real in Egypt and the southern deserts. Whether Israel’s tent is a memory or a later picture of the temple is debated.
+sources: []
+literature: []
+related:
+- '11.4'

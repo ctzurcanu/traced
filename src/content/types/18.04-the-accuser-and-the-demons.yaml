@@ -1,0 +1,40 @@
+number: '18.4'
+title: The accuser and the demons
+status: draft
+ref: Job 1:6-2:7
+elsewhere:
+- ref: Tobit 3:7-9
+  says: Asmodeus has killed seven husbands of Sarah.
+- ref: Tobit 8:1-3
+  says: He flees from the smell of burning fish.
+- ref: Zechariah 3:1-2
+  says: Satan accuses the high priest.
+- ref: 1 Chronicles 21:1
+  says: Satan moves David to count the people.
+- ref: Wisdom 2:24
+  says: “Through the devil’s envy death entered the world.”
+summary: 'Evil has faces: an accuser at the heavenly court, and spirits with names.'
+parts:
+- a member of the court who tests
+- a spirit who harms
+- names
+- ways to drive them off
+hebrew: The Adversary (ha-satan, with the article) gets leave to test Job.
+greek: “The devil” (diabolos, the slanderer).
+variants:
+- text: aeshma
+  where: the demon of wrath
+  passage: Tobit 3:7-9
+  says: Aeshma daeva, the demon of fury.
+  tie: borrowed
+  sure: medium
+  sources:
+  - id: wp-asmodeus
+    backs: tie
+    says: Asmodeus in Tobit is believed to come from Avestan aeshma-daeva; the Jewish Encyclopedia of 1906 had doubts.
+origin: The accuser is an office at a court like a king’s. The name Asmodeus in Tobit is the clearest Persian loan; it concerns Tobit, not Job.
+sources: []
+literature: []
+related:
+- '18.1'
+- '9.8'

@@ -1,0 +1,53 @@
+number: '11.5'
+title: The king asleep in the sanctuary
+status: draft
+ref: 1 Kings 3:4-15
+elsewhere:
+- ref: Genesis 28:10-22
+  says: Jacob at Bethel, without meaning to.
+- ref: 1 Samuel 3:1-18
+  says: The boy Samuel in the temple at Shiloh.
+- ref: Wisdom 9:1-18
+  says: Solomon’s prayer for wisdom.
+summary: A ruler sleeps at a holy place, and the god speaks to him in a dream.
+parts:
+- sacrifice
+- sleep at the shrine
+- the god’s offer
+- the king wakes and gives thanks
+hebrew: At Gibeon Solomon asks for a listening heart.
+greek: The same story.
+variants:
+- text: kirta
+  where: KTU 1.14 i–iii
+  says: El comes to the weeping king in a dream, asks what he wants, and tells him what to do.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-kirta
+    backs: telling
+    says: In a dream El tells him how to win a wife.
+- text: gudea
+  where: cylinder A
+  says: Gudea seeks a second dream in the temple to understand the first.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-gudea
+    backs: telling
+    says: The god orders the temple in a dream.
+- text: dream-stela
+  where: whole text
+  says: The prince sleeps in the Sphinx’s shadow; the god promises him the crown.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-dream-stela
+    backs: telling
+    says: The Sphinx promises Thutmose the kingship if he clears away the sand.
+origin: A fixed scene in royal texts of the whole region. In Kirta and at Gibeon the god asks “what do you want?” and the king turns down riches.
+sources: []
+literature: []
+related:
+- '11.1'
+- '16.1'

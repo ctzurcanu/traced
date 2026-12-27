@@ -1,0 +1,17 @@
+title: Cyrus Cylinder
+tradition: Persian and Babylonian
+language: Akkadian
+start: -539
+end: -530
+when: c. 539–530 BC
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: find-spot
+about: Cyrus says that Marduk chose him to restore Babylon and its temples.
+edition:
+  label: Wikipedia, “Cyrus Cylinder”
+  url: https://en.wikipedia.org/wiki/Cyrus_Cylinder
+  reproduced: false

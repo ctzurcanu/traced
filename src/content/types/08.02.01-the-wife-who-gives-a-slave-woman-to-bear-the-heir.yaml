@@ -1,0 +1,26 @@
+number: '8.2.1'
+title: The wife who gives a slave woman to bear the heir
+status: draft
+ref: Genesis 16:1-16; 21:8-21
+elsewhere:
+- ref: Genesis 30:1-13
+  says: Rachel and Leah give Bilhah and Zilpah to Jacob.
+summary: A wife without children gives her slave to her husband; when the slave bears a son, the two women quarrel.
+parts:
+- a childless wife
+- the slave as a second wife
+- quarrel over rank
+- what happens to the slave’s son
+hebrew: Sarai gives Hagar to Abram; Hagar looks down on her and is driven out twice.
+greek: The same story.
+variants:
+- text: hammurabi
+  where: law 146
+  says: If a slave given by the wife bears children and claims equal rank, the wife may put her back among the slaves but not sell her.
+  tie: shared
+  sure: high
+  sources: []
+origin: The story turns on a family practice that Babylonian law regulates in very similar terms.
+sources: []
+literature: []
+related: []

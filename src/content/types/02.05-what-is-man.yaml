@@ -1,0 +1,11 @@
+number: '2.5'
+title: What is man?
+status: draft
+ref: Psalms 8:1-9
+summary: Humans are a breath, and yet stand almost as high as the gods.
+variants:
+- text: gilgamesh-huwawa
+  where: Yale tablet
+  says: The days of mankind are numbered; whatever they do is only wind.
+  tie: shared
+  sure: medium

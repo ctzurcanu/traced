@@ -1,0 +1,38 @@
+number: '16.5'
+title: The god that was made in a workshop
+status: draft
+ref: Isaiah 44:9-20
+elsewhere:
+- ref: Jeremiah 10:1-16
+  says: “Like scarecrows in a cucumber patch.”
+- ref: Psalms 115:4-8
+  says: “They have mouths, but cannot speak.”
+- ref: Letter of Jeremiah 1:1-73
+  says: A whole letter on it.
+- ref: Wisdom 13:10-14:21
+  says: The woodcutter, the ship’s idol, and how idols began.
+- ref: Bel and the Dragon 1:1-27
+  says: The idol does not eat.
+summary: A statue is a piece of wood or metal, made by a craftsman who cooks his dinner with the rest.
+parts:
+- craftsmen, wood, gold
+- the statue must be carried
+- it cannot see, hear or help
+hebrew: Half the log bakes his bread; of the other half he makes a god.
+greek: The same.
+variants:
+- text: mis-pi
+  where: the ritual tablets
+  says: 'The craftsmen’s hands are bound and “cut off”, and they swear: I did not make him, the god of the craft made him.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-mis-pi
+    backs: telling
+    says: The washing removes human contamination; the opening of the mouth brings the statue to life.
+origin: The mockery answers a real belief. In Babylon the statue was no longer man’s work after the ritual; the prophets insist that it is.
+sources: []
+literature: []
+related:
+- '16.2'
+- '4.3.1'

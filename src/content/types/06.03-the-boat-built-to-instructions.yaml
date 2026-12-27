@@ -1,0 +1,46 @@
+number: '6.3'
+title: The boat built to instructions
+status: draft
+ref: Genesis 6:14-16
+summary: The god gives exact instructions for the boat.
+parts:
+- measurements
+- decks and rooms
+- pitch inside and out
+- a roof or covering
+hebrew: An ark of gopher wood, 300 by 50 by 30 cubits, with three decks, covered with pitch.
+greek: The ark is a “chest” (kibotos) of squared timber, tarred with asphalt.
+variants:
+- text: atrahasis
+  where: Tablet III
+  says: The boat is to be roofed over and made strong with pitch.
+  tie: shared
+  sure: high
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Sets the orders to build side by side with “Make yourself an ark”.
+- text: gilgamesh-xi
+  where: Tablet XI, 28–31, 57–67
+  says: A cube-shaped ship with decks, sealed with bitumen and pitch.
+  tie: shared
+  sure: high
+  excerpt: |-
+    The ship which thou shalt build,
+    The dimensions thereof shall be measured,
+    The breadth and the length thereof shall be the same.
+    …
+    Six sar of bitumen I poured over the inside wall,
+    Three sar of pitch I poured into the inside.
+  sources:
+  - id: wp-gilgamesh-flood
+    backs: telling
+    says: The walls are 120 cubits.
+origin: 'The Hebrew word for pitch here, kofer, matches Akkadian kupru and is used for pitch only in this passage: a good sign of a Mesopotamian background.'
+literature:
+- finkel
+- george
+- day
+related:
+- '6.2'
+motifs: []

@@ -1,0 +1,35 @@
+number: '18.3'
+title: The star that fell from heaven
+status: draft
+ref: Isaiah 14:3-23
+elsewhere:
+- ref: Ezekiel 28:1-19
+  says: The prince of Tyre is cast out of Eden.
+- ref: Daniel 8:9-12
+  says: A horn throws stars to the ground.
+- ref: 2 Maccabees 9:5-12
+  says: Antiochus, who thought he could touch the stars.
+summary: A shining one wanted the highest throne and was thrown down to the lowest place.
+parts:
+- a bright star of dawn
+- “I will rise above the stars of El”
+- the mountain of the gods
+- the fall to the underworld
+hebrew: A song over the king of Babylon, “Day Star, son of the Dawn” (helel ben shachar).
+greek: “The dawn-bringer” (heosphoros), later “Lucifer” in Latin.
+variants:
+- text: baal-cycle
+  where: KTU 1.6 i
+  says: Athtar sits on the dead Baal’s throne, is too small for it, and comes down to rule the earth.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Athtar sits on Baal’s throne but is too short to fill it.
+origin: The names and the mountain in the north are Canaanite. A myth of a rebel star is not preserved; Athtar’s, the nearest one, has no revolt.
+sources: []
+literature: []
+related:
+- '16.7'
+- '4.3'

@@ -1,0 +1,44 @@
+number: '6.3.1'
+title: Family and animals taken aboard
+status: draft
+ref: Genesis 6:18-7:16
+summary: The boat preserves the family and the seed of every living thing.
+parts:
+- family
+- animals, wild and tame
+- the door closed as the rain begins
+hebrew: Pairs of every kind, or seven pairs of clean animals, and God shuts the door.
+greek: Follows the Hebrew closely.
+variants:
+- text: atrahasis
+  where: Tablet III
+  says: Animals and family go aboard, and the door is sealed with pitch.
+  tie: shared
+  sure: high
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Animals are taken aboard in Atrahasis, Gilgamesh, Berossus and Genesis.
+- text: gilgamesh-xi
+  where: Tablet XI, 81–94
+  says: Family, cattle, wild animals and craftsmen go aboard.
+  tie: shared
+  sure: high
+  excerpt: |-
+    With all that I possessed of living grain I loaded it.
+    I made to go up into the ship all my family and kinsfolk,
+    The cattle of the field, the beasts of the field, all handicraftsmen I made them go up into it.
+    …
+    "When I saw it terror possessed me,
+    I went into the ship and shut my door.
+  sources:
+  - id: wp-gilgamesh-flood
+    backs: telling
+    says: He loads relatives, craftsmen and “all the beasts and animals of the field”.
+origin: Shared throughout the tradition. Counting animals by twos and sevens is special to Genesis, though an Old Babylonian flood tablet published by Finkel also appears to say “two by two”.
+literature:
+- lambert-millard
+- finkel
+related:
+- '6.4'
+motifs: []

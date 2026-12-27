@@ -1,0 +1,17 @@
+title: Gudea Cylinders
+tradition: Sumerian
+language: Sumerian
+start: -2130
+end: -2110
+when: c. 2125 BC
+disputed: false
+place:
+  name: Girsu
+  lat: 31.56
+  lon: 46.18
+  note: find-spot
+about: A ruler is told in a dream to build a temple and is shown its plan.
+edition:
+  label: Wikipedia, “Gudea cylinders”
+  url: https://en.wikipedia.org/wiki/Gudea_cylinders
+  reproduced: false

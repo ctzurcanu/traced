@@ -1,0 +1,37 @@
+number: '20.3'
+title: Eat, drink and be glad
+status: draft
+ref: Ecclesiastes 9:7-10
+elsewhere:
+- ref: Isaiah 22:12-14
+  says: '“Let us eat and drink, for tomorrow we die”: as blame.'
+- ref: Sirach 14:11-19
+  says: “In Hades there is no seeking of luxury.”
+- ref: Wisdom 2:1-11
+  says: The ungodly say it.
+summary: Since death takes all, enjoy food, clean clothes and the wife you love.
+parts:
+- death for everyone
+- food and drink
+- clean clothes, oil on the head
+- wife and child
+hebrew: “Let your garments always be white, and never spare the oil for your head.”
+greek: The same.
+variants:
+- text: siduri
+  where: Old Babylonian tablet, column iii
+  says: Let your belly be full, dance day and night, let your clothes be clean, your head washed; look at the child who holds your hand, let a wife enjoy your embrace.
+  tie: shared
+  sure: high
+  sources:
+  - id: bi-gilgamesh
+    backs: tie
+    says: 'L. Pryke: the advice is close to the Old Babylonian version, but contact is contested, since good advice is timeless.'
+  - id: wp-gilgamesh
+    backs: tie
+    says: Some suggest that Ecclesiastes borrowed Siduri’s advice.
+origin: The same items in the same order over a thousand years. Banquet songs of Egypt give similar advice.
+sources: []
+literature: []
+related:
+- '4.1'

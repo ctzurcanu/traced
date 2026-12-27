@@ -1,0 +1,36 @@
+number: '1.4'
+title: Lights set in the sky to measure time
+status: draft
+ref: Genesis 1:14-19
+summary: Sun, moon and stars are put in place to mark days, months and years.
+parts:
+- lights placed in the sky
+- they rule day and night
+- they serve as a calendar
+hebrew: The sun and moon are not named, only called the greater and the lesser light.
+greek: Follows the Hebrew closely.
+variants:
+- text: enuma-elish
+  where: Tablet V, 1–4
+  says: Marduk sets the stars in place and fixes the year and its months.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    He appointed the Stations for the great gods,
+    He set in heaven the Stars of the Zodiac which are their likenesses.
+    He fixed the year, he appointed the limits thereof.
+    He set up for the twelve months three stars apiece.
+  sources:
+  - id: yale-3
+    backs: tie
+    says: God sets up the lights “just as Marduk did”.
+  - id: wp-enuma
+    backs: telling
+    says: Marduk makes the constellations, fixes the days of the year by them, and creates the moon.
+origin: Both texts give the lights the job of a calendar, at the same point in the order of creation. In Babylon the stars are likenesses of gods; in Genesis they are only lamps.
+literature:
+- heidel-genesis
+- day
+related:
+- '1.3'
+motifs: []

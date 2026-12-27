@@ -1,0 +1,17 @@
+title: Laws of Ur-Nammu
+tradition: Sumerian
+language: Sumerian
+start: -2110
+end: -2045
+when: c. 2100–2050 BC; surviving copies are later
+disputed: false
+place:
+  name: Ur
+  lat: 30.963
+  lon: 46.103
+  note: issued for the kings of Ur; copies come from Nippur, Ur and Sippar
+about: The oldest law collection preserved, from the Third Dynasty of Ur.
+edition:
+  label: M. T. Roth, Law Collections from Mesopotamia and Asia Minor (2nd ed. 1997)
+  url: https://en.wikipedia.org/wiki/Code_of_Ur-Nammu
+  reproduced: false

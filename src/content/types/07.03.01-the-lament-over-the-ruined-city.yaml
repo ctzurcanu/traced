@@ -1,0 +1,37 @@
+number: '7.3.1'
+title: The lament over the ruined city
+status: draft
+ref: Lamentations 1:1-22
+elsewhere:
+- ref: Lamentations 4:1-22
+  says: The hunger in the siege.
+- ref: Psalms 74:1-11
+  says: “They burned Your sanctuary.”
+- ref: Psalms 137:1-9
+  says: By the rivers of Babylon.
+- ref: Baruch 4:5-5:9
+  says: Jerusalem comforts her children and is comforted.
+- ref: 1 Maccabees 1:36-40
+  says: A lament for the holy place.
+summary: The city itself, or its goddess, weeps over streets full of the dead.
+parts:
+- the city as a woman
+- the god’s anger as a storm
+- hunger, dead children, burned gates
+- a plea to return
+hebrew: Daughter Zion sits alone like a widow. Four of the five poems follow the alphabet.
+greek: A preface names Jeremiah as the singer.
+variants:
+- text: ur-lament
+  where: eleven songs
+  says: 'Ningal weeps for Ur: the storm ordered by Enlil, corpses in the gates, the mother who left her daughter.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ur-lament
+    backs: tie
+    says: The Book of Lamentations is similar in style and theme; P. Alexander compares single lines.
+origin: A form with a long history in Mesopotamia, where such songs were still sung in the exiles’ time. Zion, who weeps in place of a goddess, is a woman, not a deity.
+sources: []
+literature: []
+related: []

@@ -1,0 +1,50 @@
+number: '18.1'
+title: The council of the gods
+status: draft
+ref: Psalms 82:1-8
+elsewhere:
+- ref: 1 Kings 22:19-23
+  says: Micaiah sees the host of heaven.
+- ref: Job 1:6-12
+  says: The sons of God, and the Adversary among them; “angels” in the Greek.
+- ref: Isaiah 6:1-8
+  says: “Whom shall I send?”
+- ref: Zechariah 3:1-10
+  says: Joshua before the court.
+- ref: Daniel 7:9-14
+  says: Thrones are set and books opened.
+summary: A chief god sits among other heavenly beings, who advise, report or are judged.
+parts:
+- the assembly
+- a question or a charge
+- a spirit who steps forward
+- the verdict
+hebrew: “God stands in the divine assembly; He judges among the gods” and tells them they will die like men.
+greek: “God stood in the assembly of gods.”
+variants:
+- text: baal-cycle
+  where: KTU 1.2 i
+  says: The sons of El sit at their meal in council when Sea’s messengers arrive.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-council
+    backs: tie
+    says: Ugaritic texts give a detailed picture of the council; Psalm 82, 1 Kings 22 and Job 1–2 are read as such scenes.
+- text: enuma-elish
+  where: tablets III–IV
+  says: The gods meet at a banquet and give Marduk supreme rule.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-council
+    backs: tie
+    says: The Mesopotamian assembly under Anu is described beside the biblical ones.
+origin: The heavenly court is shared by the whole region. The psalm uses it to depose the other gods.
+sources:
+- id: chavel
+  backs: tie
+  says: 'S. Chavel: such council scenes were known in Judea, Israel “and the nations around”.'
+literature: []
+related:
+- '5.6'

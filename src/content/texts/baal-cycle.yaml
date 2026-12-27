@@ -1,0 +1,17 @@
+title: Baal Cycle
+tradition: Ugaritic
+language: Ugaritic
+start: -1350
+end: -1200
+when: tablets c. 1350–1200 BC
+disputed: false
+place:
+  name: Ugarit
+  lat: 35.602
+  lon: 35.782
+  note: find place
+about: Baal defeats Sea, gains a palace and struggles with Death. The language and imagery are close to biblical poetry.
+edition:
+  label: M. S. Smith and W. T. Pitard, The Ugaritic Baal Cycle I–II (1994, 2009)
+  url: https://en.wikipedia.org/wiki/Baal_Cycle
+  reproduced: false

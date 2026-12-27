@@ -1,0 +1,17 @@
+title: Birth legend of Sargon
+tradition: Assyrian
+language: Akkadian
+start: -700
+end: -630
+when: copies of the 7th century BC; the king lived c. 2300 BC
+disputed: true
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: royal library
+about: The king of Akkad tells how he was found in a basket on the river.
+edition:
+  label: Wikipedia, “Sargon of Akkad”
+  url: https://en.wikipedia.org/wiki/Sargon_of_Akkad
+  reproduced: false

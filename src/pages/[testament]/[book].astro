@@ -1,0 +1,34 @@
+---
+/** One page per Bible book, at /h-bible/<book> or /septuagint/<book> : every chapter in one linked study surface, scrolling from chapter to chapter. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import StudySurface from '../../components/StudySurface.astro';
+import { bookSurface } from '../../lib/book-surface';
+import { allBooks } from '../../lib/bible-index';
+import { bookPath, bookTitle } from '../../lib/scripture';
+import { getCollection } from 'astro:content';
+import { withIdeas } from '../../lib/types';
+import { partTotal } from '../../lib/reference-totals';
+
+export function getStaticPaths() {
+	const all = allBooks();
+	return all.map((b, i) => {
+		const [testament, book] = bookPath(b.book, 1).split('/');
+		return {
+			params: { testament, book },
+			props: { book: b.book, chapters: b.chapters, sections: b.sections, prev: all[i - 1]?.book, next: all[i + 1]?.book },
+		};
+	});
+}
+
+const { book, chapters, sections, prev, next } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const data = withIdeas(book, bookSurface(book, chapters, sections), await getCollection('types'), new Map((await getCollection('texts')).map((x) => [x.id, x.data])), base);
+const nav = {
+	prev: prev ? { href: base + bookPath(prev, 1), label: prev } : undefined,
+	next: next ? { href: base + bookPath(next, 1), label: next } : { href: `${base}h-bible/references`, label: `References: ${partTotal('hebrew')}` },
+};
+---
+
+<StarlightPage frontmatter={{ title: bookTitle(book), tableOfContents: false, pagefind: true, prev: false, next: false }}>
+	<StudySurface data={data} lang="en" verseAnchors nav={nav} />
+</StarlightPage>

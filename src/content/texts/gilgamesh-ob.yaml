@@ -1,0 +1,17 @@
+title: Gilgamesh, Old Babylonian version
+tradition: Babylonian
+language: Akkadian
+start: -1800
+end: -1650
+when: c. 1800–1650 BC
+disputed: false
+place:
+  name: Larsa
+  lat: 31.286
+  lon: 45.854
+  note: the Pennsylvania and Yale tablets were bought, not excavated; southern Babylonia, perhaps Larsa
+about: The older form of the epic, known from separate tablets. It has the taming of Enkidu but no flood story.
+edition:
+  label: M. Jastrow and A. T. Clay, An Old Babylonian Version of the Gilgamesh Epic (1920), public domain
+  url: https://github.com/GITenberg/An-Old-Babylonian-Version-of-the-Gilgamesh-Epic_11000
+  reproduced: true

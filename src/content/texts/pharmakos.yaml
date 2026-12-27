@@ -1,0 +1,17 @@
+title: Greek pharmakos rites
+tradition: Greek
+language: Greek
+start: -600
+end: -400
+when: known from writers of the 6th century BC on
+disputed: true
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: one of the cities that had the rite
+about: A person of low standing is driven out of the city to end a crisis.
+edition:
+  label: Wikipedia, “Scapegoat”
+  url: https://en.wikipedia.org/wiki/Scapegoat
+  reproduced: false

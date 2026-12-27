@@ -1,0 +1,11 @@
+number: '13.12'
+title: The people comes home
+status: draft
+ref: Isaiah 40:1-5
+summary: Those who were carried off are led back, as once out of Egypt.
+variants:
+- text: cyrus-cylinder
+  where: lines 30–34
+  says: Cyrus sends gods and people back to the places they came from.
+  tie: shared
+  sure: medium

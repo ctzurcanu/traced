@@ -1,0 +1,546 @@
+{
+	"source": "wp-dating",
+	"greekSource": "wp-septuagint",
+	"places": {
+		"hebrew": {
+			"name": "Jerusalem",
+			"lat": 31.777,
+			"lon": 35.235,
+			"note": "Judah, or the exile in Babylonia; debated for most books"
+		},
+		"greek": {
+			"name": "Alexandria",
+			"lat": 31.2,
+			"lon": 29.919,
+			"note": "the traditional place; uncertain for most books"
+		}
+	},
+	"hebrew": {
+		"Exodus": {
+			"start": -900,
+			"end": -400,
+			"when": "drawn together from nearly all periods of Israel’s history"
+		},
+		"Leviticus": {
+			"start": -600,
+			"end": -400,
+			"when": "exile or later"
+		},
+		"Numbers": {
+			"start": -900,
+			"end": -400,
+			"when": "priestly reworking of an older source"
+		},
+		"Deuteronomy": {
+			"start": -650,
+			"end": -450,
+			"when": "older law core, expanded early 6th century BC, revised after the exile"
+		},
+		"Joshua": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"Judges": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"1 Samuel": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"2 Samuel": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"1 Kings": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"2 Kings": {
+			"start": -620,
+			"end": -540,
+			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+		},
+		"Isaiah": {
+			"start": -740,
+			"end": -450,
+			"when": "chapters 1–39 from the late 8th century BC on, 40–55 mid-6th century, 56–66 after the exile"
+		},
+		"Jeremiah": {
+			"start": -627,
+			"end": -400,
+			"when": "the prophet: late 7th to early 6th century BC; the longer Hebrew version is later"
+		},
+		"Ezekiel": {
+			"start": -593,
+			"end": -540,
+			"when": "visions dated 593–571 BC"
+		},
+		"Hosea": {
+			"start": -750,
+			"end": -680,
+			"when": "8th to early 7th century BC"
+		},
+		"Joel": {
+			"start": -450,
+			"end": -350,
+			"when": "c. 450–350 BC"
+		},
+		"Amos": {
+			"start": -760,
+			"end": -680,
+			"when": "8th to early 7th century BC"
+		},
+		"Obadiah": {
+			"start": -586,
+			"end": -500,
+			"when": "core c. 586 BC"
+		},
+		"Jonah": {
+			"start": -500,
+			"end": -200,
+			"when": "Persian or Hellenistic period"
+		},
+		"Micah": {
+			"start": -750,
+			"end": -500,
+			"when": "core c. 750–700 BC"
+		},
+		"Nahum": {
+			"start": -660,
+			"end": -612,
+			"when": "before 612 BC"
+		},
+		"Habakkuk": {
+			"start": -640,
+			"end": -600,
+			"when": "c. 605 BC or shortly before"
+		},
+		"Zephaniah": {
+			"start": -640,
+			"end": -609,
+			"when": "reign of Josiah"
+		},
+		"Haggai": {
+			"start": -520,
+			"end": -500,
+			"when": "520 BC"
+		},
+		"Zechariah": {
+			"start": -520,
+			"end": -300,
+			"when": "chapters 1–8 c. 520 BC, 9–14 later"
+		},
+		"Malachi": {
+			"start": -500,
+			"end": -400,
+			"when": "5th century BC"
+		},
+		"Psalms": {
+			"start": -900,
+			"end": -200,
+			"when": "collected over centuries: much of the first two thirds before the exile, the last third after it"
+		},
+		"Job": {
+			"start": -550,
+			"end": -330,
+			"when": "6th to 4th century BC"
+		},
+		"Proverbs": {
+			"start": -900,
+			"end": -300,
+			"when": "cannot be dated: a collection that grew over centuries"
+		},
+		"Ecclesiastes": {
+			"start": -450,
+			"end": -180,
+			"when": "c. 450–180 BC"
+		},
+		"Song of Songs": {
+			"start": -500,
+			"end": -250,
+			"when": "after the 6th century BC"
+		},
+		"Ruth": {
+			"start": -540,
+			"end": -330,
+			"when": "Persian period"
+		},
+		"Lamentations": {
+			"start": -586,
+			"end": -520,
+			"when": "after 586 BC"
+		},
+		"Esther": {
+			"start": -400,
+			"end": -200,
+			"when": "4th or 3rd century BC"
+		},
+		"Daniel": {
+			"start": -167,
+			"end": -164,
+			"when": "final form c. 164 BC; the stories of chapters 1–6 are older"
+		},
+		"Ezra": {
+			"start": -300,
+			"end": -200,
+			"when": "final form c. 300–200 BC"
+		},
+		"Nehemiah": {
+			"start": -300,
+			"end": -200,
+			"when": "final form c. 300–200 BC"
+		},
+		"1 Chronicles": {
+			"start": -350,
+			"end": -300,
+			"when": "c. 350–300 BC"
+		},
+		"2 Chronicles": {
+			"start": -350,
+			"end": -300,
+			"when": "c. 350–300 BC"
+		}
+	},
+	"greek": {
+		"Exodus": {
+			"start": -285,
+			"end": -200,
+			"when": "translated in the 3rd century BC"
+		},
+		"Leviticus": {
+			"start": -285,
+			"end": -200,
+			"when": "translated in the 3rd century BC"
+		},
+		"Numbers": {
+			"start": -285,
+			"end": -200,
+			"when": "translated in the 3rd century BC"
+		},
+		"Deuteronomy": {
+			"start": -285,
+			"end": -200,
+			"when": "translated in the 3rd century BC"
+		},
+		"Joshua": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Judges": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"1 Samuel": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"2 Samuel": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"1 Kings": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"2 Kings": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Isaiah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Jeremiah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Ezekiel": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Hosea": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Joel": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Amos": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Obadiah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Jonah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Micah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Nahum": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Habakkuk": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Zephaniah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Haggai": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Zechariah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Malachi": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Psalms": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Job": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Proverbs": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Ecclesiastes": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Song of Songs": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Ruth": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Lamentations": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Esther": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Daniel": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Ezra": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Nehemiah": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"1 Chronicles": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"2 Chronicles": {
+			"start": -250,
+			"end": -50,
+			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+		},
+		"Tobit": {
+			"start": -225,
+			"end": -175,
+			"when": "c. 225–175 BC",
+			"place": {
+				"name": "Unknown (shown at Jerusalem)",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "no agreement: Mesopotamia, Judea and Egypt are all proposed"
+			}
+		},
+		"Judith": {
+			"start": -150,
+			"end": -100,
+			"when": "c. 150–100 BC",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"Additions to Esther": {
+			"start": -150,
+			"end": -50,
+			"when": "late 2nd or 1st century BC"
+		},
+		"1 Esdras": {
+			"start": -200,
+			"end": -100,
+			"when": "2nd century BC"
+		},
+		"Wisdom": {
+			"start": -60,
+			"end": 30,
+			"when": "1st century BC, or early 1st century AD",
+			"place": {
+				"name": "Alexandria",
+				"lat": 31.2,
+				"lon": 29.919,
+				"note": "written in Greek by a Jewish author of the city"
+			}
+		},
+		"Prologue to Sirach": {
+			"start": -132,
+			"end": -100,
+			"when": "after 132 BC, by the author’s grandson in Egypt"
+		},
+		"Sirach": {
+			"start": -196,
+			"end": -175,
+			"when": "Hebrew original c. 196–175 BC; Greek by the author’s grandson after 132 BC",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"Psalm 151": {
+			"start": -250,
+			"end": -50,
+			"when": "Hellenistic period; Hebrew copy found at Qumran",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"Prayer of Manasseh": {
+			"start": -200,
+			"end": 100,
+			"when": "2nd century BC to 1st century AD"
+		},
+		"Baruch": {
+			"start": -200,
+			"end": -100,
+			"when": "2nd century BC",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"Letter of Jeremiah": {
+			"start": -300,
+			"end": -100,
+			"when": "c. 300–100 BC",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"Prayer of Azariah": {
+			"start": -200,
+			"end": -100,
+			"when": "debated: usually 2nd century BC"
+		},
+		"Bel and the Dragon": {
+			"start": -200,
+			"end": -100,
+			"when": "debated: usually 2nd century BC"
+		},
+		"Susanna": {
+			"start": -150,
+			"end": -80,
+			"when": "debated: c. 95–80 BC, or somewhat earlier"
+		},
+		"1 Maccabees": {
+			"start": -130,
+			"end": -100,
+			"when": "c. 100 BC",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.777,
+				"lon": 35.235,
+				"note": "debated: Judea is the usual proposal"
+			}
+		},
+		"2 Maccabees": {
+			"start": -134,
+			"end": -60,
+			"when": "c. 100 BC"
+		},
+		"3 Maccabees": {
+			"start": -100,
+			"end": -50,
+			"when": "c. 100–75 BC"
+		},
+		"4 Maccabees": {
+			"start": 20,
+			"end": 100,
+			"when": "1st century AD",
+			"place": {
+				"name": "Antioch",
+				"lat": 36.2,
+				"lon": 36.16,
+				"note": "debated: Antioch and Alexandria are proposed"
+			}
+		}
+	}
+}

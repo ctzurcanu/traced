@@ -1,0 +1,40 @@
+number: '15.7'
+title: Honest weights
+status: draft
+ref: Leviticus 19:35-36
+elsewhere:
+- ref: Deuteronomy 25:13-16
+  says: “Do not have two weights in your bag.”
+- ref: Proverbs 11:1
+  says: “False scales are an abomination to the Lord.”
+- ref: Amos 8:4-6
+  says: Merchants who shrink the measure.
+- ref: Sirach 42:1-5
+  says: Do not be ashamed of exact scales.
+summary: False measures are hateful to God.
+parts:
+- two sets of weights
+- the god who watches the market
+hebrew: “Honest scales, honest weights.”
+greek: The same.
+variants:
+- text: ur-nammu
+  where: prologue
+  says: The king fixed the weights and measures.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ur-nammu
+    backs: telling
+    says: Ur-Nammu standardized weights and measures.
+- text: amenemope
+  where: chapters 16–17
+  says: Do not tamper with the scales; the ape of Thoth sits by the balance.
+  tie: shared
+  sure: high
+  sources: []
+origin: A common concern of kings, scribes and sages from Sumer to Egypt.
+sources: []
+literature: []
+related:
+- '19.1.1'

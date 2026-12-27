@@ -1,0 +1,17 @@
+title: Tale of Aqhat
+tradition: Ugaritic
+language: Ugaritic
+start: -1350
+end: -1200
+when: tablets c. 1350–1200 BC
+disputed: false
+place:
+  name: Ugarit
+  lat: 35.602
+  lon: 35.782
+  note: find place
+about: A king prays for a son, and the duties of a good son are listed.
+edition:
+  label: S. B. Parker (ed.), Ugaritic Narrative Poetry (1997)
+  url: https://en.wikipedia.org/wiki/Tale_of_Aqhat
+  reproduced: false

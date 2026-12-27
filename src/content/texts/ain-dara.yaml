@@ -1,0 +1,17 @@
+title: Temple of Ain Dara
+tradition: Syro-Hittite
+language: a building, not a text
+start: -1000
+end: -740
+when: Iron Age
+disputed: true
+place:
+  name: Ain Dara
+  lat: 36.46
+  lon: 36.85
+  note: the ruins stand there
+about: The closest known match in plan and date to the temple of Solomon as described.
+edition:
+  label: Wikipedia, “Solomon’s Temple”
+  url: https://en.wikipedia.org/wiki/Solomon%27s_Temple
+  reproduced: false

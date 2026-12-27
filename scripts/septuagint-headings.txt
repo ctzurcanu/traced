@@ -1,0 +1,271 @@
+# Tobit
+1:1 Tobit’s Faithfulness in Exile
+1:16 He Buries the Dead
+2:1 Tobit Is Blinded
+3:1 Tobit’s Prayer
+3:7 Sarah and the Demon Asmodeus
+3:16 God Sends Raphael
+4:1 A Father’s Instruction
+5:1 Tobias Finds a Companion
+6:1 The Fish in the Tigris
+6:9 The Remedy Against the Demon
+7:1 At the House of Raguel
+8:1 The Demon Flees
+8:10 The Grave That Was Not Needed
+9:1 The Money Is Fetched
+10:1 The Parents Wait
+11:1 Tobit’s Sight Returns
+12:1 Raphael Reveals Himself
+13:1 Tobit’s Song
+14:1 Last Words: Ahikar and Nineveh
+# Judith
+1:1 Nebuchadnezzar’s War with Arphaxad
+2:1 Holofernes Is Sent Out
+3:1 The Nations Surrender
+4:1 Judea Prepares
+5:1 Achior Tells Israel’s History
+6:1 Achior Is Handed Over
+7:1 The Siege of Bethulia
+8:1 Judith Speaks to the Elders
+9:1 Judith’s Prayer
+10:1 She Goes to the Camp
+11:1 She Deceives Holofernes
+12:1 In the Camp
+12:10 The Banquet
+13:1 She Beheads Holofernes
+14:1 The Head on the Wall
+15:1 The Enemy Flees
+16:1 Judith’s Song
+16:21 Her Old Age and Death
+# Additions to Esther
+1:1 A. Mordecai’s Dream (before Esther 1:1)
+2:1 B. The King’s Letter Against the Jews (after 3:13)
+3:1 C. The Prayers of Mordecai and Esther (after 4:17)
+4:1 D. Esther Before the King (in place of 5:1–2)
+5:1 E. The King’s Second Letter (after 8:12)
+6:1 F. The Dream Explained (after 10:3)
+# 1 Esdras
+1:1 Josiah’s Passover and Death
+1:34 The Last Kings and the Fall of Jerusalem
+2:1 Cyrus Lets the Exiles Return
+2:16 The Building Is Stopped
+3:1 The Contest of the Three Bodyguards
+3:18 Wine Is Strongest
+4:1 The King Is Strongest
+4:13 Women Are Strongest
+4:33 Truth Is Strongest
+4:42 Zerubbabel’s Reward
+5:1 The List of Those Who Returned
+5:47 The Altar and the Foundation
+6:1 The Temple Is Begun Again
+7:1 The Temple Is Finished
+8:1 Ezra Comes to Jerusalem
+8:68 The Mixed Marriages
+9:1 The Foreign Wives Are Sent Away
+9:37 Ezra Reads the Law
+# Wisdom
+1:1 Love Righteousness
+2:1 The Reasoning of the Ungodly
+2:12 The Righteous Man Is Tested
+3:1 The Souls of the Righteous Are in God’s Hand
+4:1 An Early Death
+5:1 The Last Judgement
+6:1 Advice to Kings
+7:1 Solomon Prayed for Wisdom
+7:22 What Wisdom Is
+8:1 Wisdom as a Bride
+9:1 Solomon’s Prayer
+10:1 Wisdom from Adam to Moses
+11:1 Water for Israel, Thirst for Egypt
+11:15 God’s Patience
+12:1 God’s Patience with Canaan
+13:1 The Worship of Nature and of Idols
+14:1 The Ship and the Idol
+14:12 Where Idols Came From
+15:1 The Potter
+16:1 Beasts, Serpents and Manna
+17:1 The Darkness over Egypt
+18:1 Light for the Holy Ones
+18:5 The Death of the Firstborn
+19:1 The Sea and the New Creation
+# Prologue to Sirach
+1:1 The Grandson’s Preface
+# Sirach
+1:1 All Wisdom Is from the Lord
+2:1 Trials
+3:1 Honor Father and Mother
+3:17 Humility
+4:1 Kindness to the Poor
+4:11 Wisdom Teaches Her Children
+5:1 Do Not Trust in Wealth
+6:1 Friendship
+6:18 The Yoke of Wisdom
+7:1 Duties in the City and at Home
+8:1 Whom Not to Quarrel With
+9:1 Women
+9:10 Friends and Rulers
+10:1 Rulers and Pride
+11:1 Do Not Judge by Appearance
+11:10 Riches Come from God
+12:1 Whom to Help
+13:1 Rich and Poor
+14:1 Use What You Have
+14:20 The Search for Wisdom
+15:1 Wisdom Welcomes the Seeker
+15:11 Free Will
+16:1 The Punishment of the Wicked
+16:24 God’s Order in Creation
+17:1 The Creation of Man
+18:1 God’s Greatness and Man’s Smallness
+18:15 Self-Control
+19:1 Gossip
+20:1 Speech and Silence
+21:1 Flee from Sin
+22:1 The Fool
+22:19 How Friendship Is Lost
+23:1 A Prayer for Self-Control
+23:7 Oaths and Adultery
+24:1 Wisdom Praises Herself
+25:1 What Is Beautiful, What Is Hateful
+26:1 A Good Wife and a Bad One
+27:1 Speech Tests a Man
+28:1 Forgive Your Neighbor
+28:13 The Evil Tongue
+29:1 Loans and Hospitality
+30:1 Raising Children
+30:14 Health and Cheerfulness
+31:1 Dreams
+31:9 Travel and the Fear of the Lord
+31:18 Sacrifices of the Unjust
+32:1 The True Sacrifice
+33:1 A Prayer for Israel
+34:1 Riches
+34:12 Table Manners and Wine
+35:1 At a Banquet
+35:14 The Law
+36:1 Opposites in Creation
+36:21 Choosing a Wife
+37:1 Friends and Advisers
+38:1 The Physician
+38:16 Mourning
+38:24 The Craftsmen
+39:1 The Scribe
+39:12 All God’s Works Are Good
+40:1 The Troubles of Mankind
+41:1 Death
+41:14 Shame
+42:1 What Not to Be Ashamed Of
+42:15 God’s Works in Creation
+43:1 Sun, Moon, Stars and Weather
+44:1 In Praise of the Fathers
+45:1 Moses, Aaron and Phinehas
+46:1 Joshua, Caleb and Samuel
+47:1 David and Solomon
+48:1 Elijah, Elisha, Hezekiah and Isaiah
+49:1 Josiah and the Prophets
+50:1 Simon the High Priest
+51:1 A Thanksgiving
+51:13 How I Sought Wisdom
+# Psalm 151
+1:1 David and Goliath
+# Prayer of Manasseh
+1:1 The King Repents
+# Baruch
+1:1 The Book Is Read in Babylon
+1:15 Confession
+2:1 The Curse of the Law
+2:11 A Prayer from Exile
+3:1 A Second Prayer
+3:9 Who Has Found Wisdom?
+4:1 Wisdom Is the Law
+4:5 Jerusalem Comforts Her Children
+5:1 Jerusalem Is Comforted
+# Letter of Jeremiah
+1:1 The Letter to the Exiles
+1:8 Idols Cannot Save Themselves
+1:40 Even Their Priests Dishonor Them
+# Prayer of Azariah
+1:1 In the Furnace
+1:23 The Angel in the Fire
+1:29 The Song of the Three
+# Susanna
+1:1 Susanna and the Elders
+1:28 The Trial
+1:44 Daniel Questions the Elders
+# Bel and the Dragon
+1:1 Bel and the Priests’ Footprints
+1:23 The Dragon Is Killed
+1:28 Daniel in the Lions’ Den
+# 1 Maccabees
+1:1 Alexander and Antiochus Epiphanes
+1:41 The Law Is Forbidden
+2:1 Mattathias Rebels
+3:1 Judas Maccabeus
+4:1 Victories
+4:36 The Temple Is Rededicated
+5:1 Wars with the Neighbors
+6:1 The Death of Antiochus
+6:28 The Elephants
+7:1 Nicanor Is Defeated
+8:1 The Treaty with Rome
+9:1 The Death of Judas
+9:23 Jonathan Leads
+10:1 Alexander Balas and Demetrius
+11:1 Ptolemy, Demetrius and Tryphon
+12:1 Rome and Sparta
+12:39 Jonathan Is Captured
+13:1 Simon Leads
+13:25 The Tomb at Modein
+14:1 Simon’s Peace
+14:25 The Decree for Simon
+15:1 Antiochus VII Turns Against Simon
+16:1 John Hyrcanus and Simon’s Murder
+# 2 Maccabees
+1:1 Letters to the Jews of Egypt
+2:1 The Hidden Ark
+2:19 The Author’s Preface
+3:1 Heliodorus Is Struck in the Temple
+4:1 Jason and Menelaus
+5:1 The Temple Is Plundered
+6:1 The Temple of Zeus
+6:18 The Martyrdom of Eleazar
+7:1 The Mother and Her Seven Sons
+8:1 Judas Defeats Nicanor
+9:1 The Death of Antiochus
+10:1 The Temple Is Purified
+11:1 Lysias Makes Peace
+12:1 Wars with the Neighbors
+12:38 An Offering for the Dead
+13:1 Menelaus Is Put to Death
+14:1 Nicanor and Judas
+14:37 The Death of Razis
+15:1 Nicanor’s Day
+# 3 Maccabees
+1:1 Ptolemy in the Temple
+2:1 Simon’s Prayer
+2:25 The Mark of Dionysus
+3:1 The Decree Against the Jews
+4:1 The Jews Are Brought to Alexandria
+5:1 The Drunken Elephants
+6:1 Eleazar’s Prayer and the Two Angels
+7:1 The King’s Letter and the Feast
+# 4 Maccabees
+1:1 Reason Rules the Passions
+2:1 The Law and Desire
+3:1 David’s Thirst
+4:1 Apollonius and Antiochus
+5:1 Eleazar Before the King
+6:1 Eleazar’s Death
+7:1 In Praise of Eleazar
+8:1 The Seven Brothers
+9:1 The First and Second Brother
+10:1 The Third and Fourth Brother
+11:1 The Fifth and Sixth Brother
+12:1 The Youngest Brother
+13:1 Brotherly Love
+14:1 The Harmony of the Seven
+14:11 The Mother
+15:1 Love of Children and of God
+16:1 The Mother’s Argument
+17:1 Her Death and the Crown
+18:1 The Father’s Teaching

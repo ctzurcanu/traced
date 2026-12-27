@@ -1,0 +1,17 @@
+title: Enuma Elish
+tradition: Babylonian
+language: Akkadian
+start: -1225
+end: -1000
+when: composed probably c. 1100 BC; oldest copies 9th century BC
+disputed: true
+place:
+  name: Babylon
+  lat: 32.536
+  lon: 44.421
+  note: the poem honours Babylon and its god; the oldest copy is from Assur
+about: The Babylonian poem of Marduk’s victory over the sea, his making of the world and the founding of Babylon.
+edition:
+  label: E. A. Wallis Budge, The Babylonian Legends of the Creation (1921), public domain
+  url: https://github.com/GITenberg/The-Babylonian-Legends-of-the-Creation_9914
+  reproduced: true

@@ -1,0 +1,34 @@
+number: '1.5.1'
+title: The seventh day of rest
+status: draft
+ref: Exodus 20:8-11
+elsewhere:
+- ref: Exodus 16:22-30
+  says: No manna falls on the seventh day.
+- ref: Deuteronomy 5:12-15
+  says: Here the reason is the slavery in Egypt.
+- ref: Nehemiah 13:15-22
+  says: Nehemiah shuts the gates.
+- ref: 1 Maccabees 2:29-41
+  says: Fighting is allowed on the Sabbath.
+summary: One day in seven is set apart and no work is done.
+parts:
+- a count of days
+- a day unlike the others
+- rest
+hebrew: '“Remember the Sabbath day”: because God rested, and even slaves and animals rest.'
+greek: The same.
+variants:
+- text: atrahasis
+  where: I 206
+  says: The gods purify themselves on the 1st, 7th and 15th day of the month.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-shabbat
+    backs: tie
+    says: A link with Akkadian šapattu, the 15th day, is proposed; others doubt it.
+origin: Babylon had special days tied to the moon. A week that runs on without regard to the moon is known only from Israel.
+sources: []
+literature: []
+related: []

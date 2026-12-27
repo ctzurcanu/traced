@@ -1,0 +1,43 @@
+number: '3.6'
+title: The peace of the animals
+status: draft
+ref: Isaiah 11:1-9
+elsewhere:
+- ref: Isaiah 65:17-25
+  says: A new heaven and a new earth.
+- ref: Hosea 2:18
+  says: A covenant with the animals.
+- ref: Ezekiel 34:25-31
+  says: Wild beasts gone from the land.
+summary: In the good time, first or last, no beast harms another or man.
+parts:
+- wolf and lamb
+- a child among snakes
+- a just king
+hebrew: The wolf dwells with the lamb; a little child leads them.
+greek: The same.
+variants:
+- text: enki-ninhursag
+  where: lines 11–25
+  says: In pure Dilmun the lion does not kill, the wolf does not carry off the lamb.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-eden
+    backs: telling
+    says: 'Dilmun: “a paradisaical abode of the immortals, where sickness and death were unknown”.'
+- text: works-days
+  where: 109–126
+  says: The golden race lived without toil or grief.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-works-days
+    backs: telling
+    says: In the Golden Age the earth gave its fruit unprompted.
+origin: In Sumer and Greece it is how the world was; in Isaiah it is how it will be.
+sources: []
+literature: []
+related:
+- '3.1'
+- '17.1'

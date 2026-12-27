@@ -1,0 +1,44 @@
+number: '6.6'
+title: Never again
+status: draft
+ref: Genesis 8:21-9:11
+summary: After the flood the god accepts that humans will remain, and sets a limit to destruction.
+parts:
+- the destroyer relents
+- a promise or a new arrangement
+- the order of the seasons
+hebrew: God promises never again to destroy all life and makes a covenant with every living thing.
+greek: Follows the Hebrew closely.
+variants:
+- text: atrahasis
+  where: Tablet III, end
+  says: Enki and the birth goddess settle a new order that limits births instead of sending floods.
+  tie: shared
+  sure: medium
+  sources: []
+- text: gilgamesh-xi
+  where: Tablet XI, 183–194
+  says: Ea tells Enlil to punish by lion, wolf, famine or plague, never again by flood.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    Instead of thy making a cyclone,
+    Would that a lion had come and diminished mankind.
+    Instead of thy making a cyclone
+    Would that a wolf had come and diminished mankind.
+    Instead of thy making a cyclone
+    Would that a famine had arisen and [laid waste] the land.
+    Instead of thy making a cyclone
+    Would that Urra (the Plague god) had risen up and [laid waste] the land.
+  sources:
+  - id: wp-gilgamesh-flood
+    backs: telling
+    says: Ishtar laments her words, and Ea rebukes Enlil.
+origin: The settlement after the flood is shared. A sworn covenant with humans and animals has no known earlier parallel.
+literature:
+- lambert-millard
+- moran
+- day
+related:
+- '6.1'
+motifs: []

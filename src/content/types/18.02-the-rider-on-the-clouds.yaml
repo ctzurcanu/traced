@@ -1,0 +1,32 @@
+number: '18.2'
+title: The rider on the clouds
+status: draft
+ref: Psalms 68:1-10
+elsewhere:
+- ref: Deuteronomy 33:26
+  says: “Who rides the heavens to help you.”
+- ref: Psalms 104:3
+  says: “He makes the clouds His chariot.”
+- ref: Isaiah 19:1
+  says: He rides on a swift cloud to Egypt.
+- ref: Daniel 7:13-14
+  says: One like a son of man comes with the clouds.
+summary: The storm god drives across the sky on the clouds.
+parts:
+- clouds as a chariot
+- rain as his gift
+- a title
+hebrew: “Him who rides on the clouds.”
+greek: '“Him who rides on the sunset”: the Hebrew word was read differently.'
+variants:
+- text: baal-cycle
+  where: passim
+  says: “Rider on the Clouds” is Baal’s fixed title.
+  tie: shared
+  sure: high
+  sources: []
+origin: The title is Baal’s, given to the God of Israel. The Hebrew phrase in Psalm 68 differs from the Ugaritic by one similar consonant.
+sources: []
+literature: []
+related:
+- '11.4'

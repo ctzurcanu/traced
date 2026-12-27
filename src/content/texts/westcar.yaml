@@ -1,0 +1,17 @@
+title: Papyrus Westcar
+tradition: Egyptian
+language: Egyptian
+start: -1650
+end: -1550
+when: copy c. 1650–1550 BC
+disputed: true
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.25
+  note: setting of the tales; the find-spot is unknown
+about: Tales of magicians told at the court of Khufu.
+edition:
+  label: Wikipedia, “Westcar Papyrus”
+  url: https://en.wikipedia.org/wiki/Westcar_Papyrus
+  reproduced: false

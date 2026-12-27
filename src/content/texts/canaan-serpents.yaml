@@ -1,0 +1,17 @@
+title: Bronze serpents of Canaan
+tradition: Canaanite
+language: objects, not a text
+start: -1650
+end: -1150
+when: Late Bronze Age
+disputed: true
+place:
+  name: Megiddo
+  lat: 32.585
+  lon: 35.184
+  note: one of several find-spots, with Gezer, Hazor and Shechem
+about: Bronze snakes found in Canaanite cult places.
+edition:
+  label: Wikipedia, “Nehushtan”
+  url: https://en.wikipedia.org/wiki/Nehushtan
+  reproduced: false

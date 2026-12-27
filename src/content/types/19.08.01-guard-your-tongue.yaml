@@ -1,0 +1,16 @@
+number: '19.8.1'
+title: Guard your tongue
+status: draft
+ref: Sirach 28:13-26
+summary: Words can heal, betray or kill; better to say too little.
+variants:
+- text: ahiqar
+  where: sayings
+  says: Guard your mouth more than all else; a word is a bird, and no one can catch it once it is out.
+  tie: shared
+  sure: high
+- text: amenemope
+  where: chapter 3
+  says: Do not start a quarrel with the hot-mouthed; sleep a night before you speak.
+  tie: shared
+  sure: medium

@@ -1,0 +1,17 @@
+title: Epic of Gilgamesh, standard version
+tradition: Babylonian
+language: Akkadian
+start: -1200
+end: -630
+when: edited c. 1200–1000 BC; main copies 7th century BC
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.152
+  note: the library of Ashurbanipal, find place of the main copies
+about: The twelve-tablet edition. Tablet XI tells the flood, taken over from Atrahasis, and the loss of the plant of youth.
+edition:
+  label: E. A. Wallis Budge, The Babylonian Story of the Deluge and the Epic of Gilgamish (1920), public domain
+  url: https://github.com/GITenberg/The-Babylonian-Story-of-the-Deluge-as-Told-by-Assyrian-Tablets-from-Nineveh-The-Discovery-of-t__7096
+  reproduced: true

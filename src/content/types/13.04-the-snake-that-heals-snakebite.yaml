@@ -1,0 +1,31 @@
+number: '13.4'
+title: The snake that heals snakebite
+status: draft
+ref: Numbers 21:4-9
+elsewhere:
+- ref: 2 Kings 18:4
+  says: Hezekiah breaks the bronze snake, called Nehushtan.
+- ref: Wisdom 16:5-14
+  says: They were saved not by what they saw but by God.
+summary: The image of a snake protects against snakes.
+parts:
+- a plague of snakes
+- a snake of bronze on a pole
+- those who look at it live
+hebrew: Moses makes a bronze serpent; whoever looks at it lives.
+greek: The same story.
+variants:
+- text: canaan-serpents
+  where: finds at Megiddo, Gezer, Hazor, Shechem
+  says: Bronze snakes stood in Canaanite cult places.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-nehushtan
+    backs: tie
+    says: Lists the Canaanite finds, and Egypt’s use of serpent images against snakebite.
+origin: 'An image that turns away what it shows: a practice known in Egypt. The object itself stood in the temple until Hezekiah broke it.'
+sources: []
+literature: []
+related:
+- '3.3'

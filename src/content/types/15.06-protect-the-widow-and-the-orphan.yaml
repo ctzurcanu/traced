@@ -1,0 +1,52 @@
+number: '15.6'
+title: Protect the widow and the orphan
+status: draft
+ref: Exodus 22:21-27
+elsewhere:
+- ref: Deuteronomy 24:17-22
+  says: What is left in the field is for them.
+- ref: Isaiah 1:17
+  says: “Defend the fatherless, plead for the widow.”
+- ref: Psalms 68:5
+  says: “Father of the fatherless.”
+- ref: Sirach 4:1-10
+  says: “Be like a father to the orphans.”
+- ref: Letter of Jeremiah 1:38
+  says: Idols cannot pity a widow.
+summary: Those without a man to defend them are under the care of god and king.
+parts:
+- widow, orphan, foreigner, poor
+- the strong who oppress them
+- a god who hears their cry
+hebrew: “If they cry out to Me, I will surely hear.”
+greek: The same.
+variants:
+- text: ur-nammu
+  where: prologue
+  says: The orphan was not handed over to the rich, nor the widow to the powerful.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ur-nammu
+    backs: telling
+    says: Quotes this claim from the prologue.
+- text: hammurabi
+  where: prologue and epilogue
+  says: That the strong may not oppress the weak, and to give justice to orphan and widow.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-hammurabi
+    backs: telling
+    says: The king is “to prevent the strong from oppressing the weak”.
+- text: kirta
+  where: tablet 3
+  says: A son accuses the sick king of failing the widow and the orphan.
+  tie: shared
+  sure: medium
+  sources: []
+origin: A fixed duty of the just king across the region. The Bible lays it on everyone, and adds the foreigner.
+sources: []
+literature: []
+related:
+- '17.1'

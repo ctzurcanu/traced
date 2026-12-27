@@ -1,0 +1,38 @@
+number: '14.3'
+title: The army struck in one night
+status: draft
+ref: 2 Kings 18:13-19:37
+elsewhere:
+- ref: Isaiah 36:1-37:38
+  says: The same chapters again.
+- ref: 2 Chronicles 32:1-23
+  says: A shorter version.
+- ref: Tobit 1:18-21
+  says: Sennacherib comes home angry, and is killed.
+- ref: Sirach 48:18-22
+  says: “His angel wiped them out.”
+- ref: 2 Maccabees 8:19
+  says: Judas encourages his men with it.
+summary: A great army at the gate is gone by morning, without a battle.
+parts:
+- a siege or invasion
+- a prayer or oracle
+- death in the night
+- the proud king goes home
+hebrew: The angel of the Lord kills 185,000 Assyrians before Jerusalem.
+greek: The same story.
+variants:
+- text: sennacherib
+  where: third campaign
+  says: Hezekiah is shut up “like a bird in a cage” and pays tribute; no capture of the city is claimed.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-siege
+    backs: tie
+    says: Sets the prism, Herodotus and the Bible side by side as accounts of the same campaign.
+origin: Here the other texts are not models but independent reports of one event of 701 BC. They agree on the campaign and tribute, not on the ending.
+sources: []
+literature: []
+related:
+- '14.4'

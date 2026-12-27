@@ -1,0 +1,24 @@
+number: '9.9'
+title: Swallowed by the great fish
+status: draft
+ref: Jonah 1:1-2:10
+elsewhere:
+- ref: 3 Maccabees 6:8
+  says: Jonah in the belly of the sea monster.
+- ref: Tobit 14:4
+  says: Tobit trusts Jonah’s word on Nineveh (in the Greek of the Vatican manuscript).
+summary: A man thrown into the sea is swallowed by a monster and comes out alive.
+parts:
+- flight by ship
+- a storm sent for one man
+- the lot falls on him
+- three days inside
+- back on land
+hebrew: Jonah flees from Joppa and is three days in the “great fish”.
+greek: The fish is a ketos, the Greek word for a sea monster.
+variants: []
+origin: The Greek tale of the monster was placed at Joppa itself, Jonah’s harbour. Which side told it first is not known.
+sources: []
+literature: []
+related:
+- '1.6'

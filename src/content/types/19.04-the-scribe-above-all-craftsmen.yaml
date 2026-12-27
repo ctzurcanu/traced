@@ -1,0 +1,26 @@
+number: '19.4'
+title: The scribe above all craftsmen
+status: draft
+ref: Sirach 38:24-39:11
+elsewhere: []
+summary: Each craft is described with its toil, to show that only the scribe is free.
+parts:
+- a list of trades
+- sweat, smell and tiredness
+- the scribe serves great men
+greek: The farmer, the engraver, the smith and the potter hold up the world, but only the scribe has leisure for wisdom.
+variants:
+- text: trades
+  where: whole text
+  says: The smith stinks, the potter is under the earth while alive; “there is no trade without a master, except the scribe’s”.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-trades
+    backs: tie
+    says: Sirach 38:24–39:11 is said to refer to it.
+origin: An Egyptian school classic. Ben Sira keeps the plan, but speaks of the craftsmen with respect.
+sources: []
+literature: []
+related:
+- '19.1'

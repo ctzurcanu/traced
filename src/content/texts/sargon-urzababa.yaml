@@ -1,0 +1,17 @@
+title: Sargon and Ur-Zababa
+tradition: Sumerian
+language: Sumerian
+start: -2000
+end: -1700
+when: Old Babylonian copies
+disputed: true
+place:
+  name: Nippur
+  lat: 32.13
+  lon: 45.23
+  note: scribal centre; one of the find-spots
+about: How the cup-bearer Sargon escaped the king who feared him.
+edition:
+  label: Wikipedia, “Sargon of Akkad”
+  url: https://en.wikipedia.org/wiki/Sargon_of_Akkad
+  reproduced: false

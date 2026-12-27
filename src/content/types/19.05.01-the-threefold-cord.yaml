@@ -1,0 +1,27 @@
+number: '19.5.1'
+title: The threefold cord
+status: draft
+ref: Ecclesiastes 4:9-12
+elsewhere: []
+summary: Two are better than one, and a rope of three strands does not break.
+parts:
+- two on a journey
+- warmth and help
+- the rope of three strands
+hebrew: “A cord of three strands is not quickly broken.”
+greek: The same.
+variants:
+- text: gilgamesh-huwawa
+  where: Gilgamesh and Huwawa; standard version V
+  says: 'Gilgamesh to Enkidu: two together will not die; a three-ply rope is not easily cut.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-gilgamesh
+    backs: tie
+    says: The saying appears in both (the page itself asks for a citation).
+origin: 'A proverb that travelled. The setting is the same too: companionship in danger.'
+sources: []
+literature: []
+related:
+- '20.3'

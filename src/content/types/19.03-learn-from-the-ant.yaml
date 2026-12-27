@@ -1,0 +1,31 @@
+number: '19.3'
+title: Learn from the ant
+status: draft
+ref: Proverbs 6:6-11
+elsewhere:
+- ref: Proverbs 30:24-28
+  says: Ants, badgers, locusts, lizards.
+- ref: Job 12:7-10
+  says: “Ask the animals, and they will teach you.”
+summary: An animal shows people how to live.
+parts:
+- a small animal
+- work in summer
+- the lazy man in need
+hebrew: “Go to the ant, you sluggard.”
+greek: The bee is added after the ant.
+variants:
+- text: ahiqar
+  where: sayings
+  says: Animals talk and teach in many of his sayings.
+  tie: shared
+  sure: low
+  sources:
+  - id: wp-ahiqar
+    backs: tie
+    says: Some of his sayings resemble Proverbs.
+origin: Greek fables tell of the ant and the idle cicada or beetle; they were written down later. Which way they travelled is not known.
+sources: []
+literature: []
+related:
+- '17.5'

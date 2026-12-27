@@ -1,0 +1,36 @@
+number: '15.4.2'
+title: The ox that gores
+status: draft
+ref: Exodus 21:28-36
+elsewhere: []
+summary: If an ox kills, everything depends on whether its owner had been warned.
+parts:
+- an ox that gores
+- a warned owner
+- 'two oxen: the price is shared'
+hebrew: The ox is stoned; a warned owner is guilty. If ox kills ox, both owners share the price.
+greek: The same law.
+variants:
+- text: eshnunna
+  where: laws 53–55
+  says: If ox kills ox, the owners divide the price of the living one and the carcass; a warned owner pays.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-eshnunna
+    backs: telling
+    says: Damage by a goring ox is one group of its laws.
+- text: hammurabi
+  where: laws 250–252
+  says: No claim for a first goring; a warned owner pays half a mina.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-hammurabi
+    backs: tie
+    says: The page discusses possible influence on the Covenant Code of Exodus.
+origin: The rule for ox against ox is nearly word for word that of Eshnunna. Such an exact match in an unusual case is among the best evidence of a shared legal tradition.
+sources: []
+literature: []
+related:
+- '15.4.1'

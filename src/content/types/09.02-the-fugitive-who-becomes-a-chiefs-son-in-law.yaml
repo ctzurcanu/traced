@@ -1,0 +1,32 @@
+number: '9.2'
+title: The fugitive who becomes a chief’s son-in-law
+status: draft
+ref: Exodus 2:11-25
+elsewhere:
+- ref: Genesis 29:1-30
+  says: Jacob flees his brother, meets Rachel at the well and serves her father.
+- ref: 1 Kings 11:14-22
+  says: Hadad of Edom flees to Pharaoh and marries into his family.
+summary: A man of the court flees a ruler’s anger, is taken in by a foreign chief, marries his daughter, and later returns.
+parts:
+- flight for fear of the king
+- welcome by a foreign chief
+- marriage to a daughter
+- call to return
+hebrew: Moses kills an Egyptian, flees to Midian, helps the daughters of Reuel at the well and marries Zipporah.
+greek: The same story.
+variants:
+- text: sinuhe
+  where: B 1–100
+  says: Sinuhe flees, and a prince of Syria gives him his eldest daughter and a choice of land.
+  tie: shared
+  sure: low
+  sources:
+  - id: wp-sinuhe
+    backs: telling
+    says: A chief in Syria takes him in and marries him to his eldest daughter. The page compares him with Joseph, David and Jonah, not with Moses.
+origin: The same frame of flight, welcome and return. It may only show how such lives were told.
+sources: []
+literature: []
+related:
+- '9.1'

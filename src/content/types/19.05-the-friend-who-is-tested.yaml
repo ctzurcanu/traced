@@ -1,0 +1,40 @@
+number: '19.5'
+title: The friend who is tested
+status: draft
+ref: Sirach 6:5-17
+elsewhere:
+- ref: Proverbs 17:17
+  says: “A friend loves at all times.”
+- ref: Sirach 12:8-18
+  says: The enemy in good and bad days.
+- ref: Sirach 37:1-6
+  says: A friend in name only.
+summary: Many are friends at table; few in trouble.
+parts:
+- test before trust
+- friends of the good days
+- a faithful friend is a treasure
+greek: “A faithful friend is a strong defense.”
+variants:
+- text: theognis
+  where: lines 73–128, 643–644, 697–698
+  says: Few companions can be trusted; many are friends over the wine bowl, few in trouble.
+  tie: shared
+  sure: medium
+  sources:
+  - id: corley
+    backs: tie
+    says: J. T. Sanders holds that Ben Sira “did, indeed, read and use” Theognis; H.-V. Kieweler doubts the parallels.
+- text: theodicy
+  where: passim
+  says: The friend answers the sufferer with praise and blame in turn.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-theodicy
+    backs: telling
+    says: A dialogue between two friends.
+origin: 'The closest texts are Greek: the poems under the name of Theognis have much the same advice. Whether Ben Sira read them is debated.'
+sources: []
+literature: []
+related: []

@@ -1,0 +1,49 @@
+number: '3.1'
+title: The garden of the gods
+status: draft
+ref: Genesis 2:8-9
+summary: A blessed place far away, with fresh water, wonderful trees, and no sickness or death.
+parts:
+- a distant, pure land
+- water and trees
+- closeness to a god
+hebrew: God plants a garden in Eden, in the east.
+greek: The garden becomes a “paradise” (paradeisos), a Persian loanword for a walled park.
+variants:
+- text: enki-ninhursag
+  where: opening
+  says: Dilmun is a pure land without sickness or old age, and it receives sweet water.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-eden
+    backs: tie
+    says: Calls the garden of the gods “the oldest Sumerian analog of the Garden of Eden”; Dilmun knew no sickness or death.
+- text: gilgamesh-xi
+  where: Tablet IX, end
+  says: Beyond the mountain of the sunrise Gilgamesh finds trees that bear jewels.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-eden
+    backs: tie
+    says: Utnapishtim lives at the mouths of the rivers, near where Eden is placed.
+- text: works-days
+  where: lines 109–120
+  says: A first, golden race lives without toil or grief, fed by the unforced earth.
+  tie: similar
+  sure: medium
+  excerpt: 'First of all the deathless gods who dwell on Olympus made a golden race of mortal men who lived in the time of Cronos when he was reigning in heaven. And they lived like gods without sorrow of heart, remote and free from toil and grief: miserable age rested not on them; but with legs and arms never failing they made merry with feasting beyond the reach of all evils. When they died, it was as though they were overcome with sleep, and they had all good things; for the fruitful earth unforced bare them fruit abundantly and without stint. They dwelt in ease and peace upon their lands with many good things, rich in flocks and loved by the blessed gods.'
+  sources:
+  - id: wp-works-days
+    backs: telling
+    says: In the Golden Age the earth gave its fruit unprompted.
+origin: 'The theme is widespread. Dilmun is the closest early text, but its paradise is partly a matter of translation: some scholars read its opening as a land that is not yet alive.'
+literature:
+- kramer
+- george
+- day
+related:
+- '3.2'
+- '4.1'
+motifs: []

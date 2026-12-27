@@ -1,0 +1,38 @@
+number: '16.2'
+title: Food for the god
+status: draft
+ref: Leviticus 1:1-3:17
+elsewhere:
+- ref: Numbers 28:1-8
+  says: “My food”, twice a day.
+- ref: Psalms 50:7-15
+  says: “If I were hungry, I would not tell you.”
+- ref: Isaiah 1:10-17
+  says: “I am full of the burnt offerings of rams.”
+- ref: Bel and the Dragon 1:3-22
+  says: Who eats the food set before Bel?
+- ref: Sirach 32:1-9
+  says: Keeping the law is the true offering.
+summary: Gifts of meat, bread and wine are brought to a god, who smells or eats them.
+parts:
+- daily offerings
+- burnt and shared sacrifices
+- a pleasing smell
+hebrew: Burnt, grain and peace offerings, “a pleasing aroma to the Lord”.
+greek: Peace offerings become “sacrifice of salvation”.
+variants:
+- text: gilgamesh-xi
+  where: XI 161–163
+  says: The gods smell the sweet savour and gather like flies.
+  tie: shared
+  sure: high
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Sets side by side the savour smelled by the gods in Gilgamesh and by YHWH in Genesis 8.
+origin: Israel shares the offerings and some of their names with Ugarit. Several biblical voices deny that God needs food.
+sources: []
+literature: []
+related:
+- '6.5'
+- '16.5'

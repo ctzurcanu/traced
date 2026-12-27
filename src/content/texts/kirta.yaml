@@ -1,0 +1,17 @@
+title: Epic of Kirta
+tradition: Ugaritic
+language: Ugaritic
+start: -1400
+end: -1200
+when: tablets of the 14th or 13th century BC
+disputed: false
+place:
+  name: Ugarit
+  lat: 35.602
+  lon: 35.782
+  note: find-spot
+about: A king without heirs is sent by a dream to win a bride.
+edition:
+  label: Wikipedia, “Epic of Kirta”
+  url: https://en.wikipedia.org/wiki/Epic_of_Kirta
+  reproduced: false

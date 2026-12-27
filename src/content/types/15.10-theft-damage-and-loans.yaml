@@ -1,0 +1,10 @@
+number: '15.10'
+title: Theft, damage and loans
+status: draft
+summary: What must be paid back for what was stolen, spoiled, lent or lost.
+variants:
+- text: hammurabi
+  where: laws 6–25 and 53–58
+  says: Stolen goods are repaid many times over, and a flooded or grazed field is made good.
+  tie: shared
+  sure: high

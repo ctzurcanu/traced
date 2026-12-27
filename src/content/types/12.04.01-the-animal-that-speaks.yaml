@@ -1,0 +1,26 @@
+number: '12.4.1'
+title: The animal that speaks
+status: draft
+ref: Numbers 22:21-35
+elsewhere:
+- ref: Genesis 3:1-5
+  says: The serpent speaks to the woman.
+summary: A beast is given speech and tells its master what he does not see.
+parts:
+- an animal that knows more than its rider
+- sudden speech
+- a warning
+hebrew: Balaam’s donkey sees the angel, is beaten three times, and answers.
+greek: The same story.
+variants:
+- text: iliad
+  where: 19.404–424
+  says: The horse Xanthus is given speech by Hera and tells Achilles of his death.
+  tie: similar
+  sure: medium
+  sources: []
+origin: Speaking animals are common in tales. The two scenes share the mount that warns its rider, but no connection is shown.
+sources: []
+literature: []
+related:
+- '3.3'

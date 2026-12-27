@@ -1,0 +1,4 @@
+- Septuagint: eliranwong/LXX-Swete-1930 has a cleaner Genesis than nathans/lxx-swete, which has many scanning errors.
+- Quote a translation only when it is in the public domain; summarise and link the others.
+- Swete's verse numbers differ from the English ones, most of all in Sirach, Jeremiah and the additions: match before showing them side by side.
+- Cite only pages that were opened, and say whether the page supports the tie or only what the other text says.

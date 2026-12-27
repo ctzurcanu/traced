@@ -1,0 +1,51 @@
+number: '6.7'
+title: What becomes of the survivor
+status: draft
+ref: Genesis 9:1, 28-29
+summary: 'The survivor receives a gift from the god: endless life, or a blessing.'
+parts:
+- the survivor before the god
+- a blessing
+- a new home, or an ordinary death
+hebrew: Noah is blessed with many descendants, lives 950 years and dies.
+greek: Follows the Hebrew closely.
+variants:
+- text: sumerian-flood
+  where: column VI
+  says: Ziusudra is given life like a god and settled in Dilmun.
+  tie: similar
+  sure: high
+  excerpt: |-
+    Life like (that of) a god he gives to him,
+    An eternal soul like (that of) a god he creates for him.
+  sources:
+  - id: wp-eridu
+    backs: telling
+    says: He is given “breath eternal” and made to dwell in Dilmun.
+- text: gilgamesh-xi
+  where: Tablet XI, 198–204
+  says: Uta-napishti and his wife become like gods, far away at the mouth of the rivers.
+  tie: similar
+  sure: high
+  excerpt: |-
+    Formerly Uta-Napishtim was a man merely,
+    But now let Uta-Napishtim and his wife be like unto the gods, ourselves.
+    Uta-Napishtim shall dwell afar off, at the mouth of the rivers.
+  sources:
+  - id: cambridge-nations
+    backs: tie
+    says: The flood heroes “win eternal life and are removed from the human sphere”, and no peoples descend from them.
+links:
+- from: sumerian-flood
+  to: gilgamesh-xi
+  tie: shared
+  sure: high
+  note: The hero’s immortality is part of the older tradition.
+origin: A clear difference within a shared story. In Genesis it is Enoch, not Noah, who is taken by God.
+literature:
+- george
+- day
+related:
+- '4.1'
+- '4.2.1'
+motifs: []

@@ -1,0 +1,43 @@
+number: '9.3'
+title: The youngest is chosen king
+status: draft
+ref: 1 Samuel 16:1-13
+elsewhere:
+- ref: 1 Samuel 9:1-10:16
+  says: Saul looks for donkeys and finds a kingdom.
+- ref: Psalm 151 1:1-5
+  says: “I was small among my brothers.”
+- ref: Judges 6:15
+  says: “I am the least in my father’s house.”
+summary: Against all expectation a god picks the youngest, or someone of no family, to rule.
+parts:
+- older brothers passed over
+- 'a humble task: herding, gardening'
+- the god’s own choice
+- the spirit or favour of the god
+hebrew: Samuel passes over seven sons of Jesse and anoints the shepherd boy.
+greek: The same story.
+variants:
+- text: sargon-birth
+  where: lines 8–12
+  says: While he was a gardener, Ishtar loved him, and he became king.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-sargon
+    backs: telling
+    says: Akki made him a gardener; Ishtar granted him her love and he became king.
+- text: hattusili
+  where: §§1–4
+  says: The youngest and sickly child is given to Ishtar, who makes him king over his nephew.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-hattusili
+    backs: telling
+    says: He was the youngest of four children, and Ishtar saved him when he was sickly. The page does not mention David.
+origin: A way in which kings without a clear right to the throne explained it, from Anatolia to Assyria.
+sources: []
+literature: []
+related:
+- '9.1'

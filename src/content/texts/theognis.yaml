@@ -1,0 +1,17 @@
+title: Theognis, Elegies
+tradition: Greek
+language: Greek
+start: -600
+end: -480
+when: 6th or early 5th century BC
+disputed: true
+place:
+  name: Megara
+  lat: 37.996
+  lon: 23.343
+  note: the poet’s city
+about: Poems of advice to a young friend, collected under one name.
+edition:
+  label: J. Corley, Ben Sira’s Teaching on Friendship (2002, open-access edition 2020)
+  url: https://mural.maynoothuniversity.ie/14430/1/Corley.pdf
+  reproduced: false

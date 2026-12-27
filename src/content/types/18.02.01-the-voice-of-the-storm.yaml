@@ -1,0 +1,32 @@
+number: '18.2.1'
+title: The voice of the storm
+status: draft
+ref: Psalms 29:1-11
+elsewhere:
+- ref: Exodus 19:16-20
+  says: Thunder on Sinai.
+- ref: Job 37:1-13
+  says: The voice in the thunder.
+summary: A god’s thunder shakes mountains, trees and desert, and the heavenly ones bow to him.
+parts:
+- the sons of the gods give glory
+- seven thunders
+- Lebanon and its cedars
+- enthroned over the flood
+hebrew: Seven times “the voice of the Lord”.
+greek: “Bring to the Lord young rams” is added in verse 1, and a note that it is for the last day of Booths.
+variants:
+- text: baal-cycle
+  where: KTU 1.4 vii
+  says: Baal gives his holy voice, the earth shakes, the high places leap, the cedars bend.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-psalm29
+    backs: tie
+    says: 'F. M. Cross: scholars have long seen dependence on Canaanite myth, the Baal Cycle above all.'
+origin: It has been called a Baal hymn with the name changed. At least it is written in the language of such hymns.
+sources: []
+literature: []
+related:
+- '1.6'

@@ -1,0 +1,17 @@
+title: Annals of Sennacherib
+tradition: Assyrian
+language: Akkadian
+start: -700
+end: -690
+when: c. 700–690 BC
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: the king’s capital
+about: The Assyrian king’s own account of his campaign against Judah.
+edition:
+  label: Wikipedia, “Assyrian siege of Jerusalem”
+  url: https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem
+  reproduced: false

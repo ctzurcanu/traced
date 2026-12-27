@@ -1,0 +1,17 @@
+title: Laws of Eshnunna
+tradition: Babylonian
+language: Akkadian
+start: -1930
+end: -1770
+when: c. 1930–1770 BC
+disputed: true
+place:
+  name: Eshnunna
+  lat: 33.49
+  lon: 44.73
+  note: the city whose laws these are; the tablets come from Tell Harmal
+about: A law collection older than Hammurabi’s, with rules on injuries and goring oxen.
+edition:
+  label: Wikipedia, “Laws of Eshnunna”
+  url: https://en.wikipedia.org/wiki/Laws_of_Eshnunna
+  reproduced: false

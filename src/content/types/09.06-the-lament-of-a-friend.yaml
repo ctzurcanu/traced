@@ -1,0 +1,27 @@
+number: '9.6'
+title: The lament of a friend
+status: draft
+ref: 2 Samuel 1:17-27
+elsewhere: []
+summary: A hero mourns his friend as one mourns a wife or a brother.
+parts:
+- the names of the dead
+- nature called to mourn
+- love between friends
+hebrew: “How the mighty have fallen!” Mountains of Gilboa, have no dew.
+greek: The same song.
+variants:
+- text: gilgamesh-viii
+  where: Tablet VIII
+  says: Gilgamesh calls on mountains, rivers, animals and Uruk to weep for Enkidu.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-gilgamesh
+    backs: telling
+    says: He calls on mountains, forests, rivers, animals and the city to mourn.
+origin: A lament with fixed forms of its own. The two friendships are often set side by side; a direct link is not shown.
+sources: []
+literature: []
+related:
+- '7.3.1'

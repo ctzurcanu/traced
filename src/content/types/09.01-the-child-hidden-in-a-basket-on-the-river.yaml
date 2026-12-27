@@ -1,0 +1,32 @@
+number: '9.1'
+title: The child hidden in a basket on the river
+status: draft
+ref: Exodus 2:1-10
+elsewhere: []
+summary: A child in danger is set on the water in a sealed basket, found, and grows up to lead a people.
+parts:
+- a hidden birth
+- a basket of reeds sealed with pitch
+- the river
+- a finder who raises the child
+hebrew: Moses is laid in a basket (tevah, the word used for Noah’s ark) and found by Pharaoh’s daughter.
+greek: The basket is called thibis, and Noah’s ark kibotos, so the link between the two is lost.
+variants:
+- text: sargon-birth
+  where: opening lines
+  says: “She set me in a basket of rushes, with bitumen she sealed my lid.” Akki the water-drawer raises him.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-moses
+    backs: tie
+    says: Links the discovery of Moses to the legend of Sargon, a familiar motif of rulers of humble origin.
+  - id: wp-sargon
+    backs: telling
+    says: 'Gives the legend: born in secret, set in the river, raised by Akki.'
+origin: The match in detail is close. The Sargon legend is known only from copies of the 7th century BC, so which way the motif travelled is open.
+sources: []
+literature: []
+related:
+- '12.1'
+- '9.3'

@@ -1,0 +1,29 @@
+number: '11.2'
+title: A night’s wrestling for a blessing
+status: draft
+ref: Genesis 32:22-32
+elsewhere:
+- ref: Hosea 12:3-4
+  says: “He struggled with the angel and prevailed.”
+- ref: Wisdom 10:12
+  says: Wisdom gave him victory in his hard contest.
+summary: A man wrestles with a being of the night at a crossing, holds it until dawn and wins a blessing.
+parts:
+- a river crossing at night
+- an unnamed opponent
+- the opponent must leave by dawn
+- a blessing or a new name
+hebrew: Jacob wrestles until daybreak at the Jabbok, is lamed, and is named Israel.
+greek: The same story; “Peniel” is translated as “the form of God”.
+variants:
+- text: odyssey
+  where: 4.351–570
+  says: Menelaus holds the shape-changing Proteus until he tells what he knows.
+  tie: similar
+  sure: low
+  sources: []
+origin: 'Older than its setting, many think: a river spirit that must be gone by dawn. No written source has been found.'
+sources: []
+literature: []
+related:
+- '11.1'

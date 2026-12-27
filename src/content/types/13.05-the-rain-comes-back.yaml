@@ -1,0 +1,41 @@
+number: '13.5'
+title: The rain comes back
+status: draft
+ref: 1 Kings 17:1-18:46
+elsewhere:
+- ref: Jeremiah 14:1-22
+  says: A prayer in drought.
+- ref: Zechariah 10:1
+  says: “Ask the Lord for rain.”
+summary: A drought shows which god commands the rain.
+parts:
+- a drought announced
+- prophets or priests cry out and cut themselves
+- fire or rain as the answer
+hebrew: Elijah against the prophets of Baal on Carmel; then rain.
+greek: The same story, with chapters 20 and 21 of the book in the other order.
+variants:
+- text: aqhat
+  where: KTU 1.19 i
+  says: '“Seven years may Baal fail … no dew, no rain”: Danel’s curse over the land.'
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-aqhat
+    backs: telling
+    says: After Aqhat’s death a drought begins.
+- text: baal-cycle
+  where: KTU 1.5–1.6
+  says: When Baal is dead the furrows are dry; when he lives the heavens rain oil.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Mot eats Baal; Anat destroys Mot; Baal returns and rules again.
+origin: The story turns Baal’s own field, storm and rain, against him, and so shows that it knows his myths.
+sources: []
+literature: []
+related:
+- '13.1'
+- '18.2.1'

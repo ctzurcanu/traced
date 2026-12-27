@@ -1,0 +1,31 @@
+number: '5.3'
+title: The founders of the arts
+status: draft
+ref: Genesis 4:19-24
+summary: Named individuals before the flood begin music, metalwork and herding.
+parts:
+- a named founder for each craft
+- before the flood
+- a family or group of them
+hebrew: Jabal, Jubal and Tubal-cain are the first herder, musician and smith.
+greek: Follows the Hebrew; Tubal-cain is called simply Thobel.
+variants:
+- text: bit-meseri
+  where: list of sages
+  says: Seven sages, created in the river, keep the plans of heaven and earth in order before the flood.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-apkallu
+    backs: telling
+    says: The seven sages and their figures in the ritual.
+origin: The idea that civilisation began before the flood is shared. Genesis makes the founders ordinary humans.
+literature:
+- kvanvig
+- westermann
+related:
+- '5.2'
+- '4.2.1'
+motifs:
+- id: A1400
+  name: Acquisition of human culture

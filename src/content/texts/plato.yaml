@@ -1,0 +1,17 @@
+title: Plato
+tradition: Greek
+language: Greek
+start: -385
+end: -350
+when: 4th century BC
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: his school was there
+about: The dialogues, among them Phaedo and Republic.
+edition:
+  label: Wikipedia, “Book of Wisdom”
+  url: https://en.wikipedia.org/wiki/Book_of_Wisdom
+  reproduced: false

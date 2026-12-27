@@ -1,0 +1,11 @@
+number: '1.9'
+title: Everything has its order
+status: draft
+ref: Sirach 43:1-33
+summary: Sun, moon, seasons and opposites each keep the place they were given.
+variants:
+- text: enuma-elish
+  where: tablet V
+  says: Marduk gives the stars, the moon and the months their places and their rules.
+  tie: shared
+  sure: medium

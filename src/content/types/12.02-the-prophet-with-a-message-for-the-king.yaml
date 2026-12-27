@@ -1,0 +1,46 @@
+number: '12.2'
+title: The prophet with a message for the king
+status: draft
+ref: Amos 7:10-17
+elsewhere:
+- ref: 2 Samuel 12:1-15
+  says: 'Nathan: “You are the man!”'
+- ref: 1 Kings 22:1-28
+  says: Micaiah against four hundred.
+- ref: Jeremiah 36:1-32
+  says: The king burns the scroll.
+- ref: Jeremiah 23:9-40
+  says: On false prophets.
+summary: 'Someone without power stands before power and says: thus says the god.'
+parts:
+- 'a sender: the god'
+- a messenger, often unwilling
+- words in the god’s own “I”
+- officials who report or silence him
+hebrew: The priest Amaziah reports Amos to the king and sends him away; “I was no prophet, but a herdsman”.
+greek: The same.
+variants:
+- text: mari
+  where: letters to Zimri-Lim
+  says: 'Officials write down what a prophet of Dagan or Adad said to the king: a promise, a demand, a warning.'
+  tie: shared
+  sure: high
+  sources:
+  - id: nissinen
+    backs: tie
+    says: The oracles reached the king through others; the thousand years between Mari and the Bible make direct comparison difficult.
+- text: assyrian-prophecy
+  where: oracles of Ishtar of Arbela
+  says: '“Fear not, Esarhaddon”: the goddess speaks through named women and men.'
+  tie: shared
+  sure: high
+  sources:
+  - id: nissinen
+    backs: telling
+    says: Oracles to Esarhaddon and Ashurbanipal were found at Nineveh; some were kept in the royal archive.
+origin: Prophecy was a known institution from the Euphrates to the sea. What stands out in Israel is that whole books of it were kept, and that so much of it speaks against king and people.
+sources: []
+literature: []
+related:
+- '12.1'
+- '17.3'

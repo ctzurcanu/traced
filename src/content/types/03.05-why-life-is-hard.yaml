@@ -1,0 +1,38 @@
+number: '3.5'
+title: Why life is hard
+status: draft
+ref: Genesis 3:14-20
+summary: Pain, toil and death are explained by something that happened long ago.
+parts:
+- an earlier, easier life
+- an offence
+- lasting hardship
+hebrew: Pain in childbirth, thorns in the field and return to dust follow from the disobedience.
+greek: Follows the Hebrew closely.
+variants:
+- text: atrahasis
+  where: Tablet III, end
+  says: After the flood the gods bring in barrenness and infant death to limit people.
+  tie: similar
+  sure: medium
+  sources: []
+- text: works-days
+  where: lines 90–105
+  says: Before the jar was opened, people lived free from toil and sickness.
+  tie: similar
+  sure: medium
+  excerpt: For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men.
+  sources:
+  - id: wp-works-days
+    backs: telling
+    says: Hesiod’s own age, the iron one, is marked by toil and hardship.
+origin: Explaining hardship by a past event is widespread. No single source is likely.
+literature:
+- westermann
+- day
+related:
+- '2.3'
+- '3.2.1'
+motifs:
+- id: A1346
+  name: Man to earn bread by sweat of his brow

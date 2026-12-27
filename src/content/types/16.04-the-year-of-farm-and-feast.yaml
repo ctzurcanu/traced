@@ -1,0 +1,33 @@
+number: '16.4'
+title: The year of farm and feast
+status: draft
+ref: Leviticus 23:1-44
+elsewhere:
+- ref: Exodus 23:14-19
+  says: Three feasts a year.
+- ref: Deuteronomy 16:1-17
+  says: At the one chosen place.
+- ref: Ruth 1:22
+  says: “At the beginning of the barley harvest.”
+summary: The holy days follow the farmer’s year.
+parts:
+- barley, wheat, fruit
+- first fruits
+- feasts at set times
+hebrew: Unleavened Bread at the barley harvest, Weeks at the wheat, Booths at the ingathering.
+greek: The same.
+variants:
+- text: gezer
+  where: whole tablet
+  says: Two months of ingathering, two of sowing … a month of barley harvest, a month of harvest and measuring.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-gezer
+    backs: telling
+    says: A tablet listing farm tasks by month; the language is debated.
+origin: The tablet shows the same farm year close to Jerusalem, without naming feasts.
+sources: []
+literature: []
+related:
+- '16.3.1'

@@ -1,0 +1,40 @@
+number: '4.1'
+title: Endless life kept for the gods
+status: draft
+ref: Genesis 3:22-24
+summary: Humans might have lived for ever, but the gods keep that for themselves.
+parts:
+- humans come near to divine rank
+- a god decides against it
+- mortality from then on
+hebrew: “The man has become like one of us”, so he is sent out before he can live for ever.
+greek: Follows the Hebrew, including “like one of us”.
+variants:
+- text: gilgamesh-ob
+  where: tablet attributed to Sippar
+  says: The tavern keeper tells Gilgamesh that the gods gave death to humans and kept life for themselves.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-gilgamesh
+    backs: telling
+    says: When the gods made humans, they gave them death and kept life in their own hands.
+- text: adapa
+  where: Fragment B
+  says: The sage has divine wisdom but not eternal life.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-adapa
+    backs: tie
+    says: Ea gave Adapa wisdom but not eternal life; early scholars saw a likeness to Adam, Heidel did not.
+origin: Wisdom gained and immortality missed is exactly the pairing in Adapa. This is one of the firmer thematic links in Genesis 2–3.
+literature:
+- izreel
+- mettinger
+- george
+related:
+- '3.2'
+- '3.3'
+- '4.2.1'
+motifs: []

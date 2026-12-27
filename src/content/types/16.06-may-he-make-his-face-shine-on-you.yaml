@@ -1,0 +1,27 @@
+number: '16.6'
+title: May he make his face shine on you
+status: draft
+ref: Numbers 6:22-27
+elsewhere:
+- ref: Psalms 67:1-2
+  says: “May God cause His face to shine upon us.”
+- ref: Psalms 4:6
+  says: “Shine the light of Your face.”
+- ref: Sirach 50:18-21
+  says: The high priest blesses the people.
+summary: A priest blesses with the light of the god’s face.
+parts:
+- three short wishes
+- the shining face
+- protection and peace
+hebrew: The priestly blessing, in fifteen Hebrew words.
+greek: The same.
+variants: []
+origin: The blessing itself has been found on two small silver scrolls from a Jerusalem tomb, the oldest known copy of any biblical words. The shining face of a god or king is a common Mesopotamian phrase; a source for that is still to be opened.
+sources:
+- id: wp-ketef
+  backs: telling
+  says: The Ketef Hinnom scrolls carry a variant of Numbers 6:24–26 and date from shortly before 586 BC.
+literature: []
+related:
+- '17.1.1'

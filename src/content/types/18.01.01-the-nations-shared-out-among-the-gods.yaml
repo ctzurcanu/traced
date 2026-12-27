@@ -1,0 +1,43 @@
+number: '18.1.1'
+title: The nations shared out among the gods
+status: draft
+ref: Deuteronomy 32:8-9
+elsewhere:
+- ref: Deuteronomy 4:19-20
+  says: Sun and moon are allotted to all other peoples.
+- ref: Sirach 17:17
+  says: A ruler for every nation; Israel is the Lord’s portion.
+- ref: Daniel 10:12-21
+  says: The princes of Persia and Greece.
+summary: In the beginning the high god gave each people to a god of its own.
+parts:
+- a high god
+- borders drawn
+- one people for each divine being
+- one people kept
+hebrew: The received Hebrew says “according to the number of the sons of Israel”; a scroll from Qumran has “sons of God”.
+greek: '“According to the number of the angels of God”: closer to the Qumran text than to the received Hebrew.'
+variants:
+- text: atrahasis
+  where: I 11–16
+  says: 'The gods cast lots and divide: Anu heaven, Enlil the earth, Enki the waters.'
+  tie: shared
+  sure: medium
+  sources:
+  - id: chavel
+    backs: tie
+    says: A high god dividing the world among lesser gods appears “in literature of other peoples”.
+- text: iliad
+  where: 15.187–193
+  says: Zeus, Poseidon and Hades cast lots for sky, sea and underworld.
+  tie: similar
+  sure: medium
+  sources: []
+origin: At Ugarit El has seventy sons, and Genesis 10 counts seventy nations. The Greek and the Qumran text show that the Hebrew was changed to avoid other gods.
+sources:
+- id: chavel
+  backs: tie
+  says: “Sons of Israel” replaced an original “sons of God”; a Dead Sea fragment and the Greek “angels of God” support it. A high god dividing the world among lesser gods appears in other peoples’ literature.
+literature: []
+related:
+- '5.7'

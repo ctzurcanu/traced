@@ -1,0 +1,17 @@
+title: Gezer Calendar
+tradition: Hebrew or Phoenician
+language: Hebrew or Phoenician
+start: -1000
+end: -900
+when: 10th century BC
+disputed: true
+place:
+  name: Gezer
+  lat: 31.86
+  lon: 34.92
+  note: find-spot
+about: A small tablet naming the farm work of each month.
+edition:
+  label: Wikipedia, “Gezer calendar”
+  url: https://en.wikipedia.org/wiki/Gezer_calendar
+  reproduced: false

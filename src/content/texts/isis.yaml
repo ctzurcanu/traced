@@ -1,0 +1,17 @@
+title: Isis in Hellenistic Egypt
+tradition: Greek and Egyptian
+language: Greek
+start: -200
+end: 100
+when: 2nd century BC on
+disputed: true
+place:
+  name: Alexandria
+  lat: 31.2
+  lon: 29.919
+  note: a centre of her cult
+about: A goddess who made the world’s order and saves those who call on her.
+edition:
+  label: Wikipedia, “Book of Wisdom”
+  url: https://en.wikipedia.org/wiki/Book_of_Wisdom
+  reproduced: false

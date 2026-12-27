@@ -1,0 +1,30 @@
+number: '5.8.1'
+title: One language becomes many
+status: draft
+ref: Genesis 11:6-9
+summary: All people once spoke one language, until a god confused it.
+parts:
+- one language
+- divine intervention
+- many languages and scattering
+hebrew: God confuses the language, and the people scatter over the earth. Babel is explained by the verb balal, “to confuse”.
+greek: The city is called “Confusion” (Synchysis), so the pun is translated and the name Babylon disappears.
+variants:
+- text: enmerkar
+  where: spell of Nudimmud
+  says: All lands address Enlil in one language, until or because Enki changes the speech in their mouths.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-genesis11
+    backs: tie
+    says: The incantation about the languages is given as a parallel to Babel.
+origin: The Sumerian lines are the only earlier text on the subject. Scholars disagree on whether they describe a lost past or a hoped-for future, so confidence is medium.
+literature:
+- kramer-babel
+- day
+related:
+- '5.7'
+motifs:
+- id: A1333
+  name: Confusion of tongues

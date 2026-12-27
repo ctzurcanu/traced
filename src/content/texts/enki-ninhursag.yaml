@@ -1,0 +1,17 @@
+title: Enki and Ninhursag
+tradition: Sumerian
+language: Sumerian
+start: -1900
+end: -1700
+when: copies c. 1900–1700 BC
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: the main tablets; another copy comes from Ur
+about: A myth set in Dilmun, a pure land that receives sweet water. Enki eats forbidden plants, falls ill and is healed.
+edition:
+  label: ETCSL 1.1.1 (© Oxford, linked only)
+  url: https://etcsl.orinst.ox.ac.uk/section1/tr111.htm
+  reproduced: false

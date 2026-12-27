@@ -1,0 +1,10 @@
+number: '15.11'
+title: Who inherits
+status: draft
+summary: How property passes to sons, to daughters, or to the nearest kin.
+variants:
+- text: hammurabi
+  where: laws 165–184
+  says: How sons divide the estate, and what wives and daughters receive.
+  tie: shared
+  sure: medium

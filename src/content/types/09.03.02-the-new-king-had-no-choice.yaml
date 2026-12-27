@@ -1,0 +1,33 @@
+number: '9.3.2'
+title: The new king had no choice
+status: draft
+ref: 1 Samuel 24:1-22
+elsewhere:
+- ref: 1 Samuel 26:1-25
+  says: David takes Saul’s spear and jug.
+- ref: 2 Samuel 3:22-39
+  says: He is innocent of Abner’s death.
+- ref: 2 Samuel 4:1-12
+  says: And of Ishbosheth’s.
+summary: 'A man who takes another’s throne shows that he did no wrong: he was persecuted, spared his enemy, and heaven was with him.'
+parts:
+- a jealous ruler
+- the hero spares him
+- others do the killing
+- the god’s favour
+hebrew: David cuts only the edge of Saul’s robe in the cave.
+greek: The same story.
+variants:
+- text: hattusili
+  where: §§6–12
+  says: The king’s uncle bore seven years of insult, then took the throne with the help of Ishtar, and did not kill his rival.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-hattusili
+    backs: telling
+    says: He first supported his nephew Urhi-Teshub, then deposed and exiled him, and explains it in the Apology.
+origin: Many scholars read the story of David’s rise (1 Samuel 16 – 2 Samuel 5) as such a defence. The Hittite text is the best known example of the kind.
+sources: []
+literature: []
+related: []

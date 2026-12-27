@@ -1,0 +1,17 @@
+title: Story and sayings of Ahiqar
+tradition: Aramaic
+language: Aramaic
+start: -650
+end: -400
+when: composed 7th or 6th century BC; papyrus 5th century BC
+disputed: false
+place:
+  name: Elephantine
+  lat: 24.09
+  lon: 32.89
+  note: find-spot of the oldest copy
+about: A wise minister of Assyria is betrayed by his nephew and saved; his sayings follow.
+edition:
+  label: Wikipedia, “Story of Ahikar”
+  url: https://en.wikipedia.org/wiki/Story_of_Ahikar
+  reproduced: false

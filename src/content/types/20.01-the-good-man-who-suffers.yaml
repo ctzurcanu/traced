@@ -1,0 +1,49 @@
+number: '20.1'
+title: The good man who suffers
+status: draft
+ref: Job 1:1-3:26
+elsewhere:
+- ref: Job 38:1-42:17
+  says: God’s answer, and the restoration.
+- ref: Psalms 73:1-28
+  says: “I envied the arrogant.”
+- ref: Habakkuk 1:1-17
+  says: “How long, O Lord?”
+- ref: Tobit 2:9-3:6
+  says: Tobit goes blind for a good deed.
+summary: Someone who did nothing wrong loses everything, and asks why.
+parts:
+- wealth, health and friends lost
+- no known fault
+- talk with friends
+- the god answers, and he is restored
+hebrew: Job loses children, goods and health; three friends insist that he must have sinned; God answers from the storm.
+greek: About a sixth shorter, with an ending that makes Job an Edomite king who will rise again.
+variants:
+- text: ludlul
+  where: tablets I–IV
+  says: A pious nobleman is struck by king, friends and disease, and healed by Marduk.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ludlul
+    backs: tie
+    says: Called the “Babylonian Book of Job”.
+  - id: wp-job
+    backs: tie
+    says: It is impossible to tell whether any of the parallel texts influenced the author.
+- text: theodicy
+  where: 27 stanzas
+  says: A sufferer and his friend argue in turn, politely, like Job and his.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-theodicy
+    backs: tie
+    says: Similar to Job in form and theme.
+origin: The question was old in Babylonia. Only Job brings God to court and is told he spoke rightly.
+sources: []
+literature: []
+related:
+- '20.2'
+- '18.1'

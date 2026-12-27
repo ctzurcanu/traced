@@ -1,0 +1,17 @@
+title: Story of Sinuhe
+tradition: Egyptian
+language: Egyptian
+start: -1960
+end: -1800
+when: shortly after 1960 BC; oldest copy c. 1800 BC
+disputed: false
+place:
+  name: Lisht
+  lat: 29.57
+  lon: 31.23
+  note: the capital of the time; the place of writing is not known
+about: An official flees Egypt, lives among the chiefs of Syria, and comes home.
+edition:
+  label: Wikipedia, “Story of Sinuhe”
+  url: https://en.wikipedia.org/wiki/Story_of_Sinuhe
+  reproduced: false

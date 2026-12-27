@@ -1,0 +1,88 @@
+---
+/** The index of ideas: every type by number, with its main passage and the earliest text that has it. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getCollection } from 'astro:content';
+import { allBooks } from '../lib/bible-index';
+import { ageOf, bookOf, byNumber, countMotifs, mainRef, motifCount, nice, overlaps, refsOf, sectionsOf, typePath } from '../lib/types';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const types = byNumber(await getCollection('types'));
+const texts = new Map((await getCollection('texts')).map((x) => [x.id, x.data]));
+const RANK = { high: 3, medium: 2, low: 1 } as const;
+const year = (n: number) => `${Math.abs(n)} ${n < 0 ? 'BC' : 'AD'}`;
+/** The oldest text whose tie is real (shared or taken over), else the oldest similar one. */
+const rows = types.map(({ data }) => {
+	const before = data.variants.map((v) => ({ ...v, data: texts.get(v.text)! })).sort((a, b) => a.data.start - b.data.start);
+	const real = before.filter((v) => v.tie !== 'similar');
+	const oldest = (real.length ? real : before)[0];
+	const best = real.sort((a, b) => RANK[b.sure] - RANK[a.sure])[0];
+	return { ...data, main: mainRef(data), oldest, debated: oldest && ageOf(oldest.data, oldest.passage ?? mainRef(data)!, texts) === 'debated', tie: best ? `shared, ${best.sure}` : before.length ? 'similar only' : 'none found', level: best ? best.sure : before.length ? 'similar' : 'none' };
+});
+const ties = types.flatMap(({ data }) => data.variants);
+const has = (v: (typeof ties)[number], backs: string) => v.sources.some((x) => x.backs === backs);
+const backed = { tie: ties.filter((v) => has(v, 'tie')).length, telling: ties.filter((v) => !has(v, 'tie') && has(v, 'telling')).length, none: ties.filter((v) => !v.sources.length).length };
+const books = new Set(types.flatMap(({ data }) => refsOf(data).map(bookOf))).size;
+/** The books in which every section has an idea. */
+const described = types.flatMap(({ data }) => [...(data.ref ? [data.ref] : []), ...data.elsewhere.map((x) => x.ref)]);
+const whole = allBooks().filter(({ book }) => sectionsOf(book).every((x) => x.number || described.some((ref) => overlaps(ref, x.ref)))).map((x) => x.book);
+const some = allBooks().length - whole.length;
+const roots = rows.filter((x) => !x.number.includes('.'));
+---
+
+<StarlightPage frontmatter={{ title: 'Index of ideas', description: 'A numbered classification of the ideas in the Hebrew Bible and the Septuagint, each traced to earlier texts.', tableOfContents: false, prev: false, next: false }}>
+	<p>
+		Each idea in the Hebrew Bible and the Septuagint gets a number in a tree, as folktales have in the Aarne–Thompson–Uther index: 6 is a general idea, 6.4 a part of it, and
+		6.4.1 a part of 6.4. Its page shows the older texts that have the same idea, and where and when they were written. There are {types.length} ideas and, below them, {motifCount.toLocaleString('en')} single motifs and statements so far, traced in{' '}
+		<a href={`${base}texts`}>{texts.size} texts</a>, with passages in {books} books. Every passage has an idea in {whole.length} books{some > 0 && <Fragment> ({whole.join(', ')}); in the other {some} only some passages have one</Fragment>}.
+	</p>
+	<p>
+		Only texts that can be older than the passage are linked. Where the dates of the two overlap, so that it depends on how the passage is dated, the page says that it is debated which is older; here such texts have a question mark.
+	</p>
+	<p>
+		<strong>All entries are drafts.</strong> Dates, ties and confidence levels were written with an AI assistant from general scholarship and still need checking. {backed.tie} of {ties.length} ties cite a page that was opened and discusses how the texts are connected; for {backed.telling} the page only confirms what the older text says; {backed.none} have no online source yet. Each card says which.
+	</p>
+	{
+		roots.map((r) => (
+			<Fragment>
+				<h2 id={`i${r.number}`}>
+					<a href={base + typePath(r.number)}>{r.number} {r.title}</a>
+				</h2>
+				<p>{r.summary}</p>
+				<table class="idea-index">
+					<thead>
+						<tr>
+							<th>No.</th>
+							<th>Idea</th>
+							<th>Motifs</th>
+							<th>Main passage</th>
+							<th>Oldest text</th>
+							<th>Strongest tie</th>
+						</tr>
+					</thead>
+					<tbody>
+						{rows.filter((x) => x.number.startsWith(`${r.number}.`)).map((x) => (
+							<tr>
+								<td>{x.number}</td>
+								<td style={`padding-inline-start: ${(x.number.split('.').length - 2) * 1.2}rem`}>
+									<a href={base + typePath(x.number)}>{x.title}</a>
+								</td>
+								<td>{countMotifs(x.number) || ''}</td>
+								<td>{x.main ? nice(x.main) : ''}</td>
+								<td>{x.oldest ? `${x.oldest.data.title}, ${x.oldest.data.start === x.oldest.data.end ? '' : `${Math.abs(x.oldest.data.start)}–`}${year(x.oldest.data.end)}${x.debated ? ' (?)' : ''}` : '–'}</td>
+								<td>
+									<span class={`sure sure-${x.level}`}>{x.tie}</span>
+								</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</Fragment>
+		))
+	}
+	<h2>What the ties mean</h2>
+	<ul>
+		<li><strong>Taken over directly:</strong> one text reuses another. For the Bible this is used only where most scholars agree, as for Proverbs 22–23 and the Instruction of Amenemope.</li>
+		<li><strong>Shared tradition:</strong> the match is specific enough that both must draw on common tradition.</li>
+		<li><strong>Similar only:</strong> alike in theme, with no known connection.</li>
+	</ul>
+</StarlightPage>

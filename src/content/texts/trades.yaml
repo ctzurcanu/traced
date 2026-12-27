@@ -1,0 +1,17 @@
+title: Satire of the Trades
+tradition: Egyptian
+language: Egyptian
+start: -1950
+end: -1750
+when: Middle Kingdom
+disputed: false
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.25
+  note: the capital the father and son are sailing to
+about: A father praises the scribe’s work above all other trades.
+edition:
+  label: Wikipedia, “Satire of the Trades”
+  url: https://en.wikipedia.org/wiki/Satire_of_the_Trades
+  reproduced: false

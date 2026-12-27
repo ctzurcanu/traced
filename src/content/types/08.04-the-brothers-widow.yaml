@@ -1,0 +1,30 @@
+number: '8.4'
+title: The brother’s widow
+status: draft
+ref: Deuteronomy 25:5-10
+elsewhere:
+- ref: Genesis 38:1-30
+  says: Tamar tricks Judah into doing the duty.
+- ref: Ruth 4:1-12
+  says: Boaz takes Ruth at the gate.
+summary: When a man dies childless, a kinsman takes his widow so that his name lives on.
+parts:
+- a childless death
+- the brother’s duty
+- shame for refusing
+hebrew: The brother must marry her; if he refuses she pulls off his sandal.
+greek: The same law.
+variants:
+- text: hittite-laws
+  where: §193
+  says: If a man dies, his brother takes his wife, then his father.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-hittite-laws
+    backs: telling
+    says: The laws date from c. 1650–1500 BC and resemble many in the Hebrew Bible. The page does not mention this law.
+origin: Hittite and Assyrian laws know similar duties, without the aim of raising a son to the dead man.
+sources: []
+literature: []
+related: []

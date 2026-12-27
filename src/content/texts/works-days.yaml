@@ -1,0 +1,17 @@
+title: Hesiod, Works and Days
+tradition: Greek
+language: Greek
+start: -730
+end: -650
+when: c. 700 BC
+disputed: false
+place:
+  name: Ascra, Boeotia
+  lat: 38.327
+  lon: 23.075
+  note: Hesiod’s home village
+about: 'A farmer-poet explains why life is hard: Pandora’s jar and the declining races of men.'
+edition:
+  label: H. G. Evelyn-White, Hesiod, the Homeric Hymns and Homerica (1914), public domain
+  url: https://github.com/GITenberg/Hesiod-the-Homeric-Hymns-and-Homerica_348
+  reproduced: true

@@ -1,0 +1,17 @@
+title: Mouth-washing ritual
+tradition: Babylonian and Assyrian
+language: Akkadian and Sumerian
+start: -900
+end: -500
+when: 1st-millennium copies
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: one of the archives, with Babylon
+about: The rite that turns a statue made by craftsmen into a god.
+edition:
+  label: '“Human Identity and Purpose Redefined: Gen 1:26–28 and 2:5–25 in Context”, AABNER'
+  url: https://doi.org/10.35068/aabner.v1i3.830
+  reproduced: false

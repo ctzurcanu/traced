@@ -1,0 +1,69 @@
+number: '2.1'
+title: Humans formed from earth
+status: draft
+ref: Genesis 2:7
+summary: A god shapes the first human from clay or soil and gives it life.
+parts:
+- clay, soil or dust
+- 'something divine added: breath, blood or spirit'
+- a maker who works like a potter
+hebrew: God forms the man from dust of the ground and breathes life into him. The words for man (adam) and ground (adamah) echo each other.
+greek: Follows the Hebrew, but the wordplay on adam and adamah is lost.
+variants:
+- text: enki-ninmah
+  where: creation scene
+  says: Humans are made from clay taken from above the deep.
+  tie: shared
+  sure: high
+  sources:
+  - id: yale-3
+    backs: tie
+    says: “Gods fashioning humans from clay” is a common motif that Genesis takes up.
+- text: atrahasis
+  where: Tablet I
+  says: The birth goddess mixes clay with the flesh and blood of a slain god.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-genesis1
+    backs: tie
+    says: Genesis 2 has close parallels with Atra-Hasis, among them man made from earth and divine substance.
+  - id: wp-atrahasis
+    backs: telling
+    says: Enki mixes clay with the blood of a killed god.
+- text: enuma-elish
+  where: Tablet VI, 25–26
+  says: Humans are made from a rebel god’s blood; clay is not mentioned.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    They bound him in fetters [they brought] him before Ea, they inflicted punishment on him, they let his blood,
+    From his blood he (i.e., Ea) fashioned mankind for the service of the gods, and he set the gods free.
+  sources:
+  - id: wp-enuma
+    backs: telling
+    says: Man is made from the blood of Kingu.
+- text: works-days
+  where: lines 69–82
+  says: Hephaistos forms the first woman from clay.
+  tie: similar
+  sure: medium
+  excerpt: Forthwith the famous Lame God moulded clay in the likeness of a modest maid, as the son of Cronos purposed.
+  sources: []
+links:
+- from: atrahasis
+  to: enuma-elish
+  tie: borrowed
+  sure: medium
+  note: The later poem reworks the older account and leaves out the clay.
+origin: Clay plus something divine is the usual Mesopotamian account. Genesis has breath in place of a slain god’s blood.
+literature:
+- lambert-millard
+- day
+- westermann
+related:
+- '2.2'
+- '2.3'
+motifs:
+- id: A1241
+  name: Man made from clay (earth)

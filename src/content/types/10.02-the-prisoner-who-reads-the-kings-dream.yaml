@@ -1,0 +1,45 @@
+number: '10.2'
+title: The prisoner who reads the king’s dream
+status: draft
+ref: Genesis 40:1-41:45
+elsewhere:
+- ref: Daniel 2:1-49
+  says: Daniel tells Nebuchadnezzar both the dream and its meaning.
+- ref: Daniel 4:4-27
+  says: He explains the dream of the felled tree.
+- ref: Daniel 5:1-29
+  says: He reads the writing on the wall.
+summary: A king’s dream baffles his experts; a captive foreigner explains it and is raised to high office.
+parts:
+- a troubling royal dream
+- experts who fail
+- a prisoner or exile
+- the meaning is given by God
+- promotion
+hebrew: Joseph explains the dreams of the cupbearer, the baker and Pharaoh, and is set over Egypt.
+greek: The same story.
+variants:
+- text: sargon-urzababa
+  where: the dream
+  says: The cup-bearer Sargon dreams of the king’s end; the king is afraid.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-sargon
+    backs: tie
+    says: The dream interpretation is a parallel to the story of Joseph.
+- text: gudea
+  where: cylinder A
+  says: A ruler’s puzzling dream is read for him part by part by the goddess Nanshe.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-gudea
+    backs: telling
+    says: Nanshe interprets the figures of Gudea’s dream.
+origin: Dream reading was a craft with handbooks in Egypt and Mesopotamia. The tale of the low-ranking man who solves the king’s riddle is a wide-spread type.
+sources: []
+literature: []
+related:
+- '10.3'
+- '22.1'

@@ -1,0 +1,44 @@
+number: '10.3'
+title: The wise man falls and rises at court
+status: draft
+ref: Daniel 6:1-28
+elsewhere:
+- ref: Tobit 14:9-11
+  says: “See what Nadab did to Ahikar who brought him up.”
+- ref: Tobit 1:21-22
+  says: Ahikar is Tobit’s nephew.
+- ref: Daniel 3:1-30
+  says: Three men in the furnace.
+- ref: Bel and the Dragon 1:28-42
+  says: The den again, with dinner brought by Habakkuk.
+- ref: Esther 6:1-14
+  says: Haman must honour Mordecai.
+summary: Envious men bring down a loyal official; he is saved, and they suffer what they planned.
+parts:
+- a wise foreigner or minister
+- envy
+- condemned to death
+- a hidden rescue
+- the accusers punished
+hebrew: Daniel in the lions’ den.
+greek: The older Greek version differs in detail; the text here is Theodotion’s.
+variants:
+- text: ahiqar
+  where: the story
+  says: Ahiqar is betrayed by his nephew, hidden by the executioner, and restored; the traitor dies.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ahiqar
+    backs: telling
+    says: Nadab plots against him; the executioner spares him; in later texts he returns in triumph.
+origin: The story of Ahiqar was read by Jews in Egypt in the 5th century BC. Tobit names him and makes him a relative.
+sources:
+- id: wp-ahiqar
+  backs: tie
+  says: 'The Greek Book of Tobit names Ahiqar and his nephew: here the older story was known and used.'
+literature: []
+related:
+- '10.1'
+- '10.2'
+- '9.7'

@@ -1,0 +1,32 @@
+number: '16.3.1'
+title: Blood on the doorposts
+status: draft
+ref: Exodus 12:1-28
+elsewhere:
+- ref: Numbers 9:1-14
+  says: Passover in the wilderness.
+- ref: Joshua 5:10-12
+  says: Passover in the land.
+- ref: 2 Kings 23:21-23
+  says: Josiah’s Passover.
+- ref: Ezekiel 9:1-6
+  says: A mark on the forehead spares those who sigh.
+- ref: 1 Esdras 1:1-22
+  says: Josiah’s Passover again.
+summary: Blood smeared on the doorway keeps a destroyer out of the house.
+parts:
+- a lamb or kid
+- blood on lintel and posts
+- a night of danger
+- the household is spared
+hebrew: The Passover lamb; the Lord passes over the marked houses.
+greek: The feast is called pascha.
+variants: []
+origin: Often explained as an older spring rite of shepherds against harmful powers, later joined to the exodus and the feast of unleavened bread. No text of such a rite before Exodus was found.
+sources:
+- id: wp-passover
+  backs: tie
+  says: The feast probably began as a protective rite of shepherds; some scholars dispute the later merging.
+literature: []
+related:
+- '7.2'

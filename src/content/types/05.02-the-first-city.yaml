@@ -1,0 +1,52 @@
+number: '5.2'
+title: The first city
+status: draft
+ref: Genesis 4:17-18
+summary: The first city is founded, before the flood.
+parts:
+- a founder
+- the city named
+- a time before the flood
+hebrew: Cain, or his son, builds a city and names it after Enoch.
+greek: Follows the Hebrew closely.
+variants:
+- text: king-list
+  where: opening lines
+  says: Kingship comes down from heaven to Eridu, the first of five cities before the flood.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-king-list
+    backs: telling
+    says: Kingship came down from heaven, first to Eridu.
+- text: sumerian-flood
+  where: column II
+  says: A god founds five cities, beginning with Eridu.
+  tie: similar
+  sure: medium
+  excerpt: |-
+    The . . . of these cities, Eridu, he gave to the leader, Nudimmud,
+    Secondly, to Nugira(?) he gave Bad-. . .,
+    Thirdly, Larak he gave to Pabilkharsag,
+    Fourthly, Sippar he gave to the hero, the Sun-god,
+    Fifthly, Shuruppak he gave to "the God of Shuruppak".
+  sources:
+  - id: wp-eridu
+    backs: telling
+    says: 'Names the first cities: Eridu, Badtibira, Larak, Sippar, Shuruppak.'
+links:
+- from: sumerian-flood
+  to: king-list
+  tie: shared
+  sure: high
+  note: Both name the same five cities, with small differences.
+origin: Cities before the flood are a Sumerian tradition. In Genesis a human, not a god, is the founder. Some connect the name of Cain’s grandson Irad with Eridu.
+literature:
+- hallo
+- westermann
+- day
+related:
+- '5.1'
+- '5.3'
+- '5.5'
+motifs: []

@@ -1,0 +1,50 @@
+number: '6.6.1'
+title: A sign to remember the flood by
+status: draft
+ref: Genesis 9:12-17
+summary: A visible sign will remind the god of the flood.
+parts:
+- an object connected with the sky
+- it is set as a reminder
+- the god does the remembering
+hebrew: God sets his bow in the clouds and will remember the covenant when he sees it.
+greek: The same word, “bow” (toxon), for the weapon and the rainbow.
+variants:
+- text: gilgamesh-xi
+  where: Tablet XI, 163–166
+  says: The mother goddess swears by her lapis necklace to remember these days.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    Now when the Lady of the Gods came nigh,
+    She lifted up the priceless jewels which Anu had made according to her desire, [saying]
+    "O ye gods here present, as I shall never forget the lapis-lazuli jewels of my neck
+    So shall I ever think about these days, and shall forget them nevermore!
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Gilgamesh has the motif of remembrance, but no covenant.
+  - id: wp-gilgamesh-flood
+    backs: telling
+    says: The goddess vows never to forget, by her lapis lazuli necklace.
+- text: atrahasis
+  where: Tablet III
+  says: The same goddess makes flies of lapis her reminder.
+  tie: shared
+  sure: medium
+  sources: []
+- text: enuma-elish
+  where: Tablet VI
+  says: After his victory Marduk’s bow is set in the sky as a star.
+  tie: similar
+  sure: low
+  sources: []
+origin: The goddess’s necklace, a reminder of the flood at the same point in the story, is the better parallel. A bow hung in the sky appears in Enuma Elish, in another setting.
+literature:
+- batto
+- day
+- westermann
+related: []
+motifs:
+- id: A791.1
+  name: Rainbow as symbol of assurance to mankind against deluge

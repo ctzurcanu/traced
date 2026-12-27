@@ -1,0 +1,10 @@
+number: '14.7'
+title: The land taken and shared out
+status: draft
+summary: Conquered kings are listed, borders are drawn, and the land is divided by lot.
+variants:
+- text: mesha
+  where: lines 10–20
+  says: The king of Moab takes one Israelite town after another at the word of his god.
+  tie: shared
+  sure: high

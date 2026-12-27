@@ -1,0 +1,41 @@
+number: '15.3'
+title: The law given on the mountain
+status: draft
+ref: Exodus 19:1-20:21; 24:1-18
+elsewhere:
+- ref: Deuteronomy 5:1-33
+  says: The same event told again.
+- ref: Sirach 45:1-5
+  says: Moses received “the law of life and knowledge”.
+summary: A people’s laws come from a god, through one chosen man.
+parts:
+- a god as the source of justice
+- a chosen lawgiver
+- laws written on stone
+hebrew: God speaks from Sinai; Moses receives stone tablets.
+greek: In 24:10 they see not God but “the place where the God of Israel stood”.
+variants:
+- text: hammurabi
+  where: relief and prologue
+  says: Hammurabi stands before Shamash, god of justice; the gods called him to give justice to the land.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-hammurabi
+    backs: tie
+    says: The consensus is that the similarities with the laws of Moses come from shared traditions.
+- text: ur-nammu
+  where: prologue
+  says: The king sets justice in the land by the power of the gods.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ur-nammu
+    backs: telling
+    says: The prologue tells how the king protected orphan and widow and fixed the weights.
+origin: In Mesopotamia the king gives the laws and the god gives him the wisdom. In Exodus the god gives the laws himself, and there is no king.
+sources: []
+literature: []
+related:
+- '15.2'
+- '15.4.1'

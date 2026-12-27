@@ -1,0 +1,38 @@
+number: '4.5'
+title: The dead will rise
+status: draft
+ref: Daniel 12:1-4
+elsewhere:
+- ref: Ezekiel 37:1-14
+  says: 'The valley of bones: the people will live again.'
+- ref: Isaiah 26:19
+  says: “Your dead will live.”
+- ref: 2 Maccabees 7:1-42
+  says: The brothers die sure of it.
+- ref: 2 Maccabees 12:43-45
+  says: A gift is made for the dead.
+summary: At the end the dead wake and are judged.
+parts:
+- a time of trouble
+- sleepers in the dust
+- life or shame
+- the wise shine like stars
+hebrew: “Many who sleep in the dust of the earth will awake.”
+greek: The same.
+variants:
+- text: frashokereti
+  where: later Avesta and Greek reports
+  says: At the renewal of the world the dead are raised and evil is ended.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-resurrection
+    backs: tie
+    says: The Zoroastrian renewal includes a revival of the dead, attested not before the 4th century BC.
+origin: 'Persian influence is often proposed and often doubted. Inside the Bible the step can be followed: from the image of a people revived to the hope of the martyrs.'
+sources: []
+literature: []
+related:
+- '4.3'
+- '4.6'
+- '9.10'

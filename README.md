@@ -1,0 +1,51 @@
+# traced
+
+## stack
+
+- https://github.com/ctzurcanu/referenced
+
+## behavior
+
+Trace the ideas from text to text.
+
+- example: the Hebrew Bible: isolate every idea and trace its origin in earlier texts. include those text together with Septuagint in Greek in the project, link them with map and timeline for their writing
+- something like the ATU classification for narratives: https://folkloredatabase.com/atu/330/
+
+## what is here
+
+A numbered classification of ideas in the Hebrew Bible and the Septuagint, like the ATU index of folktales. The Tanakh (Torah, Prophets, Writings) has its books in the order of Sefaria; the books that are only in the Septuagint follow. The numbers form a tree: 6 is a general idea, 6.4 a part of it, 6.4.1 a part of 6.4. Only texts that can be older than a passage are linked to it.
+
+- `/`: the index of ideas. `/types/<number with hyphens>`, such as `/types/6-4-1`: one idea, the older texts that have it, a map and a timeline of where and when they were written, and its passages in English, Hebrew and Greek.
+- `/texts`: every text used, with date, place and edition.
+- `/h-bible/<book>`: the 39 books in English, Hebrew and Greek, with the ideas beside the verses.
+- `/septuagint/<book>`: the 18 books and parts that are only in the Septuagint, in Greek and English. The Psalms of Solomon, the Odes and Enoch, which Swete prints as an appendix, are not included.
+- `/guide`: how to add or correct an idea.
+
+All entries are drafts until a person has checked them (`status: reviewed`).
+
+## development
+
+```sh
+npm install
+npm run dev                    # http://localhost:4321
+npm run build                  # static site in dist/
+node scripts/check-types.mjs   # checks the ideas and texts
+```
+
+- Ideas: `src/content/types/*.yaml`. Which section of a book belongs to which idea: `src/data/passages.json`; the check lists the sections that have none yet. Texts: `src/content/texts/*.yaml`. Literature: `src/data/bibliography.json`.
+- Online sources: `src/data/sources.json`. Only pages that were opened are cited. A citation says whether the page connects the two texts (`backs: tie`) or only confirms what the other text says (`backs: telling`).
+- Dates and places of the biblical books: `src/data/book-dates.json`.
+- Septuagint: `src/data/septuagint/`, and `src/data/aligned/` for the books that are only in Greek, built by `scripts/build-septuagint.py`.
+- Idea pages are built in `src/lib/types.ts`, on the study surface of referenced (`src/components/StudySurface.astro`).
+- GitHub Pages: every push to `main` runs `.github/workflows/deploy.yml`. Set Pages source to "GitHub Actions" in the repo settings.
+
+Started from referenced at commit 6110325, without The New Testament, The Quran and the sample pages.
+
+## data credits
+
+- Code: from referenced, GPL-3.0.
+- English, Hebrew, word alignments, lexicon and cross-references: as in referenced; listed with their licences at `/h-bible/references`.
+- Septuagint: H. B. Swete's edition (public domain), digitized by P. Amicarelli and E. Wong, https://github.com/eliranwong/LXX-Swete-1930, GPL-3.0. Matched to the English verse numbers with https://github.com/chadmonahan/septuagint-swete, GPL-3.0. Genesis 1–11 compared word by word with https://github.com/nathans/lxx-swete.
+- English of the books that are only in the Septuagint: L. C. L. Brenton (1851), updated by A. Boyd, https://github.com/curran-gehring/modern-brenton-septuagint, CC0. Greek and English are matched by length where their verses differ; about 50 verses have their Greek joined to the verse before.
+- Quoted translations of the earlier texts: public-domain books (Budge 1920 and 1921, King 1918, Jastrow and Clay 1920, Evelyn-White 1914, Cory 1832), from Project Gutenberg's files. They are old: names and some readings have changed since.
+- Texts whose translations are in copyright are summarised in our own words and linked.

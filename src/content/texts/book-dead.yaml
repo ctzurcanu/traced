@@ -1,0 +1,17 @@
+title: Book of the Dead
+tradition: Egyptian
+language: Egyptian
+start: -1550
+end: -50
+when: from c. 1550 BC on
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.66
+  note: centre of the tradition
+about: Spells for the dead, with the weighing of the heart and the denial of sins.
+edition:
+  label: Wikipedia, “Book of the Dead”
+  url: https://en.wikipedia.org/wiki/Book_of_the_Dead
+  reproduced: false

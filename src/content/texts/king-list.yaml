@@ -1,0 +1,17 @@
+title: Sumerian King List
+tradition: Sumerian
+language: Sumerian
+start: -1900
+end: -1750
+when: this version (Weld-Blundell prism) c. 1800 BC; an older version without the kings before the flood is from the Ur III period
+disputed: false
+place:
+  name: Larsa
+  lat: 31.286
+  lon: 45.854
+  note: probable find place of the prism
+about: A list of cities and kings. This version opens with kings of enormous reigns before the flood.
+edition:
+  label: ETCSL 2.1.1 (© Oxford, linked only)
+  url: https://etcsl.orinst.ox.ac.uk/section2/tr211.htm
+  reproduced: false

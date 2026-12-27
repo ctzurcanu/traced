@@ -1,0 +1,17 @@
+title: Prayer of Nabonidus
+tradition: Aramaic Jewish
+language: Aramaic
+start: -300
+end: -25
+when: composed perhaps 4th or 3rd century BC; copy c. 50–25 BC
+disputed: true
+place:
+  name: Qumran
+  lat: 31.741
+  lon: 35.459
+  note: find-spot
+about: A king of Babylon is ill for seven years and a Jew explains why.
+edition:
+  label: Wikipedia, “Prayer of Nabonidus”
+  url: https://en.wikipedia.org/wiki/Prayer_of_Nabonidus
+  reproduced: false

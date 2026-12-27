@@ -1,0 +1,44 @@
+number: '1.7'
+title: Wisdom beside the creator
+status: draft
+ref: Proverbs 8:1-36
+elsewhere:
+- ref: Job 28:1-28
+  says: Where is wisdom found? Only God knows.
+- ref: Sirach 24:1-34
+  says: 'She came from the mouth of the Most High and settled in Jerusalem: she is the Law.'
+- ref: Baruch 3:9-4:4
+  says: She is the book of God’s commandments.
+- ref: Wisdom 7:22-8:1
+  says: “A breath of the power of God.”
+summary: Wisdom is a female figure who was there before the world and now calls to people.
+parts:
+- born or made first
+- beside the maker
+- calls in the streets
+- gives life and rule
+hebrew: The Lord “acquired” or “begot” her at the beginning; she was at his side like a craftsman or a child.
+greek: “The Lord created me” (ektisen).
+variants:
+- text: ahiqar
+  where: saying 13 (Aramaic)
+  says: Wisdom is precious to the gods; she is set in heaven, for the lord of the holy ones raised her up.
+  tie: shared
+  sure: medium
+  sources: []
+- text: isis
+  where: hymns in the first person
+  passage: Wisdom 7:22-8:1
+  says: 'Isis says of herself: I gave laws, I parted earth from heaven, I ordered the course of sun and moon.'
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-wisdom
+    backs: tie
+    says: The author of Wisdom uses the imagery of Isis to portray Wisdom as a divine woman.
+origin: The Egyptian goddess of right order, Maat, is often named as the model of Proverbs 8. The hymns of Isis are later and bear on Sirach 24 and Wisdom.
+sources: []
+literature: []
+related:
+- '1.2'
+- '19.1'

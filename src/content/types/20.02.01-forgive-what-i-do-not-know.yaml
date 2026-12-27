@@ -1,0 +1,30 @@
+number: '20.2.1'
+title: Forgive what I do not know
+status: draft
+ref: Psalms 51:1-19
+elsewhere:
+- ref: Psalms 19:12-14
+  says: “Cleanse me from hidden faults.”
+- ref: Daniel 9:3-19
+  says: A confession for the whole people.
+- ref: Ezra 9:5-15
+  says: Another.
+- ref: Baruch 1:15-3:8
+  says: Another, for the exiles.
+- ref: Prayer of Manasseh 1:1-15
+  says: The worst king repents.
+- ref: Prayer of Azariah 1:1-22
+  says: In the furnace.
+summary: A person confesses, even sins he cannot name, and asks to be made clean.
+parts:
+- confession
+- unknown sins
+- washing
+- a changed heart
+hebrew: “Create in me a clean heart, O God.”
+greek: The same (Psalm 50 in the Greek count).
+variants: []
+origin: Mesopotamian prayers “to any god” confess sins the speaker does not know, and Hittite kings confess their fathers’ sins in time of plague. Sources for both are still to be opened.
+sources: []
+literature: []
+related: []

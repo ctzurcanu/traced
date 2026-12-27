@@ -1,0 +1,43 @@
+---
+/** Every text used, oldest first, with its date, place, edition and the ideas found in it. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getCollection } from 'astro:content';
+import { byNumber, typePath } from '../lib/types';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const types = byNumber(await getCollection('types'));
+const texts = (await getCollection('texts')).sort((a, b) => a.data.start + a.data.end - b.data.start - b.data.end);
+---
+
+<StarlightPage frontmatter={{ title: 'Texts, oldest first', description: 'The texts in which the ideas are found: date, place and edition.', tableOfContents: false, prev: false, next: false }}>
+	{
+		texts.map(({ id, data }) => {
+			const own = types.filter((t) => t.data.variants.some((v) => v.text === id));
+			return (
+				<Fragment>
+					<h2 id={id}>{data.title}</h2>
+					<p>{data.about}</p>
+					<ul>
+						<li><strong>Language:</strong> {data.language}</li>
+						<li><strong>Written:</strong> {data.when}</li>
+						<li><strong>Place:</strong> {data.place.name} ({data.place.note})</li>
+						<li>
+							<strong>{data.edition.reproduced ? 'Quoted from' : 'Edition or reference'}:</strong> <a href={data.edition.url}>{data.edition.label}</a>
+						</li>
+						{own.length > 0 && (
+							<li>
+								<strong>Ideas:</strong>{' '}
+								{own.map((t, i) => (
+									<Fragment>
+										{i > 0 && ', '}
+										<a href={base + typePath(t.data.number)} title={t.data.title}>{t.data.number}</a>
+									</Fragment>
+								))}
+							</li>
+						)}
+					</ul>
+				</Fragment>
+			);
+		})
+	}
+</StarlightPage>

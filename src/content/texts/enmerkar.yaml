@@ -1,0 +1,17 @@
+title: Enmerkar and the Lord of Aratta
+tradition: Sumerian
+language: Sumerian
+start: -2100
+end: -1800
+when: composed c. 21st century BC; copies c. 1800 BC
+disputed: true
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: main find place of the copies; the story is set in Uruk
+about: An epic about a contest between Uruk and Aratta. Its “spell of Nudimmud” speaks of one language for all peoples.
+edition:
+  label: ETCSL 1.8.2.3 (© Oxford, linked only)
+  url: https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm
+  reproduced: false

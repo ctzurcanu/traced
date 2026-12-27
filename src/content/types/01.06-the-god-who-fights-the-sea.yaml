@@ -1,0 +1,53 @@
+number: '1.6'
+title: The god who fights the sea
+status: draft
+ref: Psalms 74:12-17
+elsewhere:
+- ref: Isaiah 27:1
+  says: Leviathan, the fleeing, the twisting serpent.
+- ref: Isaiah 51:9-10
+  says: Rahab cut to pieces.
+- ref: Psalms 89:8-14
+  says: “You crushed Rahab.”
+- ref: Job 26:5-14
+  says: “His hand pierced the fleeing serpent.”
+- ref: Job 41:1-34
+  says: Leviathan as a creature God is proud of.
+- ref: Daniel 7:1-8
+  says: Four beasts out of the sea.
+- ref: Habakkuk 3:8-15
+  says: Was your wrath against the sea?
+summary: Before or behind the ordered world stands a fight between a god and the sea or its dragon.
+parts:
+- the sea as a person
+- a dragon with many heads or coils
+- a weapon
+- order, kingship or creation after it
+hebrew: “You crushed the heads of Leviathan.”
+greek: “The heads of the dragon”, given as food “to the Ethiopian peoples”.
+variants:
+- text: baal-cycle
+  where: KTU 1.2 iv; 1.5 i
+  says: Baal strikes down Prince Sea; Litan, the twisting serpent with seven heads.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-leviathan
+    backs: tie
+    says: Job’s Leviathan is said to reflect Lotan of Ugarit; Isaiah 27:1 calls it the twisting serpent.
+- text: enuma-elish
+  where: tablet IV
+  says: Marduk nets Tiamat, splits her, and makes the sky.
+  tie: shared
+  sure: high
+  sources:
+  - id: yale-3
+    backs: tie
+    says: 'C. Hayes: Psalm 74 and Isaiah 51 allude to a god who slays a watery monster before creation; Genesis 1 leaves it out.'
+origin: The names and epithets are those of Ugarit, almost word for word in Isaiah 27:1. The link of the battle with creation is closer to Babylon.
+sources: []
+literature: []
+related:
+- '1.1.1'
+- '1.3'
+- '13.2'

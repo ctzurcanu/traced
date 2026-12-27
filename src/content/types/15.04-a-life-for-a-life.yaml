@@ -1,0 +1,29 @@
+number: '15.4'
+title: A life for a life
+status: draft
+ref: Genesis 9:4-6
+summary: Whoever takes a human life must pay with their own.
+parts:
+- killing forbidden
+- the penalty is death
+- a reason given
+hebrew: “Whoever sheds human blood, by a human shall his blood be shed”, because humans are God’s image.
+greek: The Greek does not say “by a human”.
+variants:
+- text: ur-nammu
+  where: law 1
+  says: A person who commits murder is to be killed.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-ur-nammu
+    backs: telling
+    says: A man who commits murder must be put to death.
+origin: The rule is common in ancient law. The reason, that humans are God’s image, is known only from Genesis.
+literature:
+- roth
+- westermann
+related:
+- '2.2'
+- '5.1'
+motifs: []

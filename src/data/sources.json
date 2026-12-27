@@ -1,0 +1,462 @@
+{
+	"aabner": {
+		"label": "“Human Identity and Purpose Redefined: Gen 1:26–28 and 2:5–25 in Context”, AABNER",
+		"url": "https://doi.org/10.35068/aabner.v1i3.830"
+	},
+	"barnea": {
+		"label": "G. Barnea, “Enforcing YHWH’s Covenant with Blessings and Curses”, TheTorah.com (2022)",
+		"url": "https://thetorah.com/article/enforcing-yhwhs-covenant-with-blessings-and-curses-imperial-style"
+	},
+	"bi-gilgamesh": {
+		"label": "L. M. Pryke, “The Influence of Gilgamesh on the Bible”, Bible and Interpretation (2019)",
+		"url": "https://bibleinterp.arizona.edu/node/3048"
+	},
+	"cambridge-nations": {
+		"label": "“The Dispersion of the Peoples after the Flood”, Cambridge University Press",
+		"url": "https://core-prod.cambridgecore.org/core/product/DB3B39945C6F3C5371861FCBE006289E/core-reader"
+	},
+	"chavel": {
+		"label": "S. Chavel, “Psalm 82”, University of Chicago (2020)",
+		"url": "https://voices.uchicago.edu/sbchavel/2020/07/01/psalm-82"
+	},
+	"corley": {
+		"label": "J. Corley, Ben Sira’s Teaching on Friendship (2002, open-access edition 2020)",
+		"url": "https://mural.maynoothuniversity.ie/14430/1/Corley.pdf"
+	},
+	"darshan-web": {
+		"label": "G. Darshan, “The Motif of Releasing Birds in ANE Flood Stories”, TheTorah.com (2017)",
+		"url": "https://www.thetorah.com/article/the-motif-of-releasing-birds-in-ane-flood-stories"
+	},
+	"kynes": {
+		"label": "W. Kynes, “A Suitable Match”, Harvard Theological Review 116 (2023), abstract",
+		"url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/C3F958C6B9FE3A6B3AAB3BC01E743EDD/S0017816023000299a.pdf/a-suitable-match-eve-enkidu-and-the-boundaries-of-humanity-in-the-eden-narrative-and-the-epic-of-gilgamesh.pdf"
+	},
+	"levin-nimrod": {
+		"label": "Y. Levin, “Nimrod, Mighty Hunter and King”, TheTorah.com (2020)",
+		"url": "https://www.thetorah.com/article/nimrod-mighty-hunter-and-king-who-was-he"
+	},
+	"livius-flood": {
+		"label": "Livius.org, “The Great Flood: Comparison”",
+		"url": "https://livius.org/articles/misc/great-flood/flood6-parallels"
+	},
+	"livius-weidner": {
+		"label": "Livius.org, “ABC 19 (Weidner Chronicle)”",
+		"url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-19-weidner-chronicle/"
+	},
+	"maqom": {
+		"label": "“The Case of King Enmeduranki”, chapter 1, Marquette University (PDF)",
+		"url": "https://www.marquette.edu/maqom/Chapter%201.pdf"
+	},
+	"nissinen": {
+		"label": "M. Nissinen, Prophets and Prophecy in the Ancient Near East, SBL Press (PDF)",
+		"url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Nissinen.pdf"
+	},
+	"quick": {
+		"label": "L. Quick, “Curses in Deuteronomy and in Old Aramaic Inscriptions”, Bible and Interpretation (2018)",
+		"url": "https://bibleinterp.arizona.edu/node/3822"
+	},
+	"vdtoorn": {
+		"label": "K. van der Toorn, “Becoming Homo Erectus”, TheTorah.com (2025)",
+		"url": "https://www.thetorah.com/article/becoming-homo-erectus-adam-and-eves-in-the-garden-of-eden"
+	},
+	"wp-4macc": {
+		"label": "Wikipedia, “4 Maccabees”",
+		"url": "https://en.wikipedia.org/wiki/4_Maccabees"
+	},
+	"wp-adapa": {
+		"label": "Wikipedia, “Adapa”",
+		"url": "https://en.wikipedia.org/wiki/Adapa"
+	},
+	"wp-ahiqar": {
+		"label": "Wikipedia, “Story of Ahikar”",
+		"url": "https://en.wikipedia.org/wiki/Story_of_Ahikar"
+	},
+	"wp-amenemope": {
+		"label": "Wikipedia, “Instruction of Amenemope”",
+		"url": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+	},
+	"wp-apkallu": {
+		"label": "Wikipedia, “Apkallu”",
+		"url": "https://en.wikipedia.org/wiki/Apkallu"
+	},
+	"wp-aqhat": {
+		"label": "Wikipedia, “Epic of Aqhat”",
+		"url": "https://en.wikipedia.org/wiki/Epic_of_Aqhat"
+	},
+	"wp-ark": {
+		"label": "Wikipedia, “Ark of the Covenant”",
+		"url": "https://en.wikipedia.org/wiki/Ark_of_the_Covenant"
+	},
+	"wp-asmodeus": {
+		"label": "Wikipedia, “Asmodeus”",
+		"url": "https://en.wikipedia.org/wiki/Asmodeus"
+	},
+	"wp-aten": {
+		"label": "Wikipedia, “Great Hymn to the Aten”",
+		"url": "https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten"
+	},
+	"wp-atrahasis": {
+		"label": "Wikipedia, “Atra-Hasis”",
+		"url": "https://en.wikipedia.org/wiki/Atra-Hasis"
+	},
+	"wp-baal": {
+		"label": "Wikipedia, “Baal Cycle”",
+		"url": "https://en.wikipedia.org/wiki/Baal_Cycle"
+	},
+	"wp-baucis": {
+		"label": "Wikipedia, “Baucis and Philemon”",
+		"url": "https://en.wikipedia.org/wiki/Baucis_and_Philemon"
+	},
+	"wp-bellerophon": {
+		"label": "Wikipedia, “Bellerophon”",
+		"url": "https://en.wikipedia.org/wiki/Bellerophon"
+	},
+	"wp-berossus": {
+		"label": "Wikipedia, “Berossus”",
+		"url": "https://en.wikipedia.org/wiki/Berossus"
+	},
+	"wp-book-dead": {
+		"label": "Wikipedia, “Book of the Dead”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+	},
+	"wp-cain": {
+		"label": "Wikipedia, “Cain and Abel”",
+		"url": "https://en.wikipedia.org/wiki/Cain_and_Abel"
+	},
+	"wp-catalogue": {
+		"label": "Wikipedia, “Catalogue of Women”",
+		"url": "https://en.wikipedia.org/wiki/Catalogue_of_Women"
+	},
+	"wp-cherub": {
+		"label": "Wikipedia, “Cherub”",
+		"url": "https://en.wikipedia.org/wiki/Cherub"
+	},
+	"wp-council": {
+		"label": "Wikipedia, “Divine Council”",
+		"url": "https://en.wikipedia.org/wiki/Divine_Council"
+	},
+	"wp-covenant": {
+		"label": "Wikipedia, “Covenant (biblical)”",
+		"url": "https://en.wikipedia.org/wiki/Covenant_(biblical)"
+	},
+	"wp-covenant-code": {
+		"label": "Wikipedia, “Covenant Code”",
+		"url": "https://en.wikipedia.org/wiki/Covenant_Code"
+	},
+	"wp-cyrus": {
+		"label": "Wikipedia, “Cyrus Cylinder”",
+		"url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+	},
+	"wp-daniel2": {
+		"label": "Wikipedia, “Daniel 2”",
+		"url": "https://en.wikipedia.org/wiki/Daniel_2"
+	},
+	"wp-daniel7": {
+		"label": "Wikipedia, “Daniel 7”",
+		"url": "https://en.wikipedia.org/wiki/Daniel_7"
+	},
+	"wp-dating": {
+		"label": "Wikipedia, “Dating the Bible”",
+		"url": "https://en.wikipedia.org/wiki/Dating_the_Bible"
+	},
+	"wp-deir-alla": {
+		"label": "Wikipedia, “Deir Alla inscription”",
+		"url": "https://en.wikipedia.org/wiki/Deir_Alla_inscription"
+	},
+	"wp-destinies": {
+		"label": "Wikipedia, “Tablet of Destinies (mythic item)”",
+		"url": "https://en.wikipedia.org/wiki/Tablet_of_Destinies_(mythic_item)"
+	},
+	"wp-dream-stela": {
+		"label": "Wikipedia, “Dream Stele”",
+		"url": "https://en.wikipedia.org/wiki/Dream_Stele"
+	},
+	"wp-ecclesiastes": {
+		"label": "Wikipedia, “Ecclesiastes”",
+		"url": "https://en.wikipedia.org/wiki/Ecclesiastes"
+	},
+	"wp-eden": {
+		"label": "Wikipedia, “Garden of Eden”",
+		"url": "https://en.wikipedia.org/wiki/Garden_of_Eden"
+	},
+	"wp-endor": {
+		"label": "Wikipedia, “Witch of Endor”",
+		"url": "https://en.wikipedia.org/wiki/Witch_of_Endor"
+	},
+	"wp-enmeduranki": {
+		"label": "Wikipedia, “Enmeduranki”",
+		"url": "https://en.wikipedia.org/wiki/Enmeduranki"
+	},
+	"wp-enuma": {
+		"label": "Wikipedia, “Enūma Eliš”",
+		"url": "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1"
+	},
+	"wp-eridu": {
+		"label": "Wikipedia, “Eridu Genesis”",
+		"url": "https://en.wikipedia.org/wiki/Eridu_Genesis"
+	},
+	"wp-esarhaddon": {
+		"label": "Wikipedia, “Esarhaddon’s Treaty with Ba’al of Tyre”",
+		"url": "https://en.wikipedia.org/wiki/Esarhaddon%27s_Treaty_with_Ba%27al_of_Tyre"
+	},
+	"wp-eshnunna": {
+		"label": "Wikipedia, “Laws of Eshnunna”",
+		"url": "https://en.wikipedia.org/wiki/Laws_of_Eshnunna"
+	},
+	"wp-etana": {
+		"label": "Wikipedia, “Etana”",
+		"url": "https://en.wikipedia.org/wiki/Etana"
+	},
+	"wp-famine-stela": {
+		"label": "Wikipedia, “Famine Stela”",
+		"url": "https://en.wikipedia.org/wiki/Famine_Stela"
+	},
+	"wp-flood": {
+		"label": "Wikipedia, “Genesis flood narrative”",
+		"url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative"
+	},
+	"wp-genesis1": {
+		"label": "Wikipedia, “Genesis creation narrative”",
+		"url": "https://en.wikipedia.org/wiki/Genesis_1"
+	},
+	"wp-genesis11": {
+		"label": "Wikipedia, “Tower of Babel”",
+		"url": "https://en.wikipedia.org/wiki/Genesis_11"
+	},
+	"wp-gezer": {
+		"label": "Wikipedia, “Gezer calendar”",
+		"url": "https://en.wikipedia.org/wiki/Gezer_calendar"
+	},
+	"wp-gilgamesh": {
+		"label": "Wikipedia, “Epic of Gilgamesh”",
+		"url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+	},
+	"wp-gilgamesh-flood": {
+		"label": "Wikipedia, “Gilgamesh flood myth”",
+		"url": "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
+	},
+	"wp-goliath": {
+		"label": "Wikipedia, “Goliath”",
+		"url": "https://en.wikipedia.org/wiki/Goliath"
+	},
+	"wp-grateful-dead": {
+		"label": "Wikipedia, “Grateful dead (folklore)”",
+		"url": "https://en.wikipedia.org/wiki/Grateful_dead_(folklore)"
+	},
+	"wp-gudea": {
+		"label": "Wikipedia, “Gudea cylinders”",
+		"url": "https://en.wikipedia.org/wiki/Gudea_cylinders"
+	},
+	"wp-hammurabi": {
+		"label": "Wikipedia, “Code of Hammurabi”",
+		"url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+	},
+	"wp-hattusili": {
+		"label": "Wikipedia, “Hattusili III”",
+		"url": "https://en.wikipedia.org/wiki/Hattusili_III"
+	},
+	"wp-hittite-laws": {
+		"label": "Wikipedia, “Hittite laws”",
+		"url": "https://en.wikipedia.org/wiki/Hittite_laws"
+	},
+	"wp-image": {
+		"label": "Wikipedia, “Image of God”",
+		"url": "https://en.wikipedia.org/wiki/Imago_Dei"
+	},
+	"wp-ipuwer": {
+		"label": "Wikipedia, “Ipuwer Papyrus”",
+		"url": "https://en.wikipedia.org/wiki/Ipuwer_Papyrus"
+	},
+	"wp-jephthah": {
+		"label": "Wikipedia, “Jephthah”",
+		"url": "https://en.wikipedia.org/wiki/Jephthah"
+	},
+	"wp-job": {
+		"label": "Wikipedia, “Book of Job”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Job"
+	},
+	"wp-jonah": {
+		"label": "Wikipedia, “Book of Jonah”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Jonah"
+	},
+	"wp-jubilee": {
+		"label": "Wikipedia, “Jubilee (biblical)”",
+		"url": "https://en.wikipedia.org/wiki/Jubilee_(biblical)"
+	},
+	"wp-judgement": {
+		"label": "Wikipedia, “Judgement of Solomon”",
+		"url": "https://en.wikipedia.org/wiki/Judgement_of_Solomon"
+	},
+	"wp-ketef": {
+		"label": "Wikipedia, “Ketef Hinnom scrolls”",
+		"url": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
+	},
+	"wp-king-list": {
+		"label": "Wikipedia, “Sumerian King List”",
+		"url": "https://en.wikipedia.org/wiki/Sumerian_King_List"
+	},
+	"wp-kirta": {
+		"label": "Wikipedia, “Epic of Kirta”",
+		"url": "https://en.wikipedia.org/wiki/Epic_of_Kirta"
+	},
+	"wp-leviathan": {
+		"label": "Wikipedia, “Leviathan”",
+		"url": "https://en.wikipedia.org/wiki/Leviathan"
+	},
+	"wp-lot": {
+		"label": "Wikipedia, “Lot (biblical person)”",
+		"url": "https://en.wikipedia.org/wiki/Lot_(biblical_person)"
+	},
+	"wp-ludlul": {
+		"label": "Wikipedia, “Ludlul bēl nēmeqi”",
+		"url": "https://en.wikipedia.org/wiki/Ludlul_b%C4%93l_n%C4%93meqi"
+	},
+	"wp-mesha": {
+		"label": "Wikipedia, “Mesha Stele”",
+		"url": "https://en.wikipedia.org/wiki/Mesha_Stele"
+	},
+	"wp-mis-pi": {
+		"label": "Wikipedia, “Mîs-pî”",
+		"url": "https://en.wikipedia.org/wiki/M%C3%AEs-p%C3%AE"
+	},
+	"wp-moses": {
+		"label": "Wikipedia, “Moses”",
+		"url": "https://en.wikipedia.org/wiki/Moses"
+	},
+	"wp-nabonidus": {
+		"label": "Wikipedia, “Prayer of Nabonidus”",
+		"url": "https://en.wikipedia.org/wiki/Prayer_of_Nabonidus"
+	},
+	"wp-neferti": {
+		"label": "Wikipedia, “Prophecy of Neferti”",
+		"url": "https://en.wikipedia.org/wiki/Prophecy_of_Neferti"
+	},
+	"wp-nehushtan": {
+		"label": "Wikipedia, “Nehushtan”",
+		"url": "https://en.wikipedia.org/wiki/Nehushtan"
+	},
+	"wp-ordeal": {
+		"label": "Wikipedia, “Trial by ordeal”",
+		"url": "https://en.wikipedia.org/wiki/Trial_by_ordeal"
+	},
+	"wp-passover": {
+		"label": "Wikipedia, “Passover”",
+		"url": "https://en.wikipedia.org/wiki/Passover"
+	},
+	"wp-pessimism": {
+		"label": "Wikipedia, “Dialogue of Pessimism”",
+		"url": "https://en.wikipedia.org/wiki/Dialogue_of_Pessimism"
+	},
+	"wp-proverbs": {
+		"label": "Wikipedia, “Book of Proverbs”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Proverbs"
+	},
+	"wp-psalm29": {
+		"label": "Wikipedia, “Psalm 29”",
+		"url": "https://en.wikipedia.org/wiki/Psalm_29"
+	},
+	"wp-psalm91": {
+		"label": "Wikipedia, “Psalm 91”",
+		"url": "https://en.wikipedia.org/wiki/Psalm_91"
+	},
+	"wp-ptahhotep": {
+		"label": "Wikipedia, “The Maxims of Ptahhotep”",
+		"url": "https://en.wikipedia.org/wiki/The_Maxims_of_Ptahhotep"
+	},
+	"wp-resurrection": {
+		"label": "Wikipedia, “Resurrection of the dead”",
+		"url": "https://en.wikipedia.org/wiki/Resurrection_of_the_dead"
+	},
+	"wp-samson": {
+		"label": "Wikipedia, “Samson”",
+		"url": "https://en.wikipedia.org/wiki/Samson"
+	},
+	"wp-sargon": {
+		"label": "Wikipedia, “Sargon of Akkad”",
+		"url": "https://en.wikipedia.org/wiki/Sargon_of_Akkad"
+	},
+	"wp-scapegoat": {
+		"label": "Wikipedia, “Scapegoat”",
+		"url": "https://en.wikipedia.org/wiki/Scapegoat"
+	},
+	"wp-septuagint": {
+		"label": "Wikipedia, “Septuagint”",
+		"url": "https://en.wikipedia.org/wiki/Septuagint"
+	},
+	"wp-shabbat": {
+		"label": "Wikipedia, “Shabbat”",
+		"url": "https://en.wikipedia.org/wiki/Shabbat"
+	},
+	"wp-sheol": {
+		"label": "Wikipedia, “Sheol”",
+		"url": "https://en.wikipedia.org/wiki/Sheol"
+	},
+	"wp-shuruppak": {
+		"label": "Wikipedia, “Instructions of Shuruppak”",
+		"url": "https://en.wikipedia.org/wiki/Instructions_of_Shuruppak"
+	},
+	"wp-siege": {
+		"label": "Wikipedia, “Assyrian siege of Jerusalem”",
+		"url": "https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem"
+	},
+	"wp-sinuhe": {
+		"label": "Wikipedia, “Story of Sinuhe”",
+		"url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe"
+	},
+	"wp-solomon-temple": {
+		"label": "Wikipedia, “Solomon’s Temple”",
+		"url": "https://en.wikipedia.org/wiki/Solomon%27s_Temple"
+	},
+	"wp-song": {
+		"label": "Wikipedia, “Song of Songs”",
+		"url": "https://en.wikipedia.org/wiki/Song_of_Songs"
+	},
+	"wp-sons": {
+		"label": "Wikipedia, “Sons of God”",
+		"url": "https://en.wikipedia.org/wiki/Sons_of_God"
+	},
+	"wp-tabernacle": {
+		"label": "Wikipedia, “Tabernacle”",
+		"url": "https://en.wikipedia.org/wiki/Tabernacle"
+	},
+	"wp-theodicy": {
+		"label": "Wikipedia, “Babylonian Theodicy”",
+		"url": "https://en.wikipedia.org/wiki/Babylonian_Theodicy"
+	},
+	"wp-tobit": {
+		"label": "Wikipedia, “Book of Tobit”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Tobit"
+	},
+	"wp-trades": {
+		"label": "Wikipedia, “Satire of the Trades”",
+		"url": "https://en.wikipedia.org/wiki/Satire_of_the_Trades"
+	},
+	"wp-two-brothers": {
+		"label": "Wikipedia, “Tale of Two Brothers”",
+		"url": "https://en.wikipedia.org/wiki/Tale_of_Two_Brothers"
+	},
+	"wp-ur-lament": {
+		"label": "Wikipedia, “Lament for Ur”",
+		"url": "https://en.wikipedia.org/wiki/Lament_for_Ur"
+	},
+	"wp-ur-nammu": {
+		"label": "Wikipedia, “Code of Ur-Nammu”",
+		"url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu"
+	},
+	"wp-westcar": {
+		"label": "Wikipedia, “Westcar Papyrus”",
+		"url": "https://en.wikipedia.org/wiki/Westcar_Papyrus"
+	},
+	"wp-wisdom": {
+		"label": "Wikipedia, “Book of Wisdom”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Wisdom"
+	},
+	"wp-works-days": {
+		"label": "Wikipedia, “Works and Days”",
+		"url": "https://en.wikipedia.org/wiki/Works_and_Days"
+	},
+	"yale-3": {
+		"label": "C. Hayes, Yale Open Courses RLST 145, lecture 3",
+		"url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-3"
+	}
+}

@@ -1,0 +1,42 @@
+number: '4.3.1'
+title: Asking the dead
+status: draft
+ref: 1 Samuel 28:3-25
+elsewhere:
+- ref: Deuteronomy 18:9-14
+  says: The ban, with a list of diviners.
+- ref: Isaiah 8:19-22
+  says: “Why consult the dead on behalf of the living?”
+- ref: Sirach 46:20
+  says: Samuel prophesied even after his death.
+summary: A desperate man has a dead one called up to tell him what is coming.
+parts:
+- a silent god
+- a night visit
+- a pit, a medium, a rite
+- the dead man speaks of doom
+hebrew: The woman of Endor brings up Samuel for Saul.
+greek: She is a “ventriloquist” (engastrimythos).
+variants:
+- text: hittite-pits
+  where: rites for the underworld
+  says: A pit is dug, and offerings are let down to the powers below.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-endor
+    backs: tie
+    says: H. Hoffner took the Hebrew word for a ritual pit, with relatives in Sumerian, Akkadian, Hittite and Ugaritic.
+- text: odyssey
+  where: 11.13–151
+  says: Odysseus digs a pit, pours blood, and the dead seer Tiresias tells him his future.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-endor
+    backs: tie
+    says: K.-P. Adam compares Odysseus and Tiresias and argues for Greek influence on 1 Samuel 28.
+origin: The rite was known all around the eastern Mediterranean, and forbidden in Israel.
+sources: []
+literature: []
+related: []

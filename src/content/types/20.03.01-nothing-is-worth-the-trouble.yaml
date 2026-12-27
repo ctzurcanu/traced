@@ -1,0 +1,32 @@
+number: '20.3.1'
+title: Nothing is worth the trouble
+status: draft
+ref: Ecclesiastes 1:1-2:26
+elsewhere:
+- ref: Ecclesiastes 3:1-15
+  says: A time for everything.
+summary: Whatever people do comes to nothing, and nothing is new.
+parts:
+- every pursuit tried
+- each has its opposite
+- the same end for wise and fool
+hebrew: “Vapor of vapors.”
+greek: “Vanity of vanities.”
+variants:
+- text: pessimism
+  where: whole text
+  says: The slave praises love, piety, riches and good works, and then the opposite; at last only death is good.
+  tie: shared
+  sure: low
+  sources:
+  - id: wp-pessimism
+    backs: tie
+    says: Its yes and no resemble the list of times in Ecclesiastes 3; both have been read as gloomy or cheerful.
+origin: A mood found in Babylon, Egypt and Greece. Greek thought of the 3rd century BC is also proposed as background.
+sources:
+- id: wp-ecclesiastes
+  backs: tie
+  says: The author may have been influenced by Stoic and Epicurean thought and probably knew works from Egypt and Mesopotamia.
+literature: []
+related:
+- '20.1'

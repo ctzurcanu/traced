@@ -1,0 +1,17 @@
+title: Enki and Ninmah
+tradition: Sumerian
+language: Sumerian
+start: -1900
+end: -1700
+when: copies c. 1900–1700 BC
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: main find place of the copies
+about: The gods tire of their labour, so human beings are made from clay to do it.
+edition:
+  label: ETCSL 1.1.2 (© Oxford, linked only)
+  url: https://etcsl.orinst.ox.ac.uk/section1/tr112.htm
+  reproduced: false

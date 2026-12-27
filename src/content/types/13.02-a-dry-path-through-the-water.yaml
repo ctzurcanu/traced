@@ -1,0 +1,46 @@
+number: '13.2'
+title: A dry path through the water
+status: draft
+ref: Exodus 14:1-15:21
+elsewhere:
+- ref: Joshua 3:7-17
+  says: The Jordan stops for the ark.
+- ref: 2 Kings 2:7-14
+  says: Elijah and Elisha strike the Jordan with a cloak.
+- ref: Isaiah 51:9-11
+  says: The crossing is told as the wounding of a sea monster.
+- ref: Wisdom 19:5-9
+  says: The sea crossing is a new creation.
+summary: Water is divided by power from above so that some may pass, and it closes on their enemies.
+parts:
+- water split in two
+- walls of water
+- a safe crossing
+- the pursuers drown
+hebrew: An east wind divides the sea; Israel crosses and the Egyptians drown.
+greek: The wind comes from the south, as seen from Egypt.
+variants:
+- text: westcar
+  where: third tale
+  says: A magician lays one half of a lake upon the other to find a lost pendant.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-westcar
+    backs: telling
+    says: Djadjaemankh splits the lake and stacks one half on the other. The page does not mention the Bible.
+- text: baal-cycle
+  where: KTU 1.2 iv
+  says: Baal defeats Sea; the song in Exodus 15 also ends with a mountain, a sanctuary and kingship.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Baal defeats Yam, the sea; a palace marks his kingship.
+origin: The story joins an escape with the old picture of a god who masters the sea.
+sources: []
+literature: []
+related:
+- '1.6'
+- '13.1'

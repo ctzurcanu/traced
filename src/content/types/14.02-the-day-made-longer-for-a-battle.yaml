@@ -1,0 +1,30 @@
+number: '14.2'
+title: The day made longer for a battle
+status: draft
+ref: Joshua 10:12-14
+elsewhere:
+- ref: Isaiah 38:7-8
+  says: The shadow goes back ten steps.
+- ref: Sirach 46:4-5
+  says: “Was not one day as long as two?”
+- ref: Habakkuk 3:11
+  says: Sun and moon stand still at God’s arrows.
+summary: The sun is told to wait until the fight is won.
+parts:
+- a prayer in battle
+- sun and moon stop
+- a day like no other
+hebrew: '“Sun, stand still over Gibeon”: quoted from the Book of Jashar.'
+greek: The reference to the Book of Jashar is missing.
+variants:
+- text: iliad
+  where: 2.411–418; 18.239–242
+  says: Agamemnon prays that the sun may not set before Troy falls; later Hera sends the sun down early.
+  tie: similar
+  sure: medium
+  sources: []
+origin: A wish of every commander. Homer has the prayer and, elsewhere, the miracle, but in the opposite direction.
+sources: []
+literature: []
+related:
+- '1.6'

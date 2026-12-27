@@ -1,0 +1,33 @@
+number: '5.1'
+title: The two brothers
+status: draft
+ref: Genesis 4:1-16
+summary: Two brothers with different work become rivals, and one kills the other.
+parts:
+- farmer and shepherd
+- a gift preferred
+- murder and wandering
+hebrew: Cain the farmer kills Abel the shepherd after God prefers Abel’s offering.
+greek: The Greek gives Cain’s words, “Let us go out to the field”, which are missing in the Hebrew.
+variants:
+- text: dumuzi-enkimdu
+  where: whole poem
+  says: The shepherd and the farmer compete for the same goddess. The shepherd wins, and they part as friends.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-cain
+    backs: tie
+    says: Compares the story with Dumuzi and Enkimdu, “a shepherd god and a farmer god”, and with Enlil’s choice between two brothers.
+origin: Only the rivalry of shepherd and farmer is shared, and the Sumerian poem ends in peace. No earlier text with the murder is known.
+literature:
+- kramer
+- westermann
+related:
+- '15.4'
+- '5.2'
+motifs:
+- id: A1297
+  name: 'First murder: Cain and Abel'
+- id: K2211
+  name: Treacherous brother

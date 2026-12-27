@@ -1,0 +1,41 @@
+number: '1.2'
+title: Creating by command
+status: draft
+ref: Genesis 1:3-13, 20-25, 31
+summary: The god speaks, and what is spoken comes to be.
+parts:
+- a spoken command
+- it happens at once
+- the maker approves the work
+hebrew: “And God said… and it was so” structures the whole chapter.
+greek: The same formula, with “it was so” added at places where the Hebrew lacks it.
+variants:
+- text: memphite-theology
+  where: lines 53–57
+  says: Ptah creates through the plan of his heart and the command of his tongue.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-genesis1
+    backs: tie
+    says: “The Memphite Theology has Ptah create by speech.”
+  - id: yale-3
+    backs: tie
+    says: Ptah creates by willing it, which resembles Genesis 1.
+- text: enuma-elish
+  where: Tablet IV, 19–26
+  says: 'Marduk proves his power: at his word a garment, or constellation, vanishes and returns.'
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-enuma
+    backs: telling
+    says: Marduk’s spoken command can wreck and create.
+origin: The nearest match is Egyptian. No route from the Memphis text to Genesis has been shown, so this is marked as similar only.
+literature:
+- lichtheim
+- day
+related:
+- '1.3'
+- '1.5'
+motifs: []

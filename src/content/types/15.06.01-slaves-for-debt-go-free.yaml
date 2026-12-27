@@ -1,0 +1,40 @@
+number: '15.6.1'
+title: Slaves for debt go free
+status: draft
+ref: Exodus 21:1-11
+elsewhere:
+- ref: Leviticus 25:8-55
+  says: The jubilee, every fiftieth year.
+- ref: Deuteronomy 15:1-18
+  says: Debts are released and slaves not sent off empty-handed.
+- ref: Jeremiah 34:8-22
+  says: Zedekiah frees the slaves; their owners take them back.
+- ref: Nehemiah 5:1-13
+  says: Nehemiah cancels debts.
+summary: Someone who has fallen into slavery for debt is released after a set time or by decree.
+parts:
+- debt slavery
+- a fixed number of years or a royal decree
+- return to family and land
+hebrew: A Hebrew slave goes free in the seventh year.
+greek: The same law.
+variants:
+- text: hammurabi
+  where: law 117
+  says: Those sold for debt work three years and are freed in the fourth.
+  tie: shared
+  sure: high
+  sources: []
+- text: ammisaduqa
+  where: whole decree
+  says: The king cancels debts and frees those enslaved for them.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-jubilee
+    backs: tie
+    says: Babylonian kings, Ammi-saduqa among them, decreed “clean slates”; the biblical release is compared with them.
+origin: Babylonian kings gave such releases when they wished. The Bible makes them regular, tied to the count of seven years.
+sources: []
+literature: []
+related: []

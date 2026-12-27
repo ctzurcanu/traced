@@ -1,0 +1,10 @@
+number: '11.6'
+title: The god comes down in fire and cloud
+status: draft
+summary: Fire, smoke, cloud and thunder show that the god is there.
+variants:
+- text: baal-cycle
+  where: KTU 1.4 vii
+  says: Baal opens a rift in the clouds, and the earth shakes at his voice.
+  tie: shared
+  sure: medium

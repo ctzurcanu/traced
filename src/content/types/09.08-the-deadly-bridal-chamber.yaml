@@ -1,0 +1,40 @@
+number: '9.8'
+title: The deadly bridal chamber
+status: draft
+ref: Tobit 6:1-8:21
+elsewhere:
+- ref: Tobit 1:16-2:8
+  says: Tobit buries the dead.
+- ref: Tobit 12:1-22
+  says: “I am Raphael, one of the seven.”
+- ref: Genesis 24:1-67
+  says: Abraham’s servant is led by an angel to the bride.
+summary: A bride’s husbands all die on the wedding night, until one comes with a wise companion who knows the remedy.
+parts:
+- a journey with a helper in disguise
+- a bride with a demon
+- the remedy, from a fish
+- the helper reveals himself
+greek: Raphael, as a hired guide, tells Tobias to burn the heart and liver of a fish.
+variants:
+- text: aeshma
+  where: the demon of wrath
+  says: The demon’s name points to Persia.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-asmodeus
+    backs: tie
+    says: The name is believed to come from Avestan aeshma-daeva.
+origin: Folklorists compare the tale of the Grateful Dead, whose ghost helps the man that buried him; Tobit too is a man who buries the dead. The written versions of that tale known to folklorists are medieval, so it cannot be shown to be older than Tobit.
+sources:
+- id: wp-grateful-dead
+  backs: tie
+  says: Scholars recognise the Grateful Dead motif in Tobit; D. Noy calls it the first record of the tale type in Hebrew literature.
+- id: wp-tobit
+  backs: telling
+  says: The book combines folklore, wisdom tale, travel story, romance and comedy; Sarah’s suitors die on their wedding nights.
+literature: []
+related:
+- '18.4'
+- '7.1'

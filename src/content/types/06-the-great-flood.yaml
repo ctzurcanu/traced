@@ -1,0 +1,86 @@
+number: '6'
+title: The great flood
+status: draft
+ref: Genesis 6:5-9:17
+summary: A flood destroys all life except those in one boat.
+parts:
+- a decision to destroy (100)
+- one person warned (112)
+- a boat built (114) and filled (116)
+- the flood; the boat lands on a mountain (118)
+- birds sent out (120)
+- a sacrifice (124)
+- a promise or settlement (126, 128)
+hebrew: Two accounts appear to be woven together, with different numbers of animals, days and birds.
+greek: One continuous account; dates in the flood year differ slightly from the Hebrew.
+variants:
+- text: atrahasis
+  where: Tablet III
+  says: The oldest full flood story, though the tablet is damaged.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-flood
+    backs: tie
+    says: The Mesopotamian flood myth probably began c. 1880–1595 BC; the Genesis account depends on the Mesopotamian epics.
+- text: sumerian-flood
+  where: columns III–VI
+  says: King Ziusudra survives seven days and nights of storm in a great boat.
+  tie: shared
+  sure: high
+  excerpt: |-
+    All the mighty wind-storms together blew,
+    The flood . . . raged.
+    When for seven days, for seven nights,
+    The flood had overwhelmed the land
+    When the wind-storm had driven the great boat over the mighty
+    waters,
+    The Sun-god came forth, shedding light over heaven and earth.
+  sources:
+  - id: wp-eridu
+    backs: tie
+    says: “Striking parallels”; researchers have long assumed influence on the Hebrew Bible.
+- text: ugarit-flood
+  where: whole tablet
+  says: The survivor tells his own story, as in Gilgamesh.
+  tie: shared
+  sure: high
+  sources: []
+- text: gilgamesh-xi
+  where: Tablet XI
+  says: The fullest and best-preserved Mesopotamian account.
+  tie: shared
+  sure: high
+  excerpt: |-
+    For six days and nights
+    The storm raged, and the cyclone overwhelmed the land.
+    When the seventh day approached the cyclone and the raging flood ceased:
+    --now it had fought like an army.
+    The sea became quiet and went down, and the cyclone and the rain-storm ceased.
+    I looked over the sea and a calm had come,
+    And all mankind were turned into mud,
+    The land had been laid flat like a terrace.
+  sources:
+  - id: wp-flood
+    backs: tie
+    says: The Genesis account “is dependent on the Mesopotamian epics, and particularly on Gilgamesh”.
+  - id: bi-gilgamesh
+    backs: tie
+    says: “The relationship between the texts remains unclear.”
+links:
+- from: atrahasis
+  to: gilgamesh-xi
+  tie: borrowed
+  sure: high
+  note: Tablet XI is adapted from Atrahasis; it even keeps the hero’s name once.
+origin: 'Nearly all scholars hold that the biblical flood depends on Mesopotamian tradition: the same events come in the same order, on a river plain that Israel did not have.'
+literature:
+- lambert-millard
+- george
+- chen
+- finkel
+- westermann
+related: []
+motifs:
+- id: A1010
+  name: Deluge

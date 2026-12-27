@@ -1,0 +1,10 @@
+number: '15.1.1'
+title: The oath between neighbours
+status: draft
+summary: Two men or two peoples settle a quarrel by an oath, a meal and a marker.
+variants:
+- text: sefire
+  where: stelae I–III
+  says: Two kings swear a treaty before their gods and set it up in stone.
+  tie: shared
+  sure: medium

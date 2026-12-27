@@ -1,0 +1,40 @@
+number: '5.8'
+title: The tower that reaches heaven
+status: draft
+ref: Genesis 11:1-5
+summary: People build a city with a tower whose top is in the sky.
+parts:
+- brick and bitumen
+- a tower “to heaven”
+- the city of Babylon
+hebrew: Settlers in Shinar build a city and a tower with its top in the heavens.
+greek: Follows the Hebrew closely.
+variants:
+- text: enuma-elish
+  where: Tablet VI
+  says: The gods themselves make the bricks and raise Babylon’s temple.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-enuma
+    backs: telling
+    says: The gods build Babylon and its temple Esagila for Marduk.
+- text: etemenanki
+  where: building inscriptions
+  says: The king is told to make the tower’s top rival the heavens; it is built of baked brick and bitumen.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-genesis11
+    backs: tie
+    says: Modern scholars think the story was probably influenced by Etemenanki.
+origin: The story is set at Babylon’s real temple tower and turns its official claim upside down. A tower there is older than the surviving inscriptions.
+literature:
+- george-tower
+- day
+related: []
+motifs:
+- id: F772.1
+  name: Tower of Babel
+- id: C771.1
+  name: Building too high a tower

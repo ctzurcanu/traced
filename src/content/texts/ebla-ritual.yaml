@@ -1,0 +1,17 @@
+title: Ritual texts of Ebla
+tradition: Syrian
+language: Eblaite
+start: -2400
+end: -2300
+when: c. 2400 BC
+disputed: false
+place:
+  name: Ebla
+  lat: 35.798
+  lon: 36.798
+  note: find-spot
+about: Rites of purification for a royal wedding.
+edition:
+  label: Wikipedia, “Scapegoat”
+  url: https://en.wikipedia.org/wiki/Scapegoat
+  reproduced: false

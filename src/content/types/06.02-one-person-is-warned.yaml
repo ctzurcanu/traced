@@ -1,0 +1,67 @@
+number: '6.2'
+title: One person is warned
+status: draft
+ref: Genesis 6:8-13; 7:1-4
+summary: A god tells one favoured person that the flood is coming.
+parts:
+- a pious or favoured person
+- a private warning
+- orders to build
+hebrew: Noah, a righteous man, is told directly.
+greek: Follows the Hebrew closely.
+variants:
+- text: atrahasis
+  where: Tablet III
+  says: Enki speaks to the reed wall so as not to break his oath.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-atrahasis
+    backs: telling
+    says: Enki speaks to the wall of the reed hut so as not to break his oath.
+- text: sumerian-flood
+  where: columns III–IV
+  says: Humble King Ziusudra hears a voice at a wall.
+  tie: shared
+  sure: high
+  excerpt: |-
+    In humility he prostrates himself, in reverence (. . .),
+    Daily he stands in attendance (. . .).
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: “Step up to the wall to my left and listen!”, beside the warnings of the other texts.
+- text: gilgamesh-xi
+  where: Tablet XI, 21–27
+  says: 'Ea speaks to the reed house: tear it down and build a ship.'
+  tie: shared
+  sure: high
+  excerpt: |-
+    O House of reeds, O House of reeds! O Wall, O Wall!
+    O House of reeds, hear! O Wall, understand!
+    O man of Shurippak, son of Ubara-Tutu.
+    Throw down the house, build a ship,
+    Forsake wealth, seek after life,
+    Abandon possessions, save thy life,
+    Carry grain of every kind into the ship.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: “Wall, wall!”, beside the warnings of the other texts.
+links:
+- from: atrahasis
+  to: gilgamesh-xi
+  tie: borrowed
+  sure: high
+  note: The speech to the reed wall is taken over almost word for word.
+origin: The warning is constant in the tradition. The trick with the wall disappears in Genesis, because one God both sends the flood and saves Noah.
+literature:
+- lambert-millard
+- george
+- westermann
+related:
+- '6.1'
+- '6.3'
+motifs:
+- id: A1021
+  name: 'Deluge: escape in boat (ark)'

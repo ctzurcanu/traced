@@ -1,0 +1,32 @@
+number: '12.3'
+title: A message acted out
+status: draft
+ref: Ezekiel 4:1-5:17
+elsewhere:
+- ref: Isaiah 20:1-6
+  says: Isaiah goes naked and barefoot.
+- ref: Jeremiah 19:1-15
+  says: He breaks a jar.
+- ref: Hosea 1:2-9
+  says: A marriage and the names of children.
+- ref: 1 Kings 11:29-39
+  says: A cloak torn in twelve.
+summary: A prophet does a strange thing in public; the act is the message.
+parts:
+- an odd act
+- people ask what it means
+- the explanation
+hebrew: Ezekiel draws the siege on a brick, lies on his side, and cuts off his hair.
+greek: He lies on his side 190 days, not 390.
+variants:
+- text: mari
+  where: letter A.3893 (ARM 26 206)
+  says: 'A prophet eats a raw lamb at the city gate and cries: “A devouring will take place!”'
+  tie: shared
+  sure: medium
+  sources: []
+origin: Signs acted out belong to prophets of the region, as well as to rituals and treaty oaths.
+sources: []
+literature: []
+related:
+- '12.2'

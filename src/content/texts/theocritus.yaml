@@ -1,0 +1,17 @@
+title: Theocritus, Idylls
+tradition: Greek
+language: Greek
+start: -280
+end: -250
+when: first half of the 3rd century BC
+disputed: false
+place:
+  name: Alexandria
+  lat: 31.2
+  lon: 29.919
+  note: he worked there and in Sicily
+about: Poems of shepherds and love.
+edition:
+  label: Wikipedia, “Song of Songs”
+  url: https://en.wikipedia.org/wiki/Song_of_Songs
+  reproduced: false

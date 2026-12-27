@@ -1,0 +1,20 @@
+[
+	{"id": "origins", "label": {"en": "Origins"}},
+	{"id": "borrowed", "parent": "origins", "label": {"en": "taken over in"}, "inverse": "taken over from", "color": "#c92a2a", "directional": true},
+	{"id": "shared", "parent": "origins", "label": {"en": "shared tradition"}, "color": "#e8590c", "directional": true},
+	{"id": "same-tradition", "parent": "origins", "label": {"en": "same tradition, later text"}, "color": "#f08c00", "directional": false},
+	{"id": "similar", "parent": "origins", "label": {"en": "similar only"}, "color": "#868e96", "directional": false},
+	{"id": "retold", "parent": "origins", "label": {"en": "same idea elsewhere in the Bible"}, "color": "#0b7285", "directional": false},
+	{"id": "idea", "parent": "origins", "label": {"en": "idea found in the text"}, "color": "#7048e8", "directional": true},
+	{"id": "textual", "label": {"en": "Textual", "ro": "Textual"}},
+	{"id": "translates", "parent": "textual", "label": {"en": "translated as", "ro": "tradus prin"}, "color": "#5f3dc4", "directional": true},
+	{"id": "cross-references", "parent": "textual", "label": {"en": "Cross-references", "ro": "Trimiteri"}},
+	{"id": "parallel", "parent": "cross-references", "label": {"en": "parallel passage", "ro": "pasaj paralel"}, "color": "#4263eb", "directional": false},
+	{"id": "wording", "parent": "cross-references", "label": {"en": "similar wording", "ro": "formulare asemănătoare"}, "color": "#7048e8", "directional": false},
+	{"id": "same-name", "parent": "cross-references", "label": {"en": "name variant", "ro": "altă formă a unui nume"}, "color": "#a05a00", "directional": false},
+	{"id": "cross-reference", "parent": "cross-references", "label": {"en": "general", "ro": "generală"}, "color": "#0c8599", "directional": false},
+	{"id": "spatial", "label": {"en": "Spatial", "ro": "Spațial"}},
+	{"id": "written-at", "parent": "spatial", "label": {"en": "written or found at"}, "color": "#1971c2", "directional": true},
+	{"id": "temporal", "label": {"en": "Temporal", "ro": "Temporal"}},
+	{"id": "written-in", "parent": "temporal", "label": {"en": "written in"}, "color": "#2b8a3e", "directional": true}
+]

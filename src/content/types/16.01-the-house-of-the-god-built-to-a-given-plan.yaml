@@ -1,0 +1,55 @@
+number: '16.1'
+title: The house of the god built to a given plan
+status: draft
+ref: Exodus 25:1-27:21
+elsewhere:
+- ref: 1 Kings 5:1-8:66
+  says: Solomon builds and dedicates the temple.
+- ref: 1 Chronicles 28:11-19
+  says: David hands over a plan “in writing from the hand of the Lord”.
+- ref: Ezekiel 40:1-43:12
+  says: A man with a measuring rod shows the coming temple.
+- ref: 1 Esdras 5:47-7:15
+  says: The second temple.
+summary: A god orders his dwelling and shows its plan; it is built exactly, consecrated, and filled with his presence.
+parts:
+- the order to build
+- a plan shown from above
+- materials and craftsmen
+- dedication
+- the god moves in
+hebrew: Moses is shown the pattern of the tent on the mountain; at the end the glory fills it.
+greek: The same; the chapters on the making (36–40) are shorter and in another order.
+variants:
+- text: gudea
+  where: cylinders A and B
+  says: A god orders the temple in a dream; a figure holds a tablet with its plan; then building and dedication.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-gudea
+    backs: tie
+    says: Its style and format resemble Exodus 25 and Numbers 7; V. Hurowitz finds parallels in 1 Kings 6–8.
+- text: baal-cycle
+  where: KTU 1.4
+  says: Baal’s palace is permitted, built by the craftsman god, and opened with a feast.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Kothar builds Baal’s palace, which marks his kingship.
+- text: ain-dara
+  where: ground plan
+  says: A long building of porch, hall and inner room, near in date to Solomon’s temple.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-solomon-temple
+    backs: tie
+    says: Solomon’s Temple shares features with Ain Dara and Tell Tayinat.
+origin: Temple building was told in one order of steps across the ancient Near East for two thousand years.
+sources: []
+literature: []
+related:
+- '11.5'

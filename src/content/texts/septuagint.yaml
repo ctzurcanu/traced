@@ -1,0 +1,17 @@
+title: Genesis, Septuagint
+tradition: Greek Jewish
+language: Greek
+start: -285
+end: -200
+when: 3rd century BC
+disputed: false
+place:
+  name: Alexandria
+  lat: 31.2
+  lon: 29.919
+  note: the traditional and generally accepted place
+about: The oldest translation of the Torah, made for Greek-speaking Jews.
+edition:
+  label: H. B. Swete, The Old Testament in Greek (1909), public domain
+  url: https://github.com/eliranwong/LXX-Swete-1930
+  reproduced: true

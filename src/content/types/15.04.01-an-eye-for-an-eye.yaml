@@ -1,0 +1,40 @@
+number: '15.4.1'
+title: An eye for an eye
+status: draft
+ref: Exodus 21:22-27
+elsewhere:
+- ref: Leviticus 24:17-22
+  says: The rule for the native and the foreigner alike.
+- ref: Deuteronomy 19:15-21
+  says: A false witness gets what he wished on the other.
+summary: An injury is paid for by the same injury, no more and no less.
+parts:
+- injury to the body
+- equal measure
+- a payment instead, for the lower ranks
+hebrew: “Life for life, eye for eye, tooth for tooth”; a slave goes free for an eye or a tooth.
+greek: In 21:22–23 the case depends on whether the unborn child was “fully formed”, which the Hebrew does not say.
+variants:
+- text: eshnunna
+  where: laws 42–47
+  says: Fines in silver for a nose, an eye, a tooth.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-eshnunna
+    backs: telling
+    says: 'Bodily injuries are paid in silver: one mina for a nose bitten off.'
+- text: hammurabi
+  where: laws 196–201
+  says: Eye for eye and tooth for tooth between free men; fines for commoners.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-covenant-code
+    backs: tie
+    says: The Covenant Code resembles older Near Eastern codes, Hammurabi’s among them.
+origin: The same rule, cases and even order of topics as in Babylonian law. Whether Exodus used Hammurabi’s text or a shared legal tradition is debated.
+sources: []
+literature: []
+related:
+- '15.4.2'

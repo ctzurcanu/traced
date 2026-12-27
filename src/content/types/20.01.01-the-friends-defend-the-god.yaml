@@ -1,0 +1,11 @@
+number: '20.1.1'
+title: The friends defend the god
+status: draft
+ref: Job 4:1-21
+summary: Friends tell a sufferer that he must have sinned; he will not admit it.
+variants:
+- text: theodicy
+  where: the friend’s stanzas
+  says: The friend tells the sufferer that the godless are paid back in the end, and that he speaks against the gods.
+  tie: shared
+  sure: high

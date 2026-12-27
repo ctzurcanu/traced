@@ -1,0 +1,49 @@
+number: '21.1'
+title: The songs of two lovers
+status: draft
+ref: Song of Songs 4:1-5:1
+elsewhere:
+- ref: Psalms 45:1-17
+  says: A royal wedding song.
+- ref: Proverbs 5:15-20
+  says: “Drink water from your own cistern.”
+summary: A girl and a boy sing to each other in a garden, praise each other’s bodies, and call each other sister and brother.
+parts:
+- praise from head to foot
+- “my sister, my bride”
+- garden, gazelle, myrrh
+- love sickness; the closed door
+hebrew: “You have captivated my heart, my sister, my bride.”
+greek: In 1:2 “your breasts are better than wine” instead of “your love”.
+variants:
+- text: egypt-love
+  where: Papyrus Chester Beatty I and others
+  says: The girl is “sister”; her body is praised part by part; the boy stands at her closed door, ill with love.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-song
+    backs: tie
+    says: The Song has parallels with Egyptian and Mesopotamian love poetry.
+- text: inanna-love
+  where: courtship songs
+  says: Inanna calls her bridegroom “brother”; garden, honey and apple tree.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-song
+    backs: tie
+    says: A connection with the sacred marriage of Ishtar and Tammuz has been proposed.
+- text: theocritus
+  where: Idylls
+  says: Shepherds sing of love; a bride is as fair as a horse in a chariot.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-song
+    backs: tie
+    says: Names Theocritus among the parallels.
+origin: The closest match in form and images is Egyptian. The Song is later by centuries, and how the songs travelled is not known.
+sources: []
+literature: []
+related: []

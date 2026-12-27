@@ -1,0 +1,27 @@
+number: '5.5.1'
+title: Lives grow shorter after the flood
+status: draft
+ref: Genesis 11:10-26
+summary: After the flood each generation lives a shorter time.
+parts:
+- a second list
+- the flood as the dividing line
+- falling numbers
+hebrew: From Shem (600 years) down to Nahor (148 years).
+greek: Adds a generation, Kainan, and again adds years before each birth.
+variants:
+- text: king-list
+  where: after the flood
+  says: Reigns fall from hundreds of years to ordinary lengths.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-king-list
+    backs: telling
+    says: The reigns before the flood are the longest.
+origin: The two-part list, divided by the flood and with falling numbers, is the same in both.
+literature:
+- hallo
+- day
+related: []
+motifs: []

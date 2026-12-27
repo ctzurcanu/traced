@@ -1,0 +1,39 @@
+number: '16.3'
+title: The animal that carries evil away
+status: draft
+ref: Leviticus 16:1-34
+elsewhere:
+- ref: Leviticus 14:1-7
+  says: A living bird carries away skin disease.
+- ref: Zechariah 5:5-11
+  says: Wickedness is flown off in a basket.
+summary: The evil of a community is laid on a living creature, which is driven out.
+parts:
+- evil passed on by touch or word
+- an animal or person
+- sent into the wild
+hebrew: 'Two goats by lot: one for the Lord, one “for Azazel”, sent into the desert with the people’s sins.'
+greek: “For Azazel” becomes “for the one that is sent away”.
+variants:
+- text: ebla-ritual
+  where: the wedding rites
+  says: A she-goat with a silver bracelet is driven into the steppe to cleanse a tomb-shrine.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-scapegoat
+    backs: tie
+    says: Some scholars trace the biblical ritual back to Ebla; there the goat carries evil, not sins.
+- text: pharmakos
+  where: the Thargelia and times of plague
+  says: A poor man or criminal is fed, then driven out.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-scapegoat
+    backs: tie
+    says: Describes the Greek rite beside the biblical one.
+origin: 'The rite is older than Israel in Syria. Leviticus gives it a new content: the confession of sins.'
+sources: []
+literature: []
+related: []

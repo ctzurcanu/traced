@@ -1,0 +1,36 @@
+number: '19.2'
+title: Three things, and four
+status: draft
+ref: Proverbs 30:15-31
+elsewhere:
+- ref: Proverbs 6:16-19
+  says: Six things the Lord hates, and seven.
+- ref: Amos 1:3-2:16
+  says: “For three transgressions, and for four.”
+- ref: Sirach 25:1-11
+  says: Three things beautiful, nine thoughts and a tenth.
+summary: 'Sayings count things up: three, and one more.'
+parts:
+- a number and the next one
+- a list
+- the point in the last item
+hebrew: The way of an eagle, a snake, a ship, and a man with a girl.
+greek: The same sayings, placed earlier in the book.
+variants:
+- text: baal-cycle
+  where: KTU 1.4 iii
+  says: “Two feasts Baal hates, three the Rider on the Clouds.”
+  tie: shared
+  sure: high
+  sources: []
+- text: ahiqar
+  where: sayings
+  says: “Two things are good, and a third is pleasing to Shamash.”
+  tie: shared
+  sure: high
+  sources: []
+origin: A form of verse in Syria and Canaan, known at Ugarit eight hundred years before.
+sources: []
+literature: []
+related:
+- '19.1'

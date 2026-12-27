@@ -1,0 +1,39 @@
+number: '7.6'
+title: The night Babylon fell
+status: draft
+ref: Daniel 5:1-31
+elsewhere:
+- ref: Isaiah 21:1-10
+  says: “Fallen, fallen is Babylon.”
+- ref: Jeremiah 51:30-40
+  says: They will be drunk and sleep forever.
+summary: A great city is taken in one night during a feast.
+parts:
+- a feast
+- holy vessels misused
+- a sign
+- the king dies that night
+hebrew: A hand writes on the wall for Belshazzar.
+greek: The same.
+variants:
+- text: cyrus-cylinder
+  where: lines 17–19
+  says: Marduk let Cyrus enter Babylon without a battle.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-cyrus
+    backs: telling
+    says: Marduk took the hand of Cyrus to make him ruler.
+- text: herodotus
+  where: '1.191'
+  says: The Persians drain the river and enter while the city is dancing at a feast.
+  tie: shared
+  sure: medium
+  sources: []
+origin: The fall of 539 BC as remembered from different sides. Belshazzar was the son of Nabonidus and never king.
+sources: []
+literature: []
+related:
+- '17.6'
+- '17.4'

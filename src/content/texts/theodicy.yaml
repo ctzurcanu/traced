@@ -1,0 +1,17 @@
+title: Babylonian Theodicy
+tradition: Babylonian
+language: Akkadian
+start: -1100
+end: -900
+when: c. 1000 BC
+disputed: true
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: region of the author
+about: A sufferer and his friend argue whether the gods are just.
+edition:
+  label: Wikipedia, “Babylonian Theodicy”
+  url: https://en.wikipedia.org/wiki/Babylonian_Theodicy
+  reproduced: false

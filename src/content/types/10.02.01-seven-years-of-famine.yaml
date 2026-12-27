@@ -1,0 +1,40 @@
+number: '10.2.1'
+title: Seven years of famine
+status: draft
+ref: Genesis 41:25-57
+elsewhere:
+- ref: 2 Kings 8:1-6
+  says: Elisha announces seven years of famine.
+- ref: 2 Samuel 24:13
+  says: David may choose seven years of famine (three in the Greek).
+summary: A country goes hungry for seven years; a god has announced it, or ends it.
+parts:
+- the number seven
+- a warning or explanation in a dream
+- a wise official
+- grain stored or the river restored
+hebrew: Seven fat and seven thin cows mean seven good and seven bad years; Joseph stores grain.
+greek: The same story.
+variants:
+- text: aqhat
+  where: tablet 3
+  says: A drought follows Aqhat’s murder; the text speaks of seven years.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-aqhat
+    backs: telling
+    says: A drought of seven years is mentioned, in lines that are hard to read.
+- text: gilgamesh-xi
+  where: Tablet VI
+  says: Ishtar’s bull would bring seven years of empty husks; grain must be stored first.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-famine-stela
+    backs: tie
+    says: The seven-year famine is a motif across the Near East, Gilgamesh included.
+origin: A fixed motif of the region. The Egyptian inscription is much later than its setting and probably later than Genesis.
+sources: []
+literature: []
+related: []

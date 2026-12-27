@@ -1,0 +1,17 @@
+title: Gilgamesh, Siduri’s advice
+tradition: Babylonian
+language: Akkadian
+start: -1800
+end: -1600
+when: Old Babylonian
+disputed: false
+place:
+  name: Sippar
+  lat: 33.059
+  lon: 44.252
+  note: said to be the find-spot
+about: The ale-wife tells Gilgamesh to enjoy the life he has.
+edition:
+  label: Wikipedia, “Epic of Gilgamesh”
+  url: https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+  reproduced: false

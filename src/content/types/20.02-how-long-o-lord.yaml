@@ -1,0 +1,36 @@
+number: '20.2'
+title: How long, O Lord?
+status: draft
+ref: Psalms 13:1-6
+elsewhere:
+- ref: Psalms 6:1-10
+  says: “My soul is deeply distressed.”
+- ref: Psalms 22:1-31
+  says: “Why have You forsaken me?”
+- ref: Psalms 88:1-18
+  says: The darkest of them.
+- ref: Sirach 51:1-12
+  says: Thanks after the rescue.
+summary: 'A sufferer lays his case before his god in a fixed form: cry, description, plea, trust.'
+parts:
+- “how long?”
+- illness, enemies, a hidden face
+- a plea
+- a promise of praise
+hebrew: “How long will You hide Your face from me?”
+greek: The same.
+variants:
+- text: ludlul
+  where: tablets I–II
+  says: My god has forsaken me; I called, but he did not show his face.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ludlul
+    backs: telling
+    says: He loses property, friends and health, and the poem ends in praise.
+origin: Babylonian prayers to Ishtar and other gods have the same parts in the same order, and the very question “how long, my lady?”. A source for these is still to be opened.
+sources: []
+literature: []
+related:
+- '20.1'

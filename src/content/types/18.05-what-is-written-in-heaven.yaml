@@ -1,0 +1,45 @@
+number: '18.5'
+title: What is written in heaven
+status: draft
+ref: Malachi 3:16-18
+elsewhere:
+- ref: Exodus 32:30-33
+  says: “Blot me out of the book.”
+- ref: Psalms 139:13-16
+  says: All my days were written in Your book.
+- ref: Daniel 7:10
+  says: The books were opened.
+- ref: Daniel 10:21
+  says: The book of truth.
+summary: 'The gods keep books: of fates, of deeds, of the living.'
+parts:
+- a book or tablet
+- names or days written down
+- a scribe
+- names wiped out
+hebrew: A book of remembrance is written for those who fear the Lord.
+greek: The same.
+variants:
+- text: enuma-elish
+  where: tablets I and IV
+  says: The Tablet of Destinies gives its owner power over all fates.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-destinies
+    backs: telling
+    says: Whoever holds the tablet has power over the fates; Marduk seizes it from Kingu. The page makes no comparison with the Bible.
+- text: book-dead
+  where: spell 125
+  says: Thoth writes down the result of the weighing.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-book-dead
+    backs: telling
+    says: Describes the judgement in spell 125.
+origin: Babylon’s gods fixed the fates of the year in writing at the New Year. In the Bible the book holds names and deeds rather than fates.
+sources: []
+literature: []
+related:
+- '18.1'

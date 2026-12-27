@@ -1,0 +1,34 @@
+number: '3.1.2'
+title: Guardians at the sacred gate
+status: draft
+ref: Genesis 3:24
+summary: Winged beings guard the way to a holy place.
+parts:
+- composite, winged guardians
+- a gate or path
+- a weapon or terror
+hebrew: Cherubim and a turning, flaming sword guard the way to the tree of life.
+greek: God settles the man opposite the garden, then posts the cherubim.
+variants:
+- text: assyrian-kings
+  where: palace gates
+  says: Colossal winged bulls and lions with human heads stand at palace and temple gates.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-cherub
+    backs: tie
+    says: The word cherub has been linked with Assyrian names for the winged guardians at temple and palace gates.
+- text: gilgamesh-xi
+  where: Tablet IX
+  says: Scorpion-beings guard the mountain gate on the way to the jewelled garden.
+  tie: similar
+  sure: medium
+  sources: []
+origin: The word cherub is related to Akkadian names for protective spirits. The flaming sword has no exact parallel.
+literature:
+- day
+- westermann
+related:
+- '4.1'
+motifs: []

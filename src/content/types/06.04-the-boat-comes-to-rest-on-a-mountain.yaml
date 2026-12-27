@@ -1,0 +1,32 @@
+number: '6.4'
+title: The boat comes to rest on a mountain
+status: draft
+ref: Genesis 7:17-8:5
+summary: As the water falls, the boat lands on a mountain.
+parts:
+- the waters drop
+- a named mountain
+- days counted
+hebrew: The ark rests on the mountains of Ararat, the land of Urartu north of Assyria.
+greek: Follows the Hebrew; the ark rests in the seventh month, on the 27th day rather than the 17th.
+variants:
+- text: gilgamesh-xi
+  where: Tablet XI, 140–146
+  says: The ship is held for seven days by Mount Nisir, now read Nimush.
+  tie: shared
+  sure: high
+  excerpt: |-
+    The ship took its course to the land of Nisir.
+    The mountain of Nisir held the ship, it let it not move.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Mount Nimush beside Ararat.
+origin: The mountain is shared; its name changes with each telling. Genesis looks north, to Armenia (Ararat).
+literature:
+- george
+- day
+related: []
+motifs:
+- id: A1021
+  name: 'Deluge: escape in boat (ark)'

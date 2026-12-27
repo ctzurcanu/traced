@@ -1,0 +1,29 @@
+number: '13.3'
+title: Food and water in the wilderness
+status: draft
+ref: Exodus 16:1-17:7
+elsewhere:
+- ref: Numbers 11:4-34
+  says: The quails become a punishment.
+- ref: Numbers 20:1-13
+  says: Moses strikes the rock twice and loses the land.
+- ref: 1 Kings 17:1-16
+  says: Ravens, then a widow’s jar, feed Elijah.
+- ref: Psalms 78:15-31
+  says: “Bread of angels.”
+- ref: Wisdom 16:20-29
+  says: The manna took on every taste.
+summary: A people without food or water is fed by its god day by day.
+parts:
+- hunger and complaint
+- bread from the sky
+- water from a rock
+- no more than a day’s need
+hebrew: Manna and quails; Moses strikes the rock.
+greek: The same story.
+variants: []
+origin: No clear earlier parallel was found. Honeydew left by insects on tamarisk trees in Sinai is often named as the natural background.
+sources: []
+literature: []
+related:
+- '13.2'

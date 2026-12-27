@@ -1,0 +1,264 @@
+{
+	"id": "christian",
+	"title": "Gregorian calendar",
+	"note": "With the days of the Western churches. Orthodox dates are given where the two differ by rule.",
+	"start": "365 * (y - 1) + floor((y - 1) / 4) - floor((y - 1) / 100) + floor((y - 1) / 400) + 1",
+	"months": [
+		{
+			"name": "January",
+			"short": "Jan",
+			"days": 31
+		},
+		{
+			"name": "February",
+			"short": "Feb",
+			"days": "leap ? 29 : 28"
+		},
+		{
+			"name": "March",
+			"short": "Mar",
+			"days": 31
+		},
+		{
+			"name": "April",
+			"short": "Apr",
+			"days": 30
+		},
+		{
+			"name": "May",
+			"short": "May",
+			"days": 31
+		},
+		{
+			"name": "June",
+			"short": "Jun",
+			"days": 30
+		},
+		{
+			"name": "July",
+			"short": "Jul",
+			"days": 31
+		},
+		{
+			"name": "August",
+			"short": "Aug",
+			"days": 31
+		},
+		{
+			"name": "September",
+			"short": "Sept",
+			"days": 30
+		},
+		{
+			"name": "October",
+			"short": "Oct",
+			"days": 31
+		},
+		{
+			"name": "November",
+			"short": "Nov",
+			"days": 30
+		},
+		{
+			"name": "December",
+			"short": "Dec",
+			"days": 31
+		}
+	],
+	"define": {
+		"leap": "y mod 4 = 0 and (y mod 100 != 0 or y mod 400 = 0)",
+		"century": "floor(y / 100) + 1",
+		"epact": "(14 + 11 * (y mod 19) - floor(3 * century / 4) + floor((5 + 8 * century) / 25)) mod 30",
+		"paschalMoon": "19 April - (epact = 0 or (epact = 1 and y mod 19 > 10) ? epact + 1 : epact)",
+		"easter": "nth(1, Sunday, paschalMoon + 1)",
+		"orthodoxMoon": "next(\"julian\", \"19 April\", 1 January) - (14 + 11 * (y mod 19)) mod 30",
+		"orthodoxEaster": "nth(1, Sunday, orthodoxMoon + 1)"
+	},
+	"days": [
+		{
+			"id": "ash-wednesday",
+			"name": "Ash Wednesday",
+			"kind": "fast",
+			"on": "easter - 46",
+			"note": "Lent begins: forty days before Easter, not counting Sundays."
+		},
+		{
+			"id": "lazarus",
+			"name": "Lazarus Saturday",
+			"on": "orthodoxEaster - 8",
+			"note": "Kept in the Orthodox churches."
+		},
+		{
+			"id": "palm-sunday",
+			"name": "Palm Sunday",
+			"on": "easter - 7",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster - 7"
+				}
+			]
+		},
+		{
+			"id": "maundy-thursday",
+			"name": "Maundy Thursday",
+			"on": "easter - 3",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster - 3"
+				}
+			]
+		},
+		{
+			"id": "good-friday",
+			"name": "Good Friday",
+			"kind": "fast",
+			"on": "easter - 2",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster - 2"
+				}
+			]
+		},
+		{
+			"id": "easter",
+			"name": "Easter",
+			"on": "easter",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster"
+				}
+			],
+			"note": "The Sunday after the first full moon of spring, by the church's tables."
+		},
+		{
+			"id": "thomas",
+			"name": "Thomas Sunday",
+			"on": "easter + 7",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster + 7"
+				}
+			]
+		},
+		{
+			"id": "ascension",
+			"name": "Ascension",
+			"on": "easter + 39",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster + 39"
+				}
+			],
+			"note": "The fortieth day of Easter (Acts 1:3)."
+		},
+		{
+			"id": "pentecost",
+			"name": "Pentecost",
+			"on": "easter + 49",
+			"also": [
+				{
+					"name": "Orthodox",
+					"on": "orthodoxEaster + 49"
+				}
+			],
+			"note": "The fiftieth day of Easter."
+		},
+		{
+			"id": "trinity",
+			"name": "Trinity Sunday",
+			"on": "easter + 56"
+		},
+		{
+			"id": "advent",
+			"name": "Advent Sunday",
+			"on": "nth(-4, Sunday, 25 December)",
+			"note": "The fourth Sunday before Christmas: the church year begins."
+		},
+		{
+			"id": "circumcision",
+			"name": "Naming of Jesus",
+			"on": "1 January",
+			"note": "The eighth day of Christmas."
+		},
+		{
+			"id": "epiphany",
+			"name": "Epiphany",
+			"on": "6 January",
+			"note": "In the West the visit of the Magi, in the East the baptism of Jesus."
+		},
+		{
+			"id": "conversion-of-paul",
+			"name": "Conversion of Paul",
+			"kind": "remembrance",
+			"on": "25 January"
+		},
+		{
+			"id": "presentation",
+			"name": "Presentation (Candlemas)",
+			"on": "2 February",
+			"note": "Forty days from Christmas, after Leviticus 12."
+		},
+		{
+			"id": "annunciation",
+			"name": "Annunciation",
+			"on": "25 March",
+			"note": "Nine months before Christmas."
+		},
+		{
+			"id": "visitation",
+			"name": "Visitation",
+			"on": "31 May"
+		},
+		{
+			"id": "birth-of-john",
+			"name": "Birth of John the Baptist",
+			"on": "24 June"
+		},
+		{
+			"id": "transfiguration",
+			"name": "Transfiguration",
+			"on": "6 August"
+		},
+		{
+			"id": "beheading-of-john",
+			"name": "Beheading of John the Baptist",
+			"kind": "remembrance",
+			"on": "29 August"
+		},
+		{
+			"id": "all-saints",
+			"name": "All Saints",
+			"kind": "remembrance",
+			"on": "1 November"
+		},
+		{
+			"id": "christmas",
+			"name": "Christmas",
+			"on": "25 December",
+			"also": [
+				{
+					"name": "Orthodox, old calendar",
+					"on": "next(\"julian\", \"25 December\", 1 January)"
+				}
+			]
+		},
+		{
+			"id": "stephen",
+			"name": "Saint Stephen",
+			"kind": "remembrance",
+			"on": "26 December"
+		},
+		{
+			"id": "innocents",
+			"name": "Holy Innocents",
+			"kind": "remembrance",
+			"on": "28 December"
+		}
+	]
+}

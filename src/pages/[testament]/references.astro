@@ -1,0 +1,35 @@
+---
+/**
+ * The last "chapter" of the Hebrew Bible (/h-bible/references):
+ * totals of their references, then the sources of every text, map and date.
+ */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import ReferenceSources from '../../components/ReferenceSources.astro';
+import ReferenceTotals from '../../components/ReferenceTotals.astro';
+import { partTotal, partTotals } from '../../lib/reference-totals';
+import { FOLDER, PART_NAME } from '../../lib/scripture';
+
+export function getStaticPaths() {
+	return (['hebrew'] as const).map((part) => ({ params: { testament: FOLDER[part] }, props: { part } }));
+}
+const { part } = Astro.props;
+---
+
+<StarlightPage frontmatter={{ title: `References: ${partTotal(part)}`, description: 'Where the Bible text, original languages, alignments and dates come from.', tableOfContents: false, prev: false, next: false, head: [{ tag: 'title', content: `${PART_NAME[part]} - References | traced` }] }}>
+	<ReferenceTotals books={partTotals(part)} unit="Book" />
+	<ReferenceSources books={partTotals(part)} />
+	<h2>Sources of the texts, maps and dates</h2>
+	<ul>
+		<li><strong>English:</strong> Berean Standard Bible (BSB), public domain. Section headings from the same.</li>
+		<li><strong>Septuagint (all books):</strong> H. B. Swete, <em>The Old Testament in Greek</em>, 1909, public domain, digitized by P. Amicarelli and E. Wong (<a href="https://github.com/eliranwong/LXX-Swete-1930">LXX-Swete-1930</a>, GPL-3.0). The English beside the books that are only in the Septuagint is L. C. L. Brenton's translation (1851, public domain) in the revision by A. Boyd, CC0.</li>
+		<li><strong>Hebrew Old Testament:</strong> Westminster Leningrad Codex (morphology from Open Scriptures), as packaged by Clear-Bible.</li>
+		<li>
+			<strong>Word alignments (English ↔ Greek/Hebrew):</strong> <a href="https://github.com/Clear-Bible/Alignments">Clear-Bible/Alignments</a>, manual BSB alignments by Biblica, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <strong>English ↔ Septuagint:</strong> computed for this site (<code>scripts/link-septuagint.py</code>) from the Greek beside the Hebrew, the BSB and Brenton's English; not checked by hand. A Greek word that says something else than the English has no link.
+		</li>
+		<li><strong>Where and when the texts were written:</strong> the source is named on each text (<a href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}texts`}>Texts, oldest first</a>). The maps and timelines show nothing from inside the stories.</li>
+		<li>
+			<strong>Lexicon and grammar:</strong> <a href="https://github.com/STEPBible/STEPBible-Data">STEPBible Data</a> by Tyndale House, Cambridge (<a href="https://www.stepbible.org">STEPBible.org</a>): brief lexicons of extended Strong's numbers (TBESH, TBESG), morphology code expansions (TEHMC, TEGMC) and the tagged Hebrew Old Testament (TAHOT), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Greek grammar codes from SBLGNT as packaged by Clear-Bible.
+		</li>
+		<li><strong>Map tiles:</strong> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</li>
+	</ul>
+</StarlightPage>

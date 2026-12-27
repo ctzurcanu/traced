@@ -1,0 +1,47 @@
+number: '3.2'
+title: Food that gives endless life
+status: draft
+ref: Genesis 2:9; 3:22
+summary: A plant, food or drink would let a human live for ever.
+parts:
+- a life-giving food
+- it is close at hand
+- the human does not get to keep it
+hebrew: The tree of life stands in the middle of the garden. The humans are sent away before they eat from it.
+greek: The same tree, the “wood of life”.
+variants:
+- text: adapa
+  where: Fragment B
+  says: Adapa is offered the food and water of life in heaven and refuses both.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-adapa
+    backs: tie
+    says: Andreasen (1981) lists the test with food among the parallels; Heidel rejected the comparison.
+- text: gilgamesh-xi
+  where: Tablet XI, end
+  says: Gilgamesh finds a plant that makes the old young again and loses it to a snake.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    Showing it to Ur-Shanabi, he told him that it was a most marvellous plant, and that it would enable a man to obtain his heart's desire. Its name was Shîbu issahir amelu, i.e., The old man becometh young [again], and Gilgamish declared that he would eat of it in order to recover his lost youth …
+    (Budge’s summary of the passage)
+  sources:
+  - id: vdtoorn
+    backs: tie
+    says: The plant lost to the snake is the epic’s counterpart to the tree of life.
+  - id: yale-3
+    backs: tie
+    says: Names “a plant of life or a plant of eternal youth” as the shared motif.
+origin: Near loss of endless life is a Mesopotamian theme. A tree of life as a story element, though common in art, is not known from an earlier text.
+literature:
+- mettinger
+- izreel
+- george
+related:
+- '3.3'
+- '4.1'
+motifs:
+- id: E90
+  name: Tree of life

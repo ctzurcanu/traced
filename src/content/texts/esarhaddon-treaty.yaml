@@ -1,0 +1,17 @@
+title: Succession treaty of Esarhaddon
+tradition: Assyrian
+language: Akkadian
+start: -672
+end: -672
+when: 672 BC
+disputed: false
+place:
+  name: Nimrud
+  lat: 36.1
+  lon: 43.33
+  note: main find-spot; another copy was found at Tell Tayinat
+about: An oath of loyalty to the crown prince, with long lists of curses.
+edition:
+  label: Wikipedia, “Esarhaddon’s Treaty with Ba’al of Tyre”
+  url: https://en.wikipedia.org/wiki/Esarhaddon%27s_Treaty_with_Ba%27al_of_Tyre
+  reproduced: false

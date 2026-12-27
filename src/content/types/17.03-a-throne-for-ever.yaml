@@ -1,0 +1,49 @@
+number: '17.3'
+title: A throne for ever
+status: draft
+ref: 2 Samuel 7:1-17
+elsewhere:
+- ref: Psalms 89:1-52
+  says: The promise, and the bitter question where it has gone.
+- ref: Psalms 132:1-18
+  says: An oath for an oath.
+- ref: 1 Chronicles 17:1-15
+  says: The same oracle again.
+- ref: Sirach 47:11
+  says: A covenant of kings.
+summary: A prophet promises a king that his line will always rule.
+parts:
+- the king wants to build
+- the god refuses, or asks
+- a lasting house for the king
+- punishment, but no rejection
+hebrew: David will not build God a house; God will build him one.
+greek: The same.
+variants:
+- text: assyrian-prophecy
+  where: oracles to Esarhaddon
+  says: Your son and your son’s son will rule before Ninurta; I will build up your throne.
+  tie: shared
+  sure: high
+  sources:
+  - id: nissinen
+    backs: telling
+    says: Oracles to Esarhaddon and Ashurbanipal, some kept in the archives.
+- text: gudea
+  where: cylinder A
+  says: For the temple Gudea is promised a long and prosperous rule.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-gudea
+    backs: telling
+    says: A god orders the ruler to build his house.
+origin: Temple and dynasty belong together in royal texts. The refusal of the temple is the unusual part.
+sources:
+- id: wp-covenant
+  backs: tie
+  says: 'M. Weinfeld: the promises to Abraham and David are close in language to Assyrian royal grants.'
+literature: []
+related:
+- '17.2'
+- '16.1'

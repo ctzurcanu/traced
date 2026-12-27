@@ -1,0 +1,58 @@
+number: '2.3'
+title: Humans made to do the work
+status: draft
+ref: Genesis 2:5, 15
+summary: Humans exist to work the land, in place of or on behalf of a god.
+parts:
+- land that needs labour
+- humans made or placed to do it
+hebrew: The man is put in the garden to work it and keep it.
+greek: Follows the Hebrew closely.
+variants:
+- text: enki-ninmah
+  where: opening
+  says: The gods complain about digging canals, so humans are made to do it.
+  tie: shared
+  sure: high
+  sources: []
+- text: atrahasis
+  where: Tablet I
+  says: The lesser gods go on strike; humans are created to take over the toil.
+  tie: shared
+  sure: high
+  sources:
+  - id: aabner
+    backs: tie
+    says: “Humans were created as a labor force to relieve the lower caste of deities from their toil.”
+  - id: wp-atrahasis
+    backs: telling
+    says: The lesser gods strike after 40 years, and man is made to do the work.
+- text: enuma-elish
+  where: Tablet VI, 3–6
+  says: Humans are made so that the gods can be served and set free.
+  tie: shared
+  sure: high
+  excerpt: |-
+    I will solidify blood, I will form bone.
+    I will set up man, 'Man' [shall be] his name.
+    I will create the man 'Man.'
+    The service of the gods shall be established, and I will set them (i.e., the gods) free.
+  sources:
+  - id: wp-enuma
+    backs: telling
+    says: Man is made to serve the gods.
+links:
+- from: atrahasis
+  to: enuma-elish
+  tie: borrowed
+  sure: high
+  note: Enuma Elish shortens the Atrahasis account.
+origin: The link between making humans and farm work is shared. In Mesopotamia the work feeds the gods; in Genesis God plants the garden to feed the human.
+literature:
+- lambert-millard
+- batto
+related:
+- '1.5'
+- '2.1'
+- '3.5'
+motifs: []

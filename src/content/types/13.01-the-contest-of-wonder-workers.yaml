@@ -1,0 +1,33 @@
+number: '13.1'
+title: The contest of wonder-workers
+status: draft
+ref: Exodus 7:8-13; 8:16-19
+elsewhere:
+- ref: 1 Kings 18:20-40
+  says: Elijah against the prophets of Baal.
+- ref: Bel and the Dragon 1:1-27
+  says: Daniel exposes the priests of Bel.
+summary: A god’s servant and a king’s magicians match their powers before the court.
+parts:
+- court magicians
+- an animal made from a lifeless thing
+- the same feat repeated
+- one side is shown to be stronger
+hebrew: Aaron’s staff becomes a serpent and swallows those of the magicians.
+greek: The staff becomes a “dragon” (drakon).
+variants:
+- text: westcar
+  where: second tale
+  says: A lector-priest makes a crocodile of wax that comes alive.
+  tie: shared
+  sure: low
+  sources:
+  - id: wp-westcar
+    backs: telling
+    says: Ubaoner shapes a crocodile of wax that comes to life in the water. The page does not mention the Bible.
+origin: 'Exodus knows the reputation of Egypt’s lector-priests: its word for the magicians is an Egyptian title.'
+sources: []
+literature: []
+related:
+- '7.2'
+- '13.2'

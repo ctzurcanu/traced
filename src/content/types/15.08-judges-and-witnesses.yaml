@@ -1,0 +1,10 @@
+number: '15.8'
+title: Judges and witnesses
+status: draft
+summary: Disputes go to appointed judges who take no bribe and hear more than one witness.
+variants:
+- text: hammurabi
+  where: laws 1–5
+  says: A false accuser or witness suffers what he wished on the other; a judge who changes his verdict loses his seat.
+  tie: shared
+  sure: high

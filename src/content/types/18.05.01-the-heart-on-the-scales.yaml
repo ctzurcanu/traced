@@ -1,0 +1,37 @@
+number: '18.5.1'
+title: The heart on the scales
+status: draft
+ref: Proverbs 24:10-12
+elsewhere:
+- ref: Proverbs 16:1-2
+  says: The Lord weighs the motives.
+- ref: Proverbs 21:2
+  says: The Lord weighs the heart.
+- ref: Job 31:5-6
+  says: “Let God weigh me with honest scales.”
+- ref: Daniel 5:25-28
+  says: “You have been weighed and found lacking.”
+- ref: Psalms 62:9
+  says: People on a balance are lighter than breath.
+summary: A god weighs what is inside a person.
+parts:
+- scales
+- the heart
+- a judge who cannot be deceived
+hebrew: “Does not He who weighs hearts consider it?”
+greek: “The Lord knows the hearts of all.”
+variants:
+- text: book-dead
+  where: spell 125
+  says: The heart is laid on the scales against the feather of right order; Thoth writes the result.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-book-dead
+    backs: telling
+    says: The heart is weighed against the feather of Maat.
+origin: In Egypt it is a scene after death; in Proverbs a saying about life. The picture is most likely Egyptian.
+sources: []
+literature: []
+related:
+- '15.3.1'

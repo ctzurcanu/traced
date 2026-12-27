@@ -1,0 +1,142 @@
+{
+	"id": "islamic",
+	"title": "Hijri calendar",
+	"note": "Calculated; a sighting of the moon can move a day by one.",
+	"evening": true,
+	"approximate": true,
+	"start": "354 * (y - 1) + floor((3 + 11 * y) / 30) + 227015",
+	"months": [
+		{
+			"name": "Muharram",
+			"days": 30
+		},
+		{
+			"name": "Safar",
+			"days": 29
+		},
+		{
+			"name": "Rabi I",
+			"days": 30
+		},
+		{
+			"name": "Rabi II",
+			"days": 29
+		},
+		{
+			"name": "Jumada I",
+			"days": 30
+		},
+		{
+			"name": "Jumada II",
+			"days": 29
+		},
+		{
+			"name": "Rajab",
+			"days": 30
+		},
+		{
+			"name": "Shaban",
+			"days": 29
+		},
+		{
+			"name": "Ramadan",
+			"days": 30
+		},
+		{
+			"name": "Shawwal",
+			"days": 29
+		},
+		{
+			"name": "Dhu al-Qada",
+			"days": 30
+		},
+		{
+			"name": "Dhu al-Hijja",
+			"days": "leap ? 30 : 29"
+		}
+	],
+	"define": {
+		"leap": "(14 + 11 * y) mod 30 < 11"
+	},
+	"days": [
+		{
+			"id": "new-year",
+			"name": "New year of the Hijra",
+			"on": "1 Muharram",
+			"note": "Years are counted from the emigration to Medina, which this verse recalls."
+		},
+		{
+			"id": "ashura",
+			"name": "Ashura",
+			"kind": "remembrance",
+			"on": "10 Muharram",
+			"note": "By tradition the day Moses was saved from Pharaoh. For Shia Muslims, the death of Husayn at Karbala."
+		},
+		{
+			"id": "birth-of-the-prophet",
+			"name": "Birth of the Prophet",
+			"on": "12 Rabi I"
+		},
+		{
+			"id": "night-journey",
+			"name": "Night Journey",
+			"on": "27 Rajab",
+			"note": "The date is a tradition."
+		},
+		{
+			"id": "ramadan",
+			"name": "Ramadan",
+			"kind": "fast",
+			"on": "1 Ramadan",
+			"days": 30
+		},
+		{
+			"id": "badr",
+			"name": "Battle of Badr",
+			"kind": "remembrance",
+			"on": "17 Ramadan"
+		},
+		{
+			"id": "conquest-of-mecca",
+			"name": "Conquest of Mecca",
+			"kind": "remembrance",
+			"on": "20 Ramadan"
+		},
+		{
+			"id": "night-of-decree",
+			"name": "Night of Decree",
+			"on": "27 Ramadan",
+			"note": "Sought in the last ten nights, most often kept on this one."
+		},
+		{
+			"id": "eid-al-fitr",
+			"name": "Eid al-Fitr",
+			"on": "1 Shawwal",
+			"note": "The end of the fast."
+		},
+		{
+			"id": "hajj",
+			"name": "Hajj",
+			"on": "8 Dhu al-Hijja",
+			"days": 6
+		},
+		{
+			"id": "arafah",
+			"name": "Day of Arafah",
+			"on": "9 Dhu al-Hijja",
+			"note": "By tradition 5:3 was revealed on this day."
+		},
+		{
+			"id": "eid-al-adha",
+			"name": "Eid al-Adha",
+			"on": "10 Dhu al-Hijja",
+			"note": "The feast of the sacrifice of Abraham."
+		},
+		{
+			"id": "days-of-tashriq",
+			"name": "Days of Tashriq",
+			"on": "11 Dhu al-Hijja",
+			"days": 3
+		}
+	]
+}

@@ -1,0 +1,27 @@
+number: '5.4'
+title: The first vineyard and the drunken father
+status: draft
+ref: Genesis 9:18-27
+summary: The first wine-maker gets drunk, and his sons react differently.
+parts:
+- wine discovered
+- drunkenness and nakedness
+- a son’s duty kept or broken
+hebrew: Noah plants the first vineyard and lies uncovered. Ham sees him; Shem and Japheth cover him. Canaan is cursed.
+greek: Follows the Hebrew closely.
+variants:
+- text: aqhat
+  where: KTU 1.17 i
+  says: A good son takes his father’s hand when he is drunk and carries him home.
+  tie: similar
+  sure: medium
+  sources: []
+origin: The Ugaritic list shows the duty that Ham fails in. An earlier story with this plot is not known.
+literature:
+- parker
+- westermann
+related:
+- '5.7'
+motifs:
+- id: A1428
+  name: Acquisition of wine

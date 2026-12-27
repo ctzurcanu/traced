@@ -1,0 +1,37 @@
+number: '15.5'
+title: Judgement by a dangerous drink or river
+status: draft
+ref: Numbers 5:11-31
+elsewhere: []
+summary: When there are no witnesses, a god decides the case through a test of the body.
+parts:
+- a charge without proof
+- an oath
+- a test by water
+- the god decides
+hebrew: A woman suspected by her husband drinks water with dust and the ink of a curse.
+greek: The drink is “the water of testing”.
+variants:
+- text: ur-nammu
+  where: laws 13–14
+  says: A test by the river for sorcery, and for a wife accused of adultery.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ordeal
+    backs: tie
+    says: Treats the river ordeals of Ur-Nammu and Hammurabi and the bitter water of Numbers 5 as the same kind of trial.
+- text: hammurabi
+  where: laws 2 and 132
+  says: The accused leaps into the river; a wife who is talked about does so for her husband.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ordeal
+    backs: tie
+    says: The same page describes both of Hammurabi’s laws.
+origin: The same legal idea, with a mild drink where Babylon has the river.
+sources: []
+literature: []
+related:
+- '15.6.1'

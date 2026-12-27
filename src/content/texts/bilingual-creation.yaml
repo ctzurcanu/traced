@@ -1,0 +1,17 @@
+title: Bilingual creation text (Founding of Eridu)
+tradition: Babylonian
+language: Sumerian and Akkadian
+start: -700
+end: -500
+when: copy c. 6th century BC; the text is older, date unknown
+disputed: true
+place:
+  name: Sippar
+  lat: 33.059
+  lon: 44.252
+  note: find place of the copy
+about: A short account that opens with a long list of what did not yet exist.
+edition:
+  label: E. A. Wallis Budge, The Babylonian Legends of the Creation (1921), public domain
+  url: https://github.com/GITenberg/The-Babylonian-Legends-of-the-Creation_9914
+  reproduced: true

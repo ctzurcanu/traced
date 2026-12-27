@@ -1,0 +1,16 @@
+number: '18.7'
+title: The Lord is king
+status: draft
+ref: Psalms 93:1-5
+summary: The god has taken his throne; the sea, the fields and the peoples must cheer.
+variants:
+- text: baal-cycle
+  where: KTU 1.2 iv
+  says: “Yamm is dead, Baal shall be king!”
+  tie: shared
+  sure: high
+- text: enuma-elish
+  where: tablet IV, opening
+  says: 'The gods give Marduk the throne and call out: “Marduk is king!”'
+  tie: shared
+  sure: medium

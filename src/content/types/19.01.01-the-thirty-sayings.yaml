@@ -1,0 +1,33 @@
+number: '19.1.1'
+title: The thirty sayings
+status: draft
+ref: Proverbs 22:17-23:11
+elsewhere: []
+summary: One book of advice reused in another.
+parts:
+- “incline your ear”
+- thirty chapters
+- do not rob the poor, do not move the boundary stone
+- at table with a ruler
+- riches grow wings
+hebrew: “Have I not written for you thirty sayings?”
+greek: 22:20 has “three times” instead of “thirty”.
+variants:
+- text: amenemope
+  where: chapters 1–30
+  says: 'The same advice in thirty chapters: the poor, the boundary stone, the ruler’s table, riches that fly off like geese.'
+  tie: borrowed
+  sure: high
+  sources:
+  - id: wp-amenemope
+    backs: tie
+    says: Most scholars hold that Proverbs 22:17–23:10 depends on it; a minority does not. The number thirty in 22:20 is a correction by A. Erman to fit it.
+  - id: wp-proverbs
+    backs: tie
+    says: A large part of 22:17–24:22 recasts it.
+origin: 'The clearest case in the Bible of a text taken over from another literature. It was reworked freely: the order differs and the God of Israel stands in place of the Egyptian gods.'
+sources: []
+literature: []
+related:
+- '15.7'
+- '19.1.2'

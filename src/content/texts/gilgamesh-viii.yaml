@@ -1,0 +1,17 @@
+title: Gilgamesh, lament for Enkidu
+tradition: Babylonian
+language: Akkadian
+start: -1300
+end: -1000
+when: standard version
+disputed: false
+place:
+  name: Uruk
+  lat: 31.32
+  lon: 45.64
+  note: the hero’s city
+about: Gilgamesh mourns his friend.
+edition:
+  label: Wikipedia, “Epic of Gilgamesh”
+  url: https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+  reproduced: false

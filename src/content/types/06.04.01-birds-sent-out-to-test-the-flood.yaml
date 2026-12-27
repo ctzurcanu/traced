@@ -1,0 +1,53 @@
+number: '6.4.1'
+title: Birds sent out to test the flood
+status: draft
+ref: Genesis 8:6-12
+summary: The survivor releases birds from the boat to learn whether the land is dry.
+parts:
+- a window or hatch
+- birds sent more than once
+- a bird that does not return
+hebrew: A raven goes back and forth, then a dove is sent three times and brings back an olive leaf.
+greek: 'The raven “did not return”: closer to Gilgamesh than the Hebrew is.'
+variants:
+- text: ugarit-flood
+  where: lines on the birds
+  says: A dove returns tired; then a water-bird is sent.
+  tie: shared
+  sure: high
+  sources:
+  - id: darshan-web
+    backs: tie
+    says: Lists a study of the birds in this tablet (Cavigneaux 2007), and notes that its reading as a flood story is debated.
+- text: gilgamesh-xi
+  where: Tablet XI, 146–155
+  says: A dove and a swallow return; the raven does not.
+  tie: shared
+  sure: high
+  excerpt: |-
+    When the seventh day had come
+    I brought out a dove and let her go free.
+    The dove flew away and [then] came back;
+    Because she had no place to alight on she came back.
+    I brought out a swallow and let her go free.
+    The swallow flew away and [then] came back;
+    Because she had no place to alight on she came back.
+    I brought out a raven and let her go free.
+    The raven flew away, she saw the sinking waters.
+    She ate, she pecked in the ground, she croaked, she came not back.
+  sources:
+  - id: darshan-web
+    backs: tie
+    says: 'Quotes Heidel: Noah released the raven first, “Utnapishtim … sent the raven out last”.'
+  - id: wp-gilgamesh-flood
+    backs: telling
+    says: Dove and swallow return, the raven does not.
+origin: 'A shared Mesopotamian tradition. Direct copying from Gilgamesh is doubtful: the number, kind and order of the birds vary from text to text. The scene may have stood in Atrahasis, but the tablet is broken there.'
+literature:
+- darshan
+- george
+related:
+- '6.5'
+motifs:
+- id: A1021.2
+  name: Bird scouts sent out from ark

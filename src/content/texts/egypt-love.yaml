@@ -1,0 +1,17 @@
+title: Egyptian love songs
+tradition: Egyptian
+language: Egyptian
+start: -1300
+end: -1100
+when: New Kingdom, c. 1300–1100 BC
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.66
+  note: region of most copies
+about: Songs of young lovers who call each other brother and sister.
+edition:
+  label: Wikipedia, “Song of Songs”
+  url: https://en.wikipedia.org/wiki/Song_of_Songs
+  reproduced: false

@@ -1,0 +1,36 @@
+number: '2.2'
+title: Humans in the image of a god
+status: draft
+ref: Genesis 1:26-27; 5:1-3; 9:6
+summary: A human being is the image or likeness of the creator.
+parts:
+- likeness to a god
+- a special rank among creatures
+- the image as a representative
+hebrew: All humankind, male and female, is made in God’s image and likeness.
+greek: '“According to our image and according to likeness”: the Greek adds “and” between the two words.'
+variants:
+- text: merikare
+  where: closing hymn
+  says: Human beings are images of the god, who came from his body.
+  tie: similar
+  sure: medium
+  sources: []
+- text: fekheriye
+  where: Aramaic text
+  says: 'A statue that stands for the ruler before the god is his “likeness” and “image”: the same word pair as Genesis 1:26.'
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-image
+    backs: tie
+    says: The inscription uses the Aramaic words for “image” and “likeness” for a king’s statue.
+origin: In Egypt and Assyria it is usually the king who is the image of a god. A common view is that Genesis gives this royal title to everyone. The exact source is debated.
+literature:
+- middleton
+- day
+related:
+- '2.4'
+- '2.1'
+- '15.4'
+motifs: []

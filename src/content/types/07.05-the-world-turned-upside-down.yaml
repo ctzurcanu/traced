@@ -1,0 +1,53 @@
+number: '7.5'
+title: The world turned upside down
+status: draft
+ref: Isaiah 24:1-23
+elsewhere:
+- ref: Isaiah 3:1-15
+  says: Children will rule.
+- ref: Micah 7:1-6
+  says: A man’s enemies are in his own house.
+- ref: 1 Samuel 2:1-10
+  says: 'Hannah’s song: here God himself reverses the ranks.'
+summary: 'Everything is reversed: servant and master, day and night; it is a sign that order has gone.'
+parts:
+- ranks reversed
+- nature out of order
+- mourning of the land
+- someone who will set it right
+hebrew: '“As with the servant, so with his master”: the earth staggers like a drunkard.'
+greek: The same.
+variants:
+- text: neferti
+  where: lines 20–57
+  says: The sun is veiled, the river dry, a man kills his father; then a king from the south restores order.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-neferti
+    backs: telling
+    says: Neferti foretells chaos, then a king from the south who restores order.
+- text: ipuwer
+  where: passim
+  says: The rich man is in rags; she who had no box owns a chest.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-ipuwer
+    backs: telling
+    says: R. Enmarch calls this the motif of the inverted world.
+- text: deir-alla
+  where: combination I
+  says: Small birds taunt the eagle; the poor woman mixes myrrh.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-deir-alla
+    backs: telling
+    says: Birds and animals are shown in reversed roles.
+origin: A form of prophecy in Egypt from about 1900 BC, and in Balaam’s vision close to Israel.
+sources: []
+literature: []
+related:
+- '12.4'
+- '17.1'

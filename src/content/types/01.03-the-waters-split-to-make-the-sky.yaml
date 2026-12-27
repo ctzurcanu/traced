@@ -1,0 +1,37 @@
+number: '1.3'
+title: The waters split to make the sky
+status: draft
+ref: Genesis 1:6-8
+summary: The first water is divided, and one half is held up as the sky.
+parts:
+- one body of water
+- a division into upper and lower
+- a barrier that keeps the upper water in place
+hebrew: God makes a vault to divide the waters above from the waters below.
+greek: 'The vault is a “firm thing” (stereoma), and a sentence is added: “and God saw that it was good”.'
+variants:
+- text: enuma-elish
+  where: Tablet IV, 137–140
+  says: Marduk splits the sea goddess in two, raises one half as the sky and sets a guard over her waters.
+  tie: shared
+  sure: high
+  excerpt: |-
+    He slit Tiâmat open like a flat (?) fish [cut into] two pieces,
+    The one half he raised up and shaded the heavens therewith,
+    He pulled the bolt, he posted a guard,
+    He ordered them not to let her water escape.
+  sources:
+  - id: yale-3
+    backs: tie
+    says: Marduk splits Tiamat “like a shellfish into two parts” and holds back the waters, as the firmament does.
+  - id: wp-genesis1
+    backs: tie
+    says: In both a dome-shaped firmament holds back the water.
+origin: Splitting the waters and holding back the upper half is a specific, unusual detail found in both. Genesis has it without a battle or a body.
+literature:
+- heidel-genesis
+- lambert-myths
+- day
+related:
+- '1.1.1'
+motifs: []

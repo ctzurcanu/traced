@@ -1,0 +1,45 @@
+number: '7.4'
+title: The kingdom fell for its king’s sins
+status: draft
+ref: 2 Kings 21:1-26; 23:26-27
+elsewhere:
+- ref: Judges 2:11-23
+  says: 'The cycle: sin, oppression, cry, deliverer.'
+- ref: 2 Chronicles 33:1-20
+  says: Here Manasseh repents and is restored.
+- ref: Prayer of Manasseh 1:1-15
+  says: His prayer.
+- ref: 2 Maccabees 4:16-17
+  says: “It is no light thing to act against the laws of God.”
+summary: 'History is explained: a dynasty falls because a king wronged a god or his temple.'
+parts:
+- kings judged one by one
+- the right place of worship
+- a sin that cannot be undone
+- foreign invaders sent by the god
+hebrew: Judah falls for the sins of Manasseh, in spite of Josiah.
+greek: The same.
+variants:
+- text: weidner
+  where: whole text
+  says: Each early king is judged by how he treated the temple of Marduk in Babylon.
+  tie: shared
+  sure: medium
+  sources:
+  - id: livius-weidner
+    backs: telling
+    says: A letter on the blessings the gods gave earlier rulers who sacrificed to Marduk in Esagila. The page makes no comparison with the Bible.
+- text: mesha
+  where: lines 4–6
+  says: Omri oppressed Moab “because Chemosh was angry with his land”.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-mesha
+    backs: telling
+    says: Mesha says Omri oppressed Moab because Chemosh was angry with his land.
+origin: Reading history as the work of an angry god is shared by Israel, Moab and Babylon. Judging a whole line of kings by one sanctuary is shared with Babylon.
+sources: []
+literature: []
+related:
+- '7.3'

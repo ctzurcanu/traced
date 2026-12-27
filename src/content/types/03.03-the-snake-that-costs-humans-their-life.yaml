@@ -1,0 +1,39 @@
+number: '3.3'
+title: The snake that costs humans their life
+status: draft
+ref: Genesis 3:1-5, 14-15
+summary: A snake comes between humans and endless life.
+parts:
+- a snake near the life-giving plant
+- humans lose the chance
+- the snake gains or is punished
+hebrew: A clever snake persuades the woman to eat. It is cursed to crawl, and enmity follows.
+greek: The snake is “most sensible” (phronimotatos). The seed that will strike it is referred to as “he”, although the Greek word for seed is neuter.
+variants:
+- text: gilgamesh-xi
+  where: Tablet XI, end
+  says: While Gilgamesh bathes, a snake swallows the plant that would have restored his youth.
+  tie: shared
+  sure: medium
+  excerpt: |-
+    Whilst there a serpent discovered the whereabouts of the plant through its smell and swallowed it. When Gilgamish saw what had happened he cursed aloud, and sat down and wept.
+    (Budge’s summary of the passage)
+  sources:
+  - id: bi-gilgamesh
+    backs: tie
+    says: The theft of the herb is compared with Eden, but “the parallels are by no means universally accepted”.
+  - id: wp-gilgamesh
+    backs: telling
+    says: A serpent steals the plant while he bathes and sheds its skin.
+origin: Snake, special plant and lost immortality appear together in both. In Gilgamesh the snake steals; in Genesis it talks.
+literature:
+- george
+- mettinger
+- day
+related:
+- '3.2'
+- '3.2.1'
+- '4.1'
+motifs:
+- id: A1335.5
+  name: 'Origin of death: serpent given immortality instead of man'

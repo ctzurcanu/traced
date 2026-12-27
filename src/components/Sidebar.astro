@@ -1,0 +1,262 @@
+---
+/** Sidebar override: relation types (checkboxes show or hide them on study surfaces), the types of ideas, and the Hebrew Bible in three parts. */
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import { getCollection } from 'astro:content';
+import { bibleIndex, septuagintIndex } from '../lib/bible-index';
+import { bookSlug, SIGN } from '../lib/scripture';
+import { relationTree } from '../lib/relation-tree';
+import IdeaTree from './IdeaTree.astro';
+import RelationNode from './RelationNode.astro';
+
+const roots = await relationTree('en');
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const here = Astro.url.pathname.replace(/\/$/, '');
+// The tree of ideas.
+const types = await getCollection('types');
+const currentType = here.match(/\/types\/([\d-]+)$/)?.[1].replace(/-/g, '.');
+// The Hebrew Bible in its three parts, in the order of Sefaria (public/bible-index.json is in this order).
+const [, folder, page = ''] = here.match(/\/(h-bible|septuagint)\/([^/]+)$/) ?? [];
+const currentBook = page === 'references' ? '' : page;
+const books = bibleIndex();
+const place = (b: string) => books.findIndex((x) => x.book === b);
+const parts = [
+	{ title: 'Torah', from: 0, to: place('Joshua') },
+	{ title: 'Prophets', from: place('Joshua'), to: place('Psalms') },
+	{ title: 'Writings', from: place('Psalms'), to: books.length },
+].map((k) => ({ ...k, sign: SIGN.hebrew, folder: 'h-bible', index: 'bible-index.json', open: folder ? books.slice(k.from, k.to).some((b) => bookSlug(b.book) === currentBook) : k.from === 0 }));
+const others = septuagintIndex();
+parts.push({ title: 'Only in the Septuagint', from: 0, to: others.length, sign: SIGN.greek, folder: 'septuagint', index: 'septuagint-index.json', open: folder === 'septuagint' });
+---
+
+
+<div class="rfr-trees">
+	<div class="rel-tree">
+		<RelationNode node={{ id: '', label: "Links", directional: false, children: roots }} />
+	</div>
+
+	<details open class="tree">
+		<summary>Ideas</summary>
+		<ul class="texts-tree">
+			<li><a href={base} aria-current={here === base.replace(/\/$/, '') ? 'page' : undefined}>Index</a></li>
+			<li><a href={`${base}texts`} aria-current={here.endsWith('/texts') ? 'page' : undefined}>Texts, oldest first</a></li>
+		</ul>
+		<div class="texts-tree"><IdeaTree types={types} fold current={currentType} /></div>
+	</details>
+
+	{
+		parts.map((k) => (
+			<details open={k.open} class="tree">
+				<summary>{k.sign} {k.title}</summary>
+				<div class="book-tree" data-index={`${base}${k.index}`} data-base={`${base}${k.folder}/`} data-from={k.from} data-to={k.to} data-current-book={currentBook} />
+			</details>
+		))
+	}
+	<p class="refs"><a href={`${base}h-bible/references`}>References and sources</a></p>
+</div>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+
+<script>
+	import { bookSlug } from '../lib/scripture';
+	import { COUNTS_EVENT, readCount, readHidden, writeHidden } from '../lib/relation-filter';
+	import { setText } from '../lib/set-text';
+
+	// ---- Relation tree: checkboxes hide/show relation types everywhere ----
+	// A parent (any level) stands for the types below it: its checkbox sets them all, its count is their sum.
+	const nodes = [...document.querySelectorAll<HTMLElement>('.rel-tree .rel-node')].map((el) => ({
+		box: el.querySelector<HTMLInputElement>('input')!,
+		count: el.querySelector<HTMLElement>('.n')!,
+		types: [...el.querySelectorAll<HTMLInputElement>('input[data-rel]')].map((b) => b.dataset.rel!),
+	}));
+	const sync = () => {
+		const hidden = readHidden();
+		for (const { box, types } of nodes) {
+			const off = types.filter((k) => hidden.has(k)).length;
+			box.checked = off === 0;
+			box.indeterminate = off > 0 && off < types.length;
+		}
+	};
+	for (const { box, types } of nodes)
+		box.addEventListener('change', () => {
+			const hidden = readHidden();
+			for (const id of types) (box.checked ? hidden.delete(id) : hidden.add(id));
+			writeHidden(hidden);
+			sync();
+		});
+	sync();
+	const showCounts = () => {
+		for (const { count, types } of nodes) setText(count, String(types.reduce((n, k) => n + readCount(k), 0)));
+	};
+	window.addEventListener(COUNTS_EVENT, showCounts);
+	showCounts();
+
+	// ---- Trees of the Hebrew Bible, the New Testament and The Quran, built from cached JSON indexes ----
+	// A surah has a number `n` and one chapter, so its sections sit directly under it.
+	type Book = { book: string; n?: number; english?: string; chapters: number[]; sections: { c: number; v: number; title: string }[] };
+	for (const host of document.querySelectorAll<HTMLElement>('.book-tree')) {
+		const slug = (b: Book) => (b.n ? String(b.n) : bookSlug(b.book));
+		const base = host.dataset.base!;
+		const curBook = host.dataset.currentBook;
+		const curCh = Number(location.hash.match(/^#(\d+)/)?.[1] ?? 1);
+		fetch(host.dataset.index!, { cache: 'force-cache' })
+			.then((r) => r.json())
+			.then((all: Book[]) => {
+				const books = all.slice(Number(host.dataset.from), host.dataset.to ? Number(host.dataset.to) : undefined);
+				const ul = document.createElement('ul');
+				for (const b of books) {
+					const li = document.createElement('li');
+					const det = document.createElement('details');
+					const sum = document.createElement('summary');
+					sum.textContent = b.n ? `${b.n}. ${b.book} · ${b.english}` : b.book;
+					if (b.n) sum.title = sum.textContent;
+					det.append(sum);
+					let built = false;
+					const build = () => {
+						if (built) return;
+						built = true;
+						const chs = document.createElement('ul');
+						if (b.n) {
+							const at = Number(location.hash.match(/^#(\d+)/)?.[1] ?? 1);
+							const now = slug(b) === curBook ? b.sections.findLast((s) => s.v <= at) : undefined;
+							for (const s of b.sections) {
+								const sli = document.createElement('li');
+								const sa = document.createElement('a');
+								sa.href = `${base}${slug(b)}#${s.v}`;
+								sa.textContent = `${s.v} ${s.title}`;
+								if (s === now) sa.setAttribute('aria-current', 'page');
+								sli.append(sa);
+								chs.append(sli);
+							}
+							det.append(chs);
+							return;
+						}
+						b.chapters.forEach((_, i) => {
+							const c = i + 1;
+							const href = `${base}${slug(b)}#${c}`;
+							const secs = b.sections.filter((s) => s.c === c);
+							const cli = document.createElement('li');
+							const cdet = document.createElement('details');
+							const csum = document.createElement('summary');
+							const a = document.createElement('a');
+							a.href = href;
+							a.textContent = `${c}`;
+							if (slug(b) === curBook && c === curCh) {
+								a.setAttribute('aria-current', 'page');
+								cdet.open = true;
+							}
+							csum.append(a);
+							cdet.append(csum);
+							if (secs.length) {
+								const sul = document.createElement('ul');
+								for (const s of secs) {
+									const sli = document.createElement('li');
+									const sa = document.createElement('a');
+									sa.href = `${href}:${s.v}`;
+									sa.textContent = s.title;
+									sli.append(sa);
+									sul.append(sli);
+								}
+								cdet.append(sul);
+							} else csum.classList.add('leaf');
+							cli.append(cdet);
+							chs.append(cli);
+						});
+						chs.className = 'chapters';
+						det.append(chs);
+					};
+					det.addEventListener('toggle', () => det.open && build());
+					if (slug(b) === curBook) {
+						det.open = true;
+						build();
+					}
+					li.append(det);
+					ul.append(li);
+				}
+				host.append(ul);
+				host.querySelector('[aria-current="page"]')?.scrollIntoView({ block: 'center' });
+			});
+	}
+</script>
+
+<style>
+	.refs a {
+		color: var(--sl-color-white);
+		text-decoration: none;
+	}
+	.refs {
+		margin: 0.5rem 0;
+	}
+	.rfr-trees {
+		font-size: var(--sl-text-sm);
+	}
+	.tree > summary {
+		font-weight: 600;
+		color: var(--sl-color-white);
+		cursor: pointer;
+		padding: 0.25rem 0;
+	}
+	.tree ul {
+		list-style: none;
+		padding-left: 0.55rem;
+		margin: 0;
+	}
+	.rel-tree {
+		color: var(--sl-color-white);
+	}
+	.book-tree :global(ul),
+	.texts-tree :global(ul) {
+		list-style: none;
+		margin: 0;
+		padding-left: 0.55rem;
+	}
+	/* Long names end in an ellipsis instead of wrapping. */
+	.tree :global(summary),
+	.tree :global(a) {
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.tree :global(a) {
+		display: block;
+	}
+	.tree :global(summary > a) {
+		display: inline;
+	}
+	/* Entries without an arrow leave its room, so every level steps in by the same amount. */
+	.tree :global(li > a),
+	.tree :global(summary.leaf) {
+		padding-inline-start: 0.75rem;
+	}
+	.book-tree :global(summary),
+	.texts-tree :global(summary) {
+		cursor: pointer;
+		padding: 0.05rem 0;
+		color: var(--sl-color-gray-2);
+	}
+	.book-tree :global(.chapters) {
+		display: flex;
+		flex-direction: column;
+	}
+	.book-tree :global(a),
+	.texts-tree :global(a) {
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.book-tree :global(a:hover),
+	.texts-tree :global(a:hover) {
+		color: var(--sl-color-white);
+	}
+	.book-tree :global(a[aria-current='page']),
+	.texts-tree :global(a[aria-current='page']) {
+		color: var(--sl-color-text-accent);
+		font-weight: 600;
+	}
+	.book-tree :global(summary.leaf) {
+		list-style: none;
+	}
+	.book-tree :global(details ul a),
+	.texts-tree :global(details ul a) {
+		font-size: var(--sl-text-xs);
+	}
+</style>

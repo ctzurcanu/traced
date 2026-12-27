@@ -1,0 +1,36 @@
+number: '9.5'
+title: The letter that kills its bearer
+status: draft
+ref: 2 Samuel 11:14-25
+elsewhere: []
+summary: A man is sent off with a letter that orders his own death.
+parts:
+- a king who wants a man dead
+- a sealed letter
+- the trusting bearer
+hebrew: David sends Uriah back to the siege with the order to leave him alone in the front line.
+greek: The same story.
+variants:
+- text: sargon-urzababa
+  where: last part
+  says: Ur-Zababa sends Sargon to Uruk with a tablet about killing Sargon.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-sargon
+    backs: tie
+    says: The letter is a parallel to Bellerophon and to the story of Uriah.
+- text: iliad
+  where: 6.168–170
+  says: Proetus gives Bellerophon a folded tablet with deadly signs.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-bellerophon
+    backs: telling
+    says: He is sent off with a sealed tablet asking that the bearer be removed from the world.
+origin: One folktale motif in three literatures; the Sumerian version is the oldest. In the other two the bearer survives; Uriah does not.
+sources: []
+literature: []
+related:
+- '10.1'

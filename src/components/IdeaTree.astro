@@ -1,0 +1,30 @@
+---
+/** The ideas below a number, as nested lists. links: short entries for the sidebar, which fold; otherwise with the main passage. */
+import type { CollectionEntry } from 'astro:content';
+import { childrenOf, mainRef, motifList, nice, typePath } from '../lib/types';
+
+interface Props { from?: string; types: CollectionEntry<'types'>[]; fold?: boolean; current?: string }
+const { from, types, fold = false, current = '' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const list = childrenOf(from, types).map(({ data }) => ({ data, inner: childrenOf(data.number, types).length > 0, open: current === data.number || current.startsWith(`${data.number}.`) }));
+---
+
+<ul>
+	{
+		list.map(({ data, inner, open }) => {
+			const a = <a href={base + typePath(data.number)} title={data.title} aria-current={data.number === current ? 'page' : undefined}>{data.number} {data.title}</a>;
+			return fold && inner ? (
+				<li><details open={open}><summary title={data.title}>{a}</summary><Astro.self from={data.number} types={types} fold current={current} /></details></li>
+			) : (
+				<li>{a}{!fold && mainRef(data) && <span class="at"> {nice(mainRef(data)!)}</span>}{inner && <Astro.self from={data.number} types={types} fold={fold} current={current} />}{!fold && <Fragment set:html={motifList(data.number, base).replace(/ id="m[\d-]+"/g, '')} />}</li>
+			);
+		})
+	}
+</ul>
+
+<style>
+	.at {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+</style>

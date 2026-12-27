@@ -1,0 +1,17 @@
+title: Tent shrine at Timna
+tradition: Midianite
+language: a building, not a text
+start: -1150
+end: -1100
+when: 12th century BC
+disputed: true
+place:
+  name: Timna
+  lat: 29.76
+  lon: 34.99
+  note: the remains were found there
+about: A shrine of Hathor turned into a tent shrine.
+edition:
+  label: Wikipedia, “Tabernacle”
+  url: https://en.wikipedia.org/wiki/Tabernacle
+  reproduced: false

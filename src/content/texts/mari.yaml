@@ -1,0 +1,17 @@
+title: Prophets of Mari
+tradition: Amorite
+language: Akkadian
+start: -1775
+end: -1760
+when: c. 1775–1760 BC
+disputed: false
+place:
+  name: Mari
+  lat: 34.55
+  lon: 40.89
+  note: letters from the palace archive
+about: Officials report to the king what a god said through a prophet.
+edition:
+  label: M. Nissinen, Prophets and Prophecy in the Ancient Near East, SBL Press (PDF)
+  url: https://www.sbl-site.org/wp-content/uploads/2024/11/Nissinen.pdf
+  reproduced: false

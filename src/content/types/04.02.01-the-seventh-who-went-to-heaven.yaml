@@ -1,0 +1,46 @@
+number: '4.2.1'
+title: The seventh, who went to heaven
+status: draft
+ref: Genesis 5:21-24
+summary: The seventh in the line before the flood is close to the gods and goes to them.
+parts:
+- seventh in the line
+- special knowledge or friendship with a god
+- taken up instead of dying
+hebrew: Enoch, the seventh from Adam, walks with God for 365 years, and God takes him.
+greek: “Enoch was well-pleasing to God”, and God “transferred” him.
+variants:
+- text: king-list
+  where: opening lines
+  says: 'A king of Sippar, city of the sun god, stands seventh in some versions of the list: Enmeduranki.'
+  tie: shared
+  sure: medium
+  sources:
+  - id: maqom
+    backs: tie
+    says: In three copies Enmeduranki “occupies the seventh place, which in the Genesis genealogy belongs to Enoch”; his city is the sun god’s.
+- text: bit-meseri
+  where: list of sages
+  says: The seventh sage, Utuabzu, “went up to heaven”.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-apkallu
+    backs: tie
+    says: Enoch’s ascent has been proposed to be a variant of, or influenced by, that of the seventh sage Utuabzu.
+links:
+- from: king-list
+  to: bit-meseri
+  tie: shared
+  sure: medium
+  note: Later lists pair the seventh king with the seventh sage.
+origin: Enoch seems to combine the seventh king, linked with the sun god, and the seventh sage, who rose to heaven. His 365 years fit the solar link.
+literature:
+- borger
+- kvanvig
+- day
+related:
+- '6.7'
+- '5.3'
+- '5.5'
+motifs: []

@@ -1,0 +1,11 @@
+number: '7.9'
+title: The city falls and the people are led away
+status: draft
+ref: 2 Kings 25:1-21
+summary: The walls are broken, the temple burns, and the people are marched off to another land.
+variants:
+- text: ur-lament
+  where: songs 5–8
+  says: The city is stormed, its temple is broken into, and its people are carried off.
+  tie: shared
+  sure: medium

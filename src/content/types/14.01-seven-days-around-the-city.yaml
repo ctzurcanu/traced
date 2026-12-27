@@ -1,0 +1,32 @@
+number: '14.1'
+title: Seven days around the city
+status: draft
+ref: Joshua 6:1-27
+elsewhere:
+- ref: Judges 7:1-25
+  says: Gideon wins with torches and trumpets.
+- ref: 2 Maccabees 12:13-16
+  says: Judas calls on the one who threw down Jericho “without rams”.
+summary: A city is taken after a march of seven days ordered by a god.
+parts:
+- a command from the god
+- seven days of silence or marching
+- the seventh day is different
+- the city falls or gives up
+hebrew: Israel walks around Jericho once a day, seven times on the seventh day; the wall falls.
+greek: The same story, shorter in places.
+variants:
+- text: kirta
+  where: KTU 1.14 iii–v
+  says: El tells Kirta to march for days and camp in silence before Udum for seven days; the king gives up on the seventh.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-kirta
+    backs: telling
+    says: El tells him in a dream to besiege Udum and ask for the king’s daughter.
+origin: Both texts share the seven days and the seventh as the turning point, but in Ugarit there is no miracle of walls.
+sources: []
+literature: []
+related:
+- '14.4'

@@ -1,0 +1,37 @@
+number: '4.4'
+title: Death is swallowed
+status: draft
+ref: Isaiah 25:6-8
+elsewhere:
+- ref: Isaiah 5:14
+  says: Sheol opens its mouth wide.
+- ref: Habakkuk 2:5
+  says: Greedy as Death, never satisfied.
+- ref: Hosea 13:14
+  says: “Where, O Death, are your plagues?”
+- ref: Proverbs 30:15-16
+  says: Sheol never says “enough”.
+summary: Death, the great eater, is eaten himself.
+parts:
+- Death as a person
+- an open mouth
+- a feast
+- the end of tears
+hebrew: On his mountain God swallows up death forever.
+greek: 'The other way round: “Death prevailed and swallowed them; but God took away every tear.”'
+variants:
+- text: baal-cycle
+  where: KTU 1.5 i–ii
+  says: 'Death (Mot): one lip to the earth, one to the heavens; Baal goes down into his mouth. Later Mot is defeated.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Mot eats Baal; Anat kills Mot and scatters him.
+origin: The Hebrew word for death is the name of the Ugaritic god. The prophet turns his chief trait against him.
+sources: []
+literature: []
+related:
+- '4.3'
+- '4.5'

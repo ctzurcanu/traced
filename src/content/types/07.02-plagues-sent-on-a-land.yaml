@@ -1,0 +1,48 @@
+number: '7.2'
+title: Plagues sent on a land
+status: draft
+ref: Exodus 7:14-12:36
+elsewhere:
+- ref: Psalms 78:42-51
+  says: A list of the plagues in another order.
+- ref: Psalms 105:26-36
+  says: Another list.
+- ref: 1 Samuel 5:1-12
+  says: The ark brings plague on the Philistines.
+- ref: Wisdom 11:5-16
+  says: Each punishment fits its crime.
+- ref: Wisdom 17:1-21
+  says: The darkness as terror of the mind.
+summary: A god strikes a whole country, blow after blow, until its ruler gives way.
+parts:
+- water turned to blood
+- pests and sickness
+- darkness
+- a ruler who will not yield
+hebrew: Ten plagues, from the Nile turned to blood to the death of the firstborn.
+greek: The same; the fourth plague is the “dog-fly”.
+variants:
+- text: ipuwer
+  where: '2.10'
+  says: “The river is blood”, and people thirst for water.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-ipuwer
+    backs: tie
+    says: Popular books see the Exodus here; most scholars do not accept it.
+- text: atrahasis
+  where: tablets I–II
+  says: The gods send plague, then drought and hunger, before the flood.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-atrahasis
+    backs: telling
+    says: Enlil first sends plague, then decides on the flood.
+origin: Lists of blows by a god are common in curses and epics. The Ipuwer papyrus is not a report of the Exodus.
+sources: []
+literature: []
+related:
+- '13.1'
+- '6'

@@ -1,0 +1,63 @@
+number: '1.1'
+title: Before anything was made
+status: draft
+ref: Genesis 1:1-2; 2:4-6
+summary: The story opens by saying what did not yet exist, then tells how the world began.
+parts:
+- 'a time clause: “when…”'
+- a list of things not yet there
+- the first act of creation
+hebrew: 'Genesis opens this way twice: with an empty, dark earth (1:1–2) and with a land that has no plants, rain or farmer (2:4–6).'
+greek: 'The first words are rendered as an independent sentence: “In the beginning God made the heaven and the earth”.'
+variants:
+- text: enuma-elish
+  where: Tablet I, 1–9
+  says: Neither heaven nor earth has a name; only the mixed waters exist.
+  tie: shared
+  sure: high
+  excerpt: |-
+    When the heavens above were yet unnamed,
+    And the name of the earth beneath had not been recorded,
+    Apsu, the oldest of beings, their progenitor,
+    Mummu Tiâmat, who bare each and all of them--
+    Their waters were merged into a single mass.
+    A field had not been measured, a marsh had not been searched out,
+    When of the gods none was shining,
+    A name had not been recorded, a fate had not been fixed,
+    The gods came into being in the midst of them.
+  sources:
+  - id: yale-3
+    backs: tie
+    says: The opening clause of Genesis is “pretty much exactly like the phrase that starts Enuma Elish”.
+  - id: wp-enuma
+    backs: telling
+    says: It begins before heaven was named and firm ground had a name.
+- text: bilingual-creation
+  where: lines 3–10
+  says: 'A long list of what was missing: no brick, no house, no city.'
+  tie: shared
+  sure: medium
+  excerpt: |-
+    No brick had been laid, no structure of brick had been erected.
+    No house had been made, no city had been built.
+    No city had been made, no creature had been constituted.
+    Enlil's city, (i.e., Nippur) had not been made, E-kur had not been built,
+    Erech had not been made, E-Aena had not been built,
+    The Deep (or Abyss) had not been made, Eridu had not been built.
+    Of the holy house, the house of the gods, the dwelling-place had not been made.
+    All the lands were sea
+  sources: []
+- text: atrahasis
+  where: Tablet I, opening
+  says: 'Opens with a time clause: when the gods still did the work of men.'
+  tie: shared
+  sure: medium
+  sources: []
+origin: Opening a creation story with “when… not yet” is a Mesopotamian habit that Genesis shares. A shared form does not show that one text copied another.
+literature:
+- heidel-genesis
+- lambert-myths
+- day
+related:
+- '1.3'
+motifs: []

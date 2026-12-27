@@ -1,0 +1,17 @@
+title: Edict of Ammi-saduqa
+tradition: Babylonian
+language: Akkadian
+start: -1646
+end: -1640
+when: c. 1646 BC
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: the king’s capital
+about: A royal decree cancelling debts and restoring freedom.
+edition:
+  label: Wikipedia, “Jubilee (biblical)”
+  url: https://en.wikipedia.org/wiki/Jubilee_(biblical)
+  reproduced: false

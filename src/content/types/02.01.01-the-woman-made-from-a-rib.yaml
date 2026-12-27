@@ -1,0 +1,27 @@
+number: '2.1.1'
+title: The woman made from a rib
+status: draft
+ref: Genesis 2:21-25
+summary: The first woman comes from the body of the first man.
+parts:
+- deep sleep
+- a rib taken
+- 'recognition: “bone of my bones”'
+hebrew: The woman is built from the man’s side or rib. The words for woman (ishah) and man (ish) are paired.
+greek: The pun on ish and ishah is lost. The day becomes an “ecstasy” (ekstasis) in place of deep sleep.
+variants:
+- text: enki-ninhursag
+  where: ending
+  says: Eight deities are born to heal Enki. For his rib comes Ninti, whose name can mean both “lady of the rib” and “lady who makes live”.
+  tie: similar
+  sure: low
+  sources: []
+origin: Kramer proposed that this Sumerian pun lies behind the rib. The idea is well known but contested, because the pun works only in Sumerian.
+literature:
+- kramer
+- westermann
+related:
+- '2.4.1'
+motifs:
+- id: A1275.1
+  name: Creation of first woman from man’s rib

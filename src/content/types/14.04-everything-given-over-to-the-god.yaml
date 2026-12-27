@@ -1,0 +1,34 @@
+number: '14.4'
+title: Everything given over to the god
+status: draft
+ref: Joshua 7:1-26
+elsewhere:
+- ref: Deuteronomy 7:1-6
+  says: The command.
+- ref: 1 Samuel 15:1-35
+  says: Saul spares Agag and loses the kingdom.
+- ref: 2 Maccabees 12:40-45
+  says: Forbidden amulets under the clothes of the dead.
+summary: After a victory people and goods are not taken as spoil but destroyed as the god’s own.
+parts:
+- a vow
+- a whole city killed
+- nothing kept
+- punishment for whoever keeps some
+hebrew: Achan keeps a cloak, silver and gold from Jericho, and Israel loses a battle.
+greek: The thing set apart is anathema.
+variants:
+- text: mesha
+  where: lines 14–18
+  says: Mesha took Nebo at night and killed all, seven thousand, “for I had devoted it to Ashtar-Chemosh”.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-mesha
+    backs: telling
+    says: Mesha killed the people of Nebo and devoted them to Ashtar-Chemosh.
+origin: The same word (ḥrm) and custom in Israel and in Moab. How often it was really done is debated; much of the Bible’s version was written centuries later.
+sources: []
+literature: []
+related:
+- '14.1'

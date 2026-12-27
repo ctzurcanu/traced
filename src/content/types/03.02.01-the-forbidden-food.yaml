@@ -1,0 +1,48 @@
+number: '3.2.1'
+title: The forbidden food
+status: draft
+ref: Genesis 2:16-17; 3:1-13
+summary: A first couple may eat everything except one thing, and they eat it.
+parts:
+- one prohibition
+- persuasion to break it
+- eyes opened, shame, questioning
+hebrew: The humans eat from the tree of the knowledge of good and evil.
+greek: Follows the Hebrew closely.
+variants:
+- text: adapa
+  where: Fragment B
+  says: A god’s advice about food decides a human’s fate, but the advice is to refuse, and it is obeyed.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-adapa
+    backs: tie
+    says: 'Among the parallels listed: a test with food said to be deadly, and a summons before the god.'
+- text: enki-ninhursag
+  where: middle
+  says: Enki eats eight plants without leave and is cursed with sickness.
+  tie: similar
+  sure: low
+  sources: []
+- text: works-days
+  where: lines 90–105
+  says: The first woman opens the jar, and troubles spread among people.
+  tie: similar
+  sure: low
+  excerpt: For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men; for in misery men grow old quickly. But the woman took off the great lid of the jar with her hands and scattered all these and her thought caused sorrow and mischief to men.
+  sources: []
+origin: No earlier text with this plot is known. The parallels share single elements only.
+literature:
+- mettinger
+- izreel
+- day
+related:
+- '3.3'
+- '3.4'
+- '3.5'
+motifs:
+- id: C621
+  name: Forbidden tree
+- id: A1331.1
+  name: Paradise lost because of forbidden fruit

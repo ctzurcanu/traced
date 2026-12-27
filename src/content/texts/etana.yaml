@@ -1,0 +1,17 @@
+title: Etana
+tradition: Babylonian
+language: Akkadian
+start: -1800
+end: -650
+when: from Old Babylonian copies on
+disputed: false
+place:
+  name: Kish
+  lat: 32.54
+  lon: 44.6
+  note: the hero’s city
+about: A king rides an eagle to heaven to get the plant of birth.
+edition:
+  label: Wikipedia, “Etana”
+  url: https://en.wikipedia.org/wiki/Etana
+  reproduced: false

@@ -1,0 +1,17 @@
+title: Sacred barques of Egypt
+tradition: Egyptian
+language: objects and reliefs
+start: -1500
+end: -1100
+when: New Kingdom
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.66
+  note: main city of the barque processions
+about: Boats carried on poles, in which the gods travelled.
+edition:
+  label: Wikipedia, “Ark of the Covenant”
+  url: https://en.wikipedia.org/wiki/Ark_of_the_Covenant
+  reproduced: false

@@ -1,0 +1,30 @@
+number: '9.4'
+title: The strong man undone
+status: draft
+ref: Judges 13:1-16:31
+elsewhere: []
+summary: A man of more than human strength is beaten not by enemies but by a woman who learns his secret.
+parts:
+- a birth announced from heaven
+- a lion killed with bare hands
+- labours against many
+- betrayal by a woman
+- death that takes his enemies along
+hebrew: Samson, a Nazirite, loses his strength when Delilah has his hair cut.
+greek: The same story.
+variants:
+- text: gilgamesh-ob
+  where: Enkidu
+  says: A wild man of great strength and long hair is tamed by a woman.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-samson
+    backs: tie
+    says: Gilgamesh, Enkidu, Heracles and Samson are seen as one type of folk hero.
+origin: Samson’s stories are set beside the Philistines, who came from the Aegean, so contact with Greek hero tales is possible but not proven.
+sources: []
+literature: []
+related:
+- '8.2'
+- '9.7.1'

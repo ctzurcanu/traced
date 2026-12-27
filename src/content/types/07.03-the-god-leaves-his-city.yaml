@@ -1,0 +1,43 @@
+number: '7.3'
+title: The god leaves his city
+status: draft
+ref: Ezekiel 8:1-11:25
+elsewhere:
+- ref: Ezekiel 43:1-12
+  says: The glory comes back from the east.
+- ref: Lamentations 2:1-9
+  says: “The Lord has rejected His altar.”
+- ref: 1 Samuel 4:19-22
+  says: “The glory has departed from Israel.”
+summary: A city falls because its god has already gone.
+parts:
+- wrongs in the temple
+- the god moves out step by step
+- the ruin
+- the promise of a return
+hebrew: The glory of the Lord leaves the temple on the cherubim and stands on the mountain to the east.
+greek: The same.
+variants:
+- text: ur-lament
+  where: first song
+  says: One after another the gods leave their temples; the breeze haunts their sheepfolds.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ur-lament
+    backs: telling
+    says: Patron deities abandon their temples; the bull of Eridug leaves his.
+- text: mesha
+  where: lines 5–9
+  says: Chemosh, angry, lets his land be oppressed, then returns.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-mesha
+    backs: telling
+    says: Chemosh was angry with his land.
+origin: 'An old answer to the question how a holy city can fall: not the god’s weakness, but his decision.'
+sources: []
+literature: []
+related:
+- '7.4'

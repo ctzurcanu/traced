@@ -1,0 +1,17 @@
+title: Stele of Mesha
+tradition: Moabite
+language: Moabite
+start: -840
+end: -810
+when: c. 840 BC
+disputed: false
+place:
+  name: Dibon
+  lat: 31.5
+  lon: 35.776
+  note: find-spot
+about: The king of Moab tells of his wars with Israel and thanks his god Chemosh.
+edition:
+  label: Wikipedia, “Mesha Stele”
+  url: https://en.wikipedia.org/wiki/Mesha_Stele
+  reproduced: false

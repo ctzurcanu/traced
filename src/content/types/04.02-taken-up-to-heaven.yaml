@@ -1,0 +1,41 @@
+number: '4.2'
+title: Taken up to heaven
+status: draft
+ref: 2 Kings 2:1-18
+elsewhere:
+- ref: Genesis 5:21-24
+  says: Enoch.
+- ref: Sirach 48:9-12
+  says: “You were taken up in a whirlwind of fire.”
+- ref: 1 Maccabees 2:58
+  says: Elijah was taken up for his zeal.
+summary: A living person is carried up to the gods.
+parts:
+- a companion of the gods
+- chariot, wind, eagle or cloud
+- a cloak left behind
+hebrew: Elijah goes up in a storm wind with a chariot of fire.
+greek: “As if into heaven”.
+variants:
+- text: etana
+  where: Late version, tablet III
+  says: Etana flies to heaven on an eagle’s back.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-etana
+    backs: telling
+    says: The eagle carries Etana towards the heaven of Anu; on a second flight he finds the plant of birth.
+- text: bit-meseri
+  where: III
+  says: Utuabzu, the seventh sage, went up to heaven.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-apkallu
+    backs: telling
+    says: Utuabzu is said to have ascended to heaven in Bit Meseri.
+origin: Elijah and Enoch are the two in the Bible who do not die. Mesopotamia knows sages and kings who went up, some to return.
+sources: []
+literature: []
+related: []

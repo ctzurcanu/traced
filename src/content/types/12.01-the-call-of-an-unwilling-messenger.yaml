@@ -1,0 +1,39 @@
+number: '12.1'
+title: The call of an unwilling messenger
+status: draft
+ref: Exodus 3:1-4:17
+elsewhere:
+- ref: Judges 6:11-24
+  says: 'Gideon: “My clan is the weakest.”'
+- ref: 1 Samuel 3:1-21
+  says: Samuel is called at night.
+- ref: Isaiah 6:1-13
+  says: “Woe to me, for I am a man of unclean lips.”
+- ref: Jeremiah 1:4-10
+  says: “I do not know how to speak, for I am only a child.”
+- ref: Ezekiel 1:28-3:11
+  says: Ezekiel is given a scroll to eat.
+summary: A god appears in a strange sight, gives a task, meets objections, and grants a sign.
+parts:
+- a vision
+- a commission
+- “I am not able”
+- a promise and a sign
+hebrew: A bush burns without being consumed. Moses objects five times.
+greek: “I am who I am” becomes “I am the one who is”.
+variants:
+- text: gudea
+  where: cylinder A
+  says: A god appears in a dream and orders a work; the ruler says he does not understand and asks for a sign.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-gudea
+    backs: telling
+    says: The dream orders Gudea to build the temple; Nanshe explains it.
+origin: A scene that the Bible repeats for its prophets with the same steps.
+sources: []
+literature: []
+related:
+- '12.2'
+- '11.3'

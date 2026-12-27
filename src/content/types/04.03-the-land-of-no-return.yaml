@@ -1,0 +1,53 @@
+number: '4.3'
+title: The land of no return
+status: draft
+ref: Job 10:18-22
+elsewhere:
+- ref: Job 3:11-19
+  says: There the weary rest, and slave and master are equal.
+- ref: Psalms 88:3-12
+  says: “Do You work wonders for the dead?”
+- ref: Isaiah 14:9-11
+  says: The shades rise to greet a fallen king.
+- ref: Ecclesiastes 9:4-6
+  says: The dead know nothing.
+- ref: Jonah 2:2-6
+  says: “The bars of the earth closed behind me.”
+- ref: Sirach 17:27-28
+  says: Who will praise the Most High in Hades?
+summary: All the dead go down to one dark, silent place from which nobody comes back.
+parts:
+- down, below the earth
+- gates and bars
+- darkness and dust
+- kings and slaves alike
+hebrew: “The land of darkness and gloom.”
+greek: Sheol becomes Hades all through the Greek Bible.
+variants:
+- text: ishtar-descent
+  where: opening lines
+  says: The house whose entrants cannot leave, the road without return; dust is their food; they see no light.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-sheol
+    backs: tie
+    says: The Babylonian underworld is similar; the bolted gates are compared with Jonah 2:6.
+- text: odyssey
+  where: '11'
+  says: The dead are shadows without strength.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-sheol
+    backs: tie
+    says: The Septuagint calls Sheol “Hades” because of the likeness.
+origin: The common belief of the ancient Near East and early Greece. The hope of more than this comes late (912, 914).
+sources:
+- id: wp-sheol
+  backs: telling
+  says: The rephaim, spirits of the dead, are known from Ugarit too.
+literature: []
+related:
+- '4.4'
+- '4.5'

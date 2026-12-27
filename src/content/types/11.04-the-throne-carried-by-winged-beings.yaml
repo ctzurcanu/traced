@@ -1,0 +1,39 @@
+number: '11.4'
+title: The throne carried by winged beings
+status: draft
+ref: Ezekiel 1:1-28
+elsewhere:
+- ref: Ezekiel 10:1-22
+  says: The creatures are cherubim.
+- ref: 1 Kings 6:23-28
+  says: Two cherubim in the inner room.
+- ref: Psalms 18:7-15
+  says: “He mounted a cherub and flew.”
+- ref: Daniel 7:9-10
+  says: A throne with wheels of fire.
+- ref: Sirach 49:8
+  says: Ezekiel saw the chariot.
+summary: A god rides on a throne borne by creatures of mixed form.
+parts:
+- four living creatures
+- wings, faces, wheels
+- a platform like the sky
+- a shining figure above
+hebrew: By the river Chebar in Babylonia Ezekiel sees the chariot of God’s glory.
+greek: The same.
+variants:
+- text: assyrian-kings
+  where: palace reliefs and gate figures
+  says: Winged bulls and lions with human heads; gods stand on animals.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-cherub
+    backs: tie
+    says: The lamassu is a winged being with bull or lion body and king’s head; the Megiddo ivories show thrones carried by hybrid creatures.
+origin: Ezekiel lived among such images. The older cherub throne of Jerusalem is Phoenician in style.
+sources: []
+literature: []
+related:
+- '3.1.2'
+- '18.2'

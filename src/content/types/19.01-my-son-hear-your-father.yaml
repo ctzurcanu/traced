@@ -1,0 +1,52 @@
+number: '19.1'
+title: My son, hear your father
+status: draft
+ref: Proverbs 1:8-7:27
+elsewhere:
+- ref: Ecclesiastes 12:9-14
+  says: '“My son, be warned: of making many books there is no end.”'
+- ref: Tobit 4:3-19
+  says: Tobit to Tobias.
+- ref: Sirach 2:1-18
+  says: “My son, if you come to serve the Lord …”
+summary: An old man of standing teaches his son how to live, and the teaching is written down.
+parts:
+- a father and a son
+- short sayings and warnings
+- bad company, the strange woman, rash words
+- long life as reward
+hebrew: “Hear, my son, your father’s instruction”; wisdom is better than silver.
+greek: The same, with small additions, such as the bee beside the ant (6:8).
+variants:
+- text: shuruppak
+  where: opening and whole text
+  says: 'Shuruppak instructs his son Ziusudra: do not stand surety, do not quarrel, do not go alone with a married woman.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-shuruppak
+    backs: tie
+    says: Other sayings of it are reflected in the Book of Proverbs.
+- text: ptahhotep
+  where: 37 maxims
+  says: The old vizier teaches his son humility, self-control and table manners.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ptahhotep
+    backs: telling
+    says: An elderly vizier instructs his son as he hands over his office.
+- text: ahiqar
+  where: sayings
+  says: 'Ahiqar teaches his nephew: “Spare not your son from the rod.”'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-ahiqar
+    backs: tie
+    says: Some of his sayings resemble Proverbs and Sirach.
+origin: 'The oldest literary form that the Bible shares: it was more than two thousand years old when Proverbs was put together.'
+sources: []
+literature: []
+related:
+- '1.7'

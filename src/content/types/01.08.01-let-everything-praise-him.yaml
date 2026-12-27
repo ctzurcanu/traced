@@ -1,0 +1,30 @@
+number: '1.8.1'
+title: Let everything praise him
+status: draft
+ref: Psalms 148:1-14
+elsewhere:
+- ref: Prayer of Azariah 1:29-67
+  says: The song of the three in the fire, with a refrain in every line.
+- ref: Sirach 43:1-33
+  says: A list with a wonder at each.
+summary: Heaven and earth are called by name, one thing after another, to praise their maker.
+parts:
+- a long list of created things
+- the same call each time
+- from the heights to the depths
+hebrew: Sun, moon, sea monsters, hail, cedars, kings and children.
+greek: The same.
+variants:
+- text: aten
+  where: lines on beasts, birds and fish
+  says: All creatures rise and praise the sun when it appears.
+  tie: similar
+  sure: low
+  sources:
+  - id: wp-aten
+    backs: telling
+    says: A hymn to the sun as sole maker, with creatures described one by one.
+origin: Lists of all things were a school exercise in Egypt and Mesopotamia. The hymn made of such a list is Israel’s own.
+sources: []
+literature: []
+related: []

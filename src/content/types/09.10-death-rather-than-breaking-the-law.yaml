@@ -1,0 +1,34 @@
+number: '9.10'
+title: Death rather than breaking the law
+status: draft
+ref: 2 Maccabees 6:18-7:42
+elsewhere:
+- ref: 4 Maccabees 5:1-18:24
+  says: The same deaths as a proof in philosophy.
+- ref: Daniel 3:16-18
+  says: “But even if He does not, we will not serve your gods.”
+- ref: 1 Maccabees 2:29-38
+  says: A thousand die on the Sabbath.
+summary: Unarmed people let themselves be tortured to death by a king rather than give in.
+parts:
+- a command against the law
+- an old man, seven sons, a mother
+- speeches to the king
+- the hope of reward
+greek: Eleazar will not even pretend to eat pork; seven brothers die one after another.
+variants:
+- text: plato
+  where: Apology, Crito, Phaedo
+  says: Socrates chooses death over leaving his post.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-4macc
+    backs: telling
+    says: 4 Maccabees retells the martyrs as proof that reason masters the emotions, in Stoic and Platonic terms.
+origin: The first stories of martyrs in the full sense. The Greek ideal of the noble death helped to shape them, most of all in 4 Maccabees.
+sources: []
+literature: []
+related:
+- '4.5'
+- '19.6'

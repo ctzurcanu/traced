@@ -1,0 +1,31 @@
+number: '12.4'
+title: Balaam, seer of the gods
+status: draft
+ref: Numbers 22:1-24:25
+elsewhere:
+- ref: Joshua 13:22
+  says: Balaam “the diviner” is killed.
+- ref: Micah 6:5
+  says: “Remember what Balaam son of Beor answered.”
+summary: A famous foreign seer receives visions at night and can only say what he is given.
+parts:
+- Balaam son of Beor
+- gods who come at night
+- a message he cannot change
+hebrew: Hired to curse Israel, Balaam blesses it four times.
+greek: “A scepter shall rise out of Israel” becomes “a man shall rise”.
+variants:
+- text: deir-alla
+  where: combination I
+  says: '“Balaam son of Beor, a seer of the gods”: gods come at night and tell him of a coming disaster.'
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-deir-alla
+    backs: tie
+    says: The name matches Numbers 22–24, though the picture of him differs from the Bible’s.
+origin: One figure in two traditions, from places a few days’ walk apart. Neither text copies the other.
+sources: []
+literature: []
+related:
+- '12.2'

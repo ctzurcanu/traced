@@ -1,0 +1,37 @@
+number: '16.7'
+title: The mountain where the god lives
+status: draft
+ref: Psalms 48:1-14
+elsewhere:
+- ref: Isaiah 2:1-4
+  says: All nations stream to it.
+- ref: Isaiah 14:13
+  says: The mount of assembly in the far north.
+- ref: Ezekiel 28:11-19
+  says: “You were on the holy mountain of God.”
+- ref: Tobit 13:9-18
+  says: Jerusalem built of sapphire.
+summary: The highest god lives on a holy mountain, which no enemy can take.
+parts:
+- a mountain in the far north
+- the god’s palace
+- kings who come and flee
+- the centre of the earth
+hebrew: '“Mount Zion, the heights of Zaphon”: the north.'
+greek: “The mountains of Zion, the sides of the north.”
+variants:
+- text: baal-cycle
+  where: passim
+  says: Baal’s palace is on Mount Zaphon, “the heights of Zaphon”.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-baal
+    backs: telling
+    says: Baal’s home is Mount Zaphon, Jebel Aqra.
+origin: Jerusalem does not lie in the north, nor is it high. The psalm gives Zion the title of the Syrian mountain.
+sources: []
+literature: []
+related:
+- '5.8'
+- '3.1'

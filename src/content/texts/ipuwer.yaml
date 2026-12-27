@@ -1,0 +1,17 @@
+title: Admonitions of Ipuwer
+tradition: Egyptian
+language: Egyptian
+start: -1990
+end: -1700
+when: composed late Twelfth Dynasty or later; copy c. 1250 BC
+disputed: true
+place:
+  name: Memphis
+  lat: 29.85
+  lon: 31.25
+  note: setting is uncertain; the papyrus is said to come from Saqqara
+about: A lament over a land turned upside down.
+edition:
+  label: Wikipedia, “Ipuwer Papyrus”
+  url: https://en.wikipedia.org/wiki/Ipuwer_Papyrus
+  reproduced: false

@@ -1,0 +1,60 @@
+number: '5.6'
+title: Children of gods and human women
+status: draft
+ref: Genesis 6:1-4
+summary: Divine beings take human wives, and their children are heroes.
+parts:
+- sons of the gods
+- human women
+- mighty offspring of long ago
+hebrew: The sons of God take daughters of men; the Nephilim and the famous heroes belong to that time. God limits life to 120 years.
+greek: The “sons of God” become “angels of God” in 6:2 in this manuscript, and the Nephilim become giants.
+variants:
+- text: baal-cycle
+  where: throughout
+  says: “Sons of El” is the regular name for the gods as a group.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-sons
+    backs: tie
+    says: “In Ugaritic, a cognate phrase is bn ’il.”
+- text: gilgamesh-ob
+  where: prologue tradition
+  says: Gilgamesh, a goddess’s son, is more god than man.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-sons
+    backs: tie
+    says: S. Parker links it with myths of women who bear heroes to minor gods, as in Gilgamesh.
+- text: works-days
+  where: lines 156–173
+  says: A generation of half-divine heroes comes before our own.
+  tie: similar
+  sure: medium
+  excerpt: … made yet another, the fourth, upon the fruitful earth, which was nobler and more righteous, a god-like race of hero-men who are called demi-gods, the race before our own, throughout the boundless earth.
+  sources:
+  - id: wp-works-days
+    backs: telling
+    says: The heroes are demigods who fell at Thebes and Troy.
+- text: catalogue-women
+  where: fragment 204
+  says: Zeus plans the war that ends the age of marriages between gods and mortals.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-sons
+    backs: tie
+    says: R. Hendel sees parallels with the Hesiodic traditions, where Zeus wipes out the demigods.
+origin: The phrase “sons of God” is Canaanite. The story itself is closest to Greek tradition of about the same age; both may go back to an older Near Eastern one.
+literature:
+- west
+- day
+- hendel
+related:
+- '4.1'
+- '6.1'
+motifs:
+- id: F531
+  name: Giant

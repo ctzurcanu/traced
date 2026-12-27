@@ -1,0 +1,32 @@
+number: '17.6'
+title: The king who became like a beast
+status: draft
+ref: Daniel 4:1-37
+elsewhere:
+- ref: 2 Maccabees 9:1-29
+  says: Antiochus rots alive and promises to become a Jew.
+summary: A king of Babylon is struck for seven times or years, until he owns who rules.
+parts:
+- a proud king
+- illness or madness
+- seven years
+- a Jew who explains
+- the king’s own report
+hebrew: Nebuchadnezzar eats grass like cattle until he looks up to heaven.
+greek: The older Greek version tells it at more length; the text here is Theodotion’s.
+variants:
+- text: nabonidus-prayer
+  where: fragments 1–3
+  says: Nabonidus is ill for seven years at Teman; a Jew tells him to honour the true God.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-nabonidus
+    backs: tie
+    says: The seven years match Daniel’s “seven times”; whether one text depends on the other is debated.
+origin: The king who really left Babylon for years was Nabonidus. His story seems to have passed to the better known Nebuchadnezzar.
+sources: []
+literature: []
+related:
+- '10.3'
+- '7.6'

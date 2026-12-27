@@ -1,0 +1,17 @@
+title: Treaties of Sefire
+tradition: Aramaic
+language: Aramaic
+start: -760
+end: -740
+when: 8th century BC
+disputed: false
+place:
+  name: Sefire
+  lat: 36.0
+  lon: 37.35
+  note: find-spot near Aleppo
+about: Treaties between two Syrian kings, with curses acted out.
+edition:
+  label: L. Quick, “Curses in Deuteronomy and in Old Aramaic Inscriptions”, Bible and Interpretation (2018)
+  url: https://bibleinterp.arizona.edu/node/3822
+  reproduced: false

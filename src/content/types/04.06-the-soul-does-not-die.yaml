@@ -1,0 +1,37 @@
+number: '4.6'
+title: The soul does not die
+status: draft
+ref: Wisdom 1:16-3:9
+elsewhere:
+- ref: Wisdom 9:13-18
+  says: “A perishable body weighs down the soul.”
+- ref: 4 Maccabees 18:20-24
+  says: The martyrs have received pure and immortal souls.
+- ref: Ecclesiastes 3:18-21
+  says: “Who knows whether the spirit of man goes upward?”
+summary: The body decays, but the soul lives, and the just are with God.
+parts:
+- the body weighs down the soul
+- death only seems an end
+- testing like gold in the furnace
+- reward
+greek: “The souls of the righteous are in the hand of God.”
+variants:
+- text: plato
+  where: Phaedo
+  says: The soul is immortal; the body is a burden to it.
+  tie: borrowed
+  sure: high
+  sources:
+  - id: wp-wisdom
+    backs: tie
+    says: Wisdom 9:15 draws on the language of Plato about the human condition.
+  - id: wp-4macc
+    backs: telling
+    says: 4 Maccabees believes in the immortality of the soul and never mentions resurrection.
+origin: The Greek idea of the immortal soul enters the Bible here, in Alexandria. In Wisdom it is a gift to the righteous, not a property of every soul.
+sources: []
+literature: []
+related:
+- '4.5'
+- '4.3'

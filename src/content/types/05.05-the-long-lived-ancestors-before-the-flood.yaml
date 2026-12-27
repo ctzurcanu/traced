@@ -1,0 +1,30 @@
+number: '5.5'
+title: The long-lived ancestors before the flood
+status: draft
+ref: Genesis 5:1-20, 25-32
+summary: A line of ancestors, each living an enormous time, leads down to the flood hero.
+parts:
+- a numbered line
+- very long lives or reigns
+- the last is the flood survivor
+hebrew: Ten generations from Adam to Noah, with lives of up to 969 years.
+greek: The same ten names, but most fathers are 100 years older when the son is born, so the flood comes later.
+variants:
+- text: king-list
+  where: opening lines
+  says: Eight kings in five cities reign 241,200 years before the flood.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-king-list
+    backs: telling
+    says: Eight kings in five cities ruled 241,200 years before the flood.
+origin: 'The pattern is shared: a list, huge numbers, then the flood. The number ten is found in some older lists, not in all. The names do not match.'
+literature:
+- hallo
+- kvanvig
+- day
+related:
+- '5.2'
+- '4.2.1'
+motifs: []

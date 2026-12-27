@@ -1,0 +1,17 @@
+title: Odyssey
+tradition: Greek
+language: Greek
+start: -725
+end: -600
+when: 8th or 7th century BC
+disputed: true
+place:
+  name: Ionia
+  lat: 38.42
+  lon: 27.14
+  note: the traditional region of Homer (shown at Smyrna)
+about: The poem of the return of Odysseus.
+edition:
+  label: Wikipedia, “Witch of Endor”
+  url: https://en.wikipedia.org/wiki/Witch_of_Endor
+  reproduced: false

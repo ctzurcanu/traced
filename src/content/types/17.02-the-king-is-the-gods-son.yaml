@@ -1,0 +1,42 @@
+number: '17.2'
+title: The king is the god’s son
+status: draft
+ref: Psalms 2:1-12
+elsewhere:
+- ref: 2 Samuel 7:14
+  says: “I will be his Father, and he will be My son.”
+- ref: Psalms 89:26-29
+  says: “My firstborn, the highest of the kings.”
+- ref: Psalms 110:1-7
+  says: “Sit at My right hand.”
+- ref: Isaiah 9:6-7
+  says: “To us a son is given.”
+summary: On the day he takes the throne the king becomes the son of his god.
+parts:
+- enemies in revolt
+- “you are my son”
+- rule over the nations
+hebrew: “You are My Son; today I have become Your Father.”
+greek: “Embrace discipline” instead of “kiss the son” in verse 12.
+variants:
+- text: kirta
+  where: passim
+  says: The king is called “son of El”; can one of the gods’ children die?
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-kirta
+    backs: telling
+    says: Kirta is said to be a son of El.
+- text: assyrian-prophecy
+  where: collection 1 and 2
+  says: 'Ishtar to the king: I am your father and mother; I raised you between my wings.'
+  tie: shared
+  sure: medium
+  sources: []
+origin: In Egypt the king was the god’s son by birth; in Israel by a word spoken on a certain day.
+sources: []
+literature: []
+related:
+- '17.3'
+- '17.1'
