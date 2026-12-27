@@ -22,14 +22,11 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-psalm29
+  - id: yale-8
     backs: tie
-    says: 'F. M. Cross: scholars have long seen dependence on Canaanite myth, the Baal Cycle above all.'
-  excerpt: 'I shall surely put a window in the house,
-
-    A casement in the midst of the palace!'
-  excerptBy: A. Leitch, online text
-  excerptFrom: hanover-baal
+    says: Some scholars think Psalm 29 was first a psalm about Baal.
+  excerpt: At his holy thunder, earth shudders, earth’s mountain ridges tremble
+  excerptFrom: ib-ktu
 origin: It has been called a Baal hymn with the name changed. At least it is written in the language of such hymns.
 sources: []
 literature: []

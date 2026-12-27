@@ -4,11 +4,13 @@ status: draft
 summary: A small troop wins because the god is with it.
 variants:
 - text: kadesh
-  where: the Poem
+  where: the Poem, the prayer to Amun
   says: The king stands almost alone among the enemy, calls on his god and wins.
   tie: similar
   sure: high
+  excerpt: I have cried out to you, my father Amun, for I am among an unfamiliar multitude, whom I do not know
+  excerptFrom: ib-kadesh
   sources:
-  - id: wp-kadesh
-    backs: telling
-    says: The king is alone with his bodyguard and calls on Amun.
+  - id: berman-kadesh
+    backs: tie
+    says: 'Berman lists the shared steps of the Kadesh poem and Exodus 14–15: troops in fear, a plea to the god, corpses in the water, praise of the king’s strong arm.'

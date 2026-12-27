@@ -22,10 +22,13 @@ variants:
   says: Two months of ingathering, two of sowing … a month of barley harvest, a month of harvest and measuring.
   tie: shared
   sure: medium
+  excerpt: His two months (are olive) harvest, his two months (are) grain planting; his two months (are) late planting; … his month (is) barley harvest; his month (is) harvest and festivity
+  excerptBy: M. Dospěl
+  excerptFrom: dospel-gezer
   sources:
-  - id: wp-gezer
+  - id: dospel-gezer
     backs: telling
-    says: A tablet listing farm tasks by month; the language is debated.
+    says: The months are named after their farm work, from the olive harvest to the summer fruit.
 origin: The tablet shows the same farm year close to Jerusalem, without naming feasts.
 sources: []
 literature: []

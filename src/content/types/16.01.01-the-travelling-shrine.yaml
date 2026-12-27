@@ -23,9 +23,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-ark
+  - id: falk-ark
     backs: tie
-    says: S. Noegel finds the Egyptian barque a plausible model for the ark.
+    says: The Egyptian boat shrine is compared with the ark, which held no image of the god.
 - text: timna
   where: the shrine of the 12th century BC
   says: Remains of cloth suggest a tent over an older shrine; a copper snake was found there.

@@ -16,23 +16,27 @@ hebrew: Elijah against the prophets of Baal on Carmel; then rain.
 greek: The same story, with chapters 20 and 21 of the book in the other order.
 variants:
 - text: aqhat
-  where: KTU 1.19 i
+  where: KTU 1.19 I
   says: '“Seven years may Baal fail … no dew, no rain”: Danel’s curse over the land.'
   tie: shared
   sure: medium
+  excerpt: Neither dew nor shower, no surging of twin deeps, no sweetness of Baal's thunder!
+  excerptFrom: ib-aqhat
   sources:
-  - id: wp-aqhat
-    backs: telling
-    says: After Aqhat’s death a drought begins.
+  - id: smith-ugarit
+    backs: tie
+    says: The curse that takes away dew and rain matches 2 Samuel 1:21.
 - text: baal-cycle
-  where: KTU 1.5–1.6
+  where: KTU 1.6 III–IV
   says: When Baal is dead the furrows are dry; when he lives the heavens rain oil.
   tie: shared
   sure: high
+  excerpt: may the skies pour down oil, may the streambeds rush with honey! … Dry and cracked lie the field-furrows, Shapshu; dry and cracked lie El’s field-furrows.
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-baal
-    backs: telling
-    says: Mot eats Baal; Anat destroys Mot; Baal returns and rules again.
+  - id: wikander-drought
+    backs: tie
+    says: Wikander reads the drought in the Elijah story as a new use of the image of drought and death.
 origin: The story turns Baal’s own field, storm and rain, against him, and so shows that it knows his myths.
 sources: []
 literature: []

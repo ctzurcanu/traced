@@ -12,10 +12,12 @@ hebrew: “How the mighty have fallen!” Mountains of Gilboa, have no dew.
 greek: The same song.
 variants:
 - text: gilgamesh-viii
-  where: Tablet VIII
+  where: Tablet VIII, 11–17
   says: Gilgamesh calls on mountains, rivers, animals and Uruk to weep for Enkidu.
   tie: similar
   sure: medium
+  excerpt: May the high peaks of hills and mountains mourn you, … May the bear mourn you, the hyena, panther
+  excerptFrom: ib-gilgamesh
   sources:
   - id: wp-gilgamesh
     backs: telling

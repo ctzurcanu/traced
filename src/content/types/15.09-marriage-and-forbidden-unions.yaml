@@ -11,12 +11,21 @@ variants:
   sure: high
   excerpt: If the wife of a man has been caught in lying with another male, one shall bind them and throw them into the waters.
   excerptFrom: ed-hammurabi
+  sources:
+  - id: westbrook
+    backs: tie
+    says: The laws on adultery are set side by side.
+  - id: ed-barton
+    backs: tie
+    says: The law is set beside the biblical passage, with the differences.
 - text: gortyn
   where: columns II–III
   says: Fines for adultery and rules for divorce are fixed by the city.
   tie: similar
   sure: medium
+  excerpt: If one be taken in adultery with a free woman in her father’s, brother’s, or husband’s house, he shall pay 100 staters
+  excerptFrom: gortyn-fordham
   sources:
-  - id: wp-gortyn
-    backs: telling
-    says: The code sets fines for adultery and divides goods after a divorce.
+  - id: westbrook
+    backs: tie
+    says: The fines of Gortyn are set beside Deuteronomy 22.

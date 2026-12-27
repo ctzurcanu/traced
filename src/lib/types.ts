@@ -239,6 +239,7 @@ const sourceOf = (id: string) => {
 };
 /** The lines of an older text that match the passage, with their translator; without them, a note that only a summary is given. */
 const linesOf = (v: Pick<Type['variants'][number], 'excerpt' | 'excerptBy' | 'excerptFrom'>, text: Text) => {
+	if (!v.excerpt && /not a text|^objects/.test(text.language)) return '<p class="lines none">An object, not a text: there are no lines to quote.</p>';
 	if (!v.excerpt) return '<p class="lines none">Summary only: the lines themselves are not quoted yet.</p>';
 	const from = v.excerptFrom ? sourceOf(v.excerptFrom) : text.edition;
 	const by = v.excerptBy === 'the page names none' ? 'Translator not named on the page. ' : v.excerptBy ? `Translation: ${esc(v.excerptBy)}. ` : '';
@@ -316,7 +317,7 @@ export function typeSurface(type: Type, all: Entry[], texts: Map<string, Text>, 
 			'tie' in v
 				? read.length
 					? `<ul class="cited">${read.map((x) => `<li><b>${x.backs === 'tie' ? 'On the tie' : 'On this text'}:</b> ${esc(x.says)} <a href="${esc(sourceOf(x.id).url)}" target="_blank" rel="noopener">${esc(sourceOf(x.id).label)}</a></li>`).join('')}</ul>`
-					: '<p class="cited none">No online source checked yet.</p>'
+					: '<p class="cited none">No published source found yet for this link.</p>'
 				: '';
 		return {
 			id: `v-${v.text}`,

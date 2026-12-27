@@ -20,19 +20,21 @@ variants:
   says: Fines in silver for a nose, an eye, a tooth.
   tie: shared
   sure: high
+  excerpt: If a man bites a man’s nose and severs it, he shall pay 60 shekels of silver.
+  excerptFrom: westbrook
   sources:
-  - id: wp-eshnunna
-    backs: telling
-    says: 'Bodily injuries are paid in silver: one mina for a nose bitten off.'
+  - id: westbrook
+    backs: tie
+    says: The fines for nose, eye and tooth are set beside the biblical rule.
 - text: hammurabi
   where: laws 196–201
   says: Eye for eye and tooth for tooth between free men; fines for commoners.
   tie: shared
   sure: high
   sources:
-  - id: wp-covenant-code
+  - id: yale-10
     backs: tie
-    says: The Covenant Code resembles older Near Eastern codes, Hammurabi’s among them.
+    says: The eye-for-eye law of Exodus sets itself against class distinctions in laws like Hammurabi’s.
   excerpt: If a man has caused the loss of a gentleman's eye, his eye one shall cause to be lost.
   excerptFrom: ed-hammurabi
 - text: aristotle

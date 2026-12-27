@@ -16,9 +16,9 @@ variants:
   tie: similar
   sure: medium
   sources:
-  - id: wp-ur-nammu
-    backs: telling
-    says: A man who commits murder must be put to death.
+  - id: ib-hallo-law
+    backs: tie
+    says: 'Hallo: the oldest known collection of laws of its kind, with clauses strikingly close to those of the Bible.'
   excerpt: If a man commits a murder, that man must be killed.
   excerptBy: S. N. Kramer
   excerptFrom: wp-ur-nammu

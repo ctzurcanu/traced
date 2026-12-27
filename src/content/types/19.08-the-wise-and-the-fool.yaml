@@ -5,7 +5,11 @@ ref: Proverbs 10:1-32
 summary: Short sayings set two kinds of people side by side.
 variants:
 - text: theognis
-  where: passim
+  where: section 19
   says: Short sayings set the good and the bad beside each other.
   tie: similar
   sure: medium
+
+  excerpt: Of good men shalt thou learn good, but if thou mingle with the bad, thou shalt e’en lose the wit thou hast already.
+  excerptBy: J. M. Edmonds
+  excerptFrom: topos-theognis

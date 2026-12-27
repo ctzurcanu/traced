@@ -27,9 +27,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-gudea
+  - id: sharon-gudea
     backs: tie
-    says: Its style and format resemble Exodus 25 and Numbers 7; V. Hurowitz finds parallels in 1 Kings 6–8.
+    says: Both men see a temple in a vision and are guided by a heavenly helper.
   excerpt: The house reaches up to heaven like a huge mountain.
   excerptBy: ETCSL
   excerptFrom: etcsl-217
@@ -38,19 +38,21 @@ variants:
   says: Baal’s palace is permitted, built by the craftsman god, and opened with a feast.
   tie: shared
   sure: medium
+  excerpt: Quickly his hall is built, quickly his royal court is raised
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-baal
-    backs: telling
-    says: Kothar builds Baal’s palace, which marks his kingship.
+  - id: yale-8
+    backs: tie
+    says: Baal gets a house in place of a tent; Yahweh will want a house on Zion lined with cedar.
 - text: ain-dara
   where: ground plan
   says: A long building of porch, hall and inner room, near in date to Solomon’s temple.
   tie: shared
   sure: high
   sources:
-  - id: wp-solomon-temple
+  - id: bas-solomon
     backs: tie
-    says: Solomon’s Temple shares features with Ain Dara and Tell Tayinat.
+    says: The closest known parallel to Solomon’s temple, with more than thirty shared features (J. Monson).
 origin: Temple building was told in one order of steps across the ancient Near East for two thousand years.
 sources: []
 literature: []

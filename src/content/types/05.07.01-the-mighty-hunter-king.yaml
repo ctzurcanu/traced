@@ -11,19 +11,27 @@ hebrew: Nimrod, a mighty hunter, rules Babel, Erech and Akkad and builds Nineveh
 greek: Nebrod is a “giant” and a “giant hunter”.
 variants:
 - text: assyrian-kings
-  where: royal inscriptions
+  where: prism of Ashurbanipal
   says: The king boasts of the lions he has killed and of rebuilding Kalhu.
   tie: similar
   sure: medium
+  excerpt: … set up the fierce bow of the goddess Ištar — the lady of battle — over the lions that I had killed. I made an offering over them and poured a libation of wine over them.
+  excerptFrom: oracc-corpus
   sources:
   - id: levin-nimrod
     backs: tie
     says: Y. Levin sees Sargon of Akkad and Naram-Sin behind Nimrod; others name other rulers.
 - text: gilgamesh-ob
-  where: epic tradition
+  where: standard version, Tablet I, 133
   says: Gilgamesh of Uruk (Erech) is hero, hunter and city king.
   tie: similar
   sure: low
+  excerpt: Go, my son, to Gilgamesh, the offspring born in the heart of Uruk!
+  excerptFrom: ib-gilgamesh
+  sources:
+  - id: ed-jastrow
+    backs: tie
+    says: Jastrow holds that the story of Gilgamesh influenced the description of Nimrod.
 origin: Nimrod has been matched with the god Ninurta, with Sargon of Akkad, with Assyrian kings and with Gilgamesh. None is generally accepted.
 literature:
 - levin

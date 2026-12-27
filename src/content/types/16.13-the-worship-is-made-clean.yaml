@@ -9,7 +9,10 @@ variants:
   says: Foreigners are driven out of the temple, and the old service is restored by order of the Persian king.
   tie: similar
   sure: high
+  excerpt: all the people should be dislodged who had taken up their abode in the temple of Neith
+  excerptBy: P. Le Page Renouf
+  excerptFrom: attalus-udja
   sources:
-  - id: wp-udjahorresnet
+  - id: weiss-udja
     backs: telling
-    says: Cambyses clears the temple of Neith, and Darius lets its school be restored.
+    says: Cambyses puts the foreigners out of the temple, cleanses it and restores its service.

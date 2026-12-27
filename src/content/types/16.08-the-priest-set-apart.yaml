@@ -17,7 +17,10 @@ variants:
     backs: tie
     says: The article compares the rite with the anointing of Aaron in Leviticus 8 and names the differences.
 - text: hittite-temple
-  where: the rules for priests
+  where: section 2
   says: Priests must be washed, shaved and dressed in clean clothes before they serve.
   tie: shared
   sure: high
+
+  excerpt: They must wash, groom themselves, remove their body hair and nails, and wear clean clothes.
+  excerptFrom: intertextual-temple

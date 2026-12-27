@@ -16,21 +16,33 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-genesis1
+  - id: ib-genesis-guide
     backs: tie
-    says: In the literature of the region rest “is achieved in a temple as a result of having brought order to chaos”.
+    says: The rest of the gods in both Babylonian poems is linked with the Sabbath.
   excerpt: I will set up man, 'Man' [shall be] his name. I will create the man 'Man.' The service of the gods shall be established, and I will set them (i.e., the gods) free.
   excerptFrom: ed-enuma
 - text: atrahasis
-  where: Tablet I
+  where: I 187
   says: The gods stop labouring because humans now work for them.
   tie: similar
   sure: medium
+  excerpt: Let man take on the gods’ heavy labor.
+  excerptFrom: ib-atrahasis
+  sources:
+  - id: ib-genesis-guide
+    backs: tie
+    says: People take over the gods’ work so that the gods can rest; the guide links this with the Sabbath.
 - text: baal-cycle
-  where: KTU 1.4 vi
+  where: KTU 1.4 VI
   says: Baal’s palace is completed in seven days.
   tie: similar
   sure: low
+  excerpt: The silver has fused into plates, the gold has hardened into bricks!
+  excerptFrom: ib-ktu
+  sources:
+  - id: ib-walton-rest
+    backs: tie
+    says: Walton links the rest on the seventh day with temple stories, Baal’s temple among them.
 origin: Divine rest after creation is shared. A weekly holy day tied to creation has no known earlier parallel.
 literature:
 - batto

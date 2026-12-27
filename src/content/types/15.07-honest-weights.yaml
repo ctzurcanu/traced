@@ -24,17 +24,23 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-ur-nammu
-    backs: telling
-    says: Ur-Nammu standardized weights and measures.
+  - id: ib-hallo-law
+    backs: tie
+    says: 'Hallo: the oldest known collection of laws of its kind, with clauses strikingly close to those of the Bible; it also sets fair weights.'
   excerpt: He fashioned the bronze sila-measure, standardized the one-mina weight
   excerptBy: S. N. Kramer
   excerptFrom: wp-ur-nammu
 - text: amenemope
-  where: chapters 16–17
+  where: '17.18'
   says: Do not tamper with the scales; the ape of Thoth sits by the balance.
   tie: shared
   sure: high
+  excerpt: Do not tip the scales by falsifying the weights
+  excerptFrom: ib-amenemope
+  sources:
+  - id: cojs-amenemope
+    backs: telling
+    says: Do not falsify the balance, the weights or the corn measure.
 origin: A common concern of kings, scribes and sages from Sumer to Egypt.
 sources: []
 literature: []

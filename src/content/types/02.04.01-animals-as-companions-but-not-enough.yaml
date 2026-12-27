@@ -11,10 +11,12 @@ hebrew: God brings the animals to the man, who names them but finds no partner.
 greek: Follows the Hebrew closely.
 variants:
 - text: gilgamesh-ob
-  where: Pennsylvania tablet
+  where: Tablet I of the standard version
   says: Enkidu lives and eats with the animals until a woman brings him to human life.
   tie: similar
   sure: medium
+  excerpt: Eating herbs with gazelles, Drinking from a trough with cattle, Sporting with the creatures of the waters.
+  excerptFrom: ed-jastrow
   sources:
   - id: kynes
     backs: tie

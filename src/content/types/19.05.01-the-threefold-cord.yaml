@@ -12,14 +12,16 @@ hebrew: “A cord of three strands is not quickly broken.”
 greek: The same.
 variants:
 - text: gilgamesh-huwawa
-  where: Gilgamesh and Huwawa; standard version V
+  where: standard version, Tablet V, 79
   says: 'Gilgamesh to Enkidu: two together will not die; a three-ply rope is not easily cut.'
   tie: shared
   sure: high
+  excerpt: a three-ply rope is not easily broken.
+  excerptFrom: ib-gilgamesh
   sources:
-  - id: wp-gilgamesh
+  - id: toorn-ecclesiastes
     backs: tie
-    says: The saying appears in both (the page itself asks for a citation).
+    says: Cites Shaffer’s studies of the Mesopotamian background of the threefold cord.
 - text: iliad
   where: 10.224–226
   says: Two who go together see more than one alone.

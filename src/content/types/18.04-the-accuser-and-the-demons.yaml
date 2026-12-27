@@ -28,10 +28,13 @@ variants:
   says: Aeshma daeva, the demon of fury.
   tie: borrowed
   sure: medium
+  excerpt: of the bloody club
+  excerptBy: J. P. Asmussen
+  excerptFrom: asmussen-aesma
   sources:
-  - id: wp-asmodeus
-    backs: tie
-    says: Asmodeus in Tobit is believed to come from Avestan aeshma-daeva; the Jewish Encyclopedia of 1906 had doubts.
+  - id: asmussen-aesma
+    backs: telling
+    says: The demon of wrath and his place in the Avesta.
 origin: The accuser is an office at a court like a king’s. The name Asmodeus in Tobit is the clearest Persian loan; it concerns Tobit, not Job.
 sources: []
 literature: []

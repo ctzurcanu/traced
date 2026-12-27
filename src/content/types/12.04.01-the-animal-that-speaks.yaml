@@ -20,6 +20,10 @@ variants:
   sure: medium
   excerpt: Then fleet Xanthus answered under the yoke–for white-armed Juno had endowed him with human speech–and he bowed his head till his mane touched the ground as it hung down from under the yoke-band. "Dread Achilles," said he, "we will indeed save you now, but the day of your death is near
   excerptFrom: ed-iliad
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: The talking horses of Achilles in Iliad 19 are set beside Balaam’s donkey.
 origin: Speaking animals are common in tales. The two scenes share the mount that warns its rider, but no connection is shown.
 sources: []
 literature: []

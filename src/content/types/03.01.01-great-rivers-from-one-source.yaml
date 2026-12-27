@@ -11,19 +11,28 @@ hebrew: 'One river leaves Eden and becomes four: Pishon, Gihon, Tigris and Euphr
 greek: Follows the Hebrew; the third river is given its Greek name, Tigris.
 variants:
 - text: enuma-elish
-  where: Tablet V
+  where: Tablet V, 55
   says: Marduk opens the Euphrates and Tigris from the eyes of the slain sea.
   tie: similar
   sure: medium
+  excerpt: He let the Euphrates and Tigris flow from her eyes
+  excerptBy: B. R. Foster
+  excerptFrom: ib-enuma
   sources:
   - id: wp-enuma
     backs: telling
     says: The Tigris and the Euphrates belong to Marduk’s ordering of the world.
 - text: baal-cycle
-  where: KTU 1.4 iv
+  where: KTU 1.2 III
   says: The high god El lives “at the source of the two rivers”.
   tie: shared
   sure: medium
+  excerpt: Straightaway he sets off toward El at the source of the two rivers, amid the channels of the two deeps.
+  excerptFrom: ib-ktu
+  sources:
+  - id: day-eden
+    backs: tie
+    says: Day derives Eden, with its river that divides into four, from El’s dwelling at the source of the two rivers.
 origin: The home of a god at the source of the rivers is a north-west Semitic idea found at Ugarit. The four named rivers are known only from Genesis.
 literature:
 - smith-pitard

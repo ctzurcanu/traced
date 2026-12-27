@@ -21,6 +21,12 @@ variants:
   says: Menelaus holds the shape-changing Proteus until he tells what he knows.
   tie: similar
   sure: low
+  excerpt: Loud-shouting flew on him, and in our arms Constrain'd him fast; nor the sea-prophet old Call'd not incontinent his shifts to mind. First he became a long-maned lion grim, Then dragon, panther then, a savage boar, A limpid stream, and an o'ershadowing tree. We persevering held him
+  excerptFrom: ed-odyssey
+  sources:
+  - id: bmcr-louden
+    backs: tie
+    says: Louden, as his reviewer reports, compares Menelaus wrestling with Proteus and Jacob wrestling at the ford.
 origin: 'Older than its setting, many think: a river spirit that must be gone by dawn. No written source has been found.'
 sources: []
 literature: []

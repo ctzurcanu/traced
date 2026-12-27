@@ -27,19 +27,24 @@ variants:
   says: “The river is blood”, and people thirst for water.
   tie: similar
   sure: low
+  excerpt: Indeed, the river is blood, yet men drink of it. Men shrink from human beings and thirst after water.
+  excerptBy: A. Dollinger, after R. O. Faulkner
+  excerptFrom: whe-ipuwer
   sources:
   - id: wp-ipuwer
     backs: tie
     says: Popular books see the Exodus here; most scholars do not accept it.
 - text: atrahasis
-  where: tablets I–II
+  where: I 363
   says: The gods send plague, then drought and hunger, before the flood.
   tie: similar
   sure: medium
+  excerpt: Disease, sickness, plague, and pestilence blew upon them like a storm.
+  excerptFrom: ib-atrahasis
   sources:
-  - id: wp-atrahasis
-    backs: telling
-    says: Enlil first sends plague, then decides on the flood.
+  - id: markind-exodus
+    backs: tie
+    says: Markind compares the plague sent before the flood with the plagues of Egypt; the order differs.
 - text: iliad
   where: 1.43–67
   says: A god angry with a king shoots plague into the camp until the wrong is undone.
@@ -47,6 +52,10 @@ variants:
   sure: high
   excerpt: For nine whole days he shot his arrows among the people
   excerptFrom: ed-iliad
+  sources:
+  - id: sandberg-plague
+    backs: tie
+    says: Sandberg compares Apollo with the plague-sending gods of the Near East and with the God of the Old Testament, without naming a passage.
 origin: Lists of blows by a god are common in curses and epics. The Ipuwer papyrus is not a report of the Exodus.
 sources: []
 literature: []

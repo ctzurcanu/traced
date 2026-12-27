@@ -5,20 +5,24 @@ ref: Genesis 25:12-18
 summary: Tribes and peoples are written down as the sons of one father.
 variants:
 - text: catalogue-women
-  where: whole poem
+  where: fragment 4
   says: Peoples and tribes are named after the sons of common ancestors.
   tie: shared
   sure: high
+  excerpt: And from Hellen the war-loving king sprang Dorus and Xuthus and Aeolus delighting in horses. And the sons of Aeolus, kings dealing justice, were Cretheus, and Athamas, and clever Sisyphus, and wicked Salmoneus and overbold Perieres.
+  excerptFrom: ed-hesiod
   sources:
-  - id: wp-catalogue
-    backs: telling
-    says: The poem is built on the genealogies of the Greek peoples.
+  - id: gnuse-greek
+    backs: tie
+    says: Some scholars trace the genealogies of Genesis 1–11 to the Catalogue of Women.
 - text: assyrian-king-list
   where: kings who were ancestors
   says: Names of fathers and sons stand one after another back to men who lived in tents.
   tie: similar
   sure: medium
+  excerpt: 'Total: 17 kings who lived in tents. … Total: 10 kings who were ancestors.'
+  excerptFrom: livius-akl
   sources:
-  - id: wp-assyrian-king-list
+  - id: livius-akl
     backs: telling
-    says: The list opens with kings who lived in tents and kings who were ancestors.
+    says: The list in translation, with the kings who lived in tents and the kings who were ancestors.

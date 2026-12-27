@@ -19,17 +19,19 @@ hebrew: Whoever tempts you to other gods must be reported and killed; then come 
 greek: The same text; “horror to all kingdoms” becomes “dispersion” (diaspora) in 28:25.
 variants:
 - text: esarhaddon-treaty
-  where: sections 10 and 39–42
+  where: section 10
   says: The vassal must report treason by his own brother or son; the curses include skin disease, blindness, and a stranger taking one’s wife.
   tie: shared
   sure: high
+  excerpt: If you hear any improper, unsuitable or unseemly word concerning the exercise of kingship which is unseemly and evil against Assurbanipal, the great crown prince designate, either from the mouth of his brothers, his uncles, his cousins, his family (var. his people), members of his father's line
+  excerptFrom: oracc-corpus
   sources:
   - id: barnea
     backs: tie
     says: The treaty of 672 BC more probably influenced Deuteronomy than the reverse; both may follow a common pattern.
-  - id: wp-esarhaddon
+  - id: yale-8
     backs: tie
-    says: B. Levinson links the succession treaty with Deuteronomy 13; L. Quick sees the Aramaic treaties of Sefire as closer.
+    says: Some curses in Deuteronomy are almost word for word those of the treaty.
 - text: sefire
   where: stele I A
   says: Curses of failed harvests and of women who cannot feed a child.

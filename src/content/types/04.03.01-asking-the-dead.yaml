@@ -23,19 +23,22 @@ variants:
   says: A pit is dug, and offerings are let down to the powers below.
   tie: shared
   sure: medium
+  excerpt: The priest draws up the deity seven times from the a-a-bi.
+  excerptBy: H. A. Hoffner
+  excerptFrom: hoffner-ob
   sources:
-  - id: wp-endor
+  - id: hoffner-ob
     backs: tie
-    says: H. Hoffner took the Hebrew word for a ritual pit, with relatives in Sumerian, Akkadian, Hittite and Ugaritic.
+    says: Hoffner compares the Hittite pits, the pit of Odysseus and Saul’s night at Endor.
 - text: odyssey
   where: 11.13–151
   says: Odysseus digs a pit, pours blood, and the dead seer Tiresias tells him his future.
   tie: shared
   sure: medium
   sources:
-  - id: wp-endor
+  - id: hoffner-ob
     backs: tie
-    says: K.-P. Adam compares Odysseus and Tiresias and argues for Greek influence on 1 Samuel 28.
+    says: Hoffner compares the Hittite pits, the pit of Odysseus and Saul’s night at Endor.
   excerpt: … op'ning a trench Ell-broad on ev'ry side; then pour around Libation consecrate to all the dead, First, milk with honey mixt, then luscious wine, Then water, sprinkling, last, meal over all.
   excerptFrom: ed-odyssey
 origin: The rite was known all around the eastern Mediterranean, and forbidden in Israel.

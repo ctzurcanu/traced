@@ -25,22 +25,27 @@ variants:
   says: Your son and your son’s son will rule before Ninurta; I will build up your throne.
   tie: shared
   sure: high
+  excerpt: Your son and grandson shall rule as kings on the lap of Ninurta.
+  excerptBy: S. Parpola
+  excerptFrom: tianmu-saa9
   sources:
   - id: nissinen
     backs: telling
     says: Oracles to Esarhaddon and Ashurbanipal, some kept in the archives.
+  - id: parpola-saa9
+    backs: tie
+    says: The promise to the dynasty is set beside 2 Samuel 7 and Psalm 89.
 - text: gudea
   where: cylinder A
   says: For the temple Gudea is promised a long and prosperous rule.
   tie: shared
   sure: medium
+  excerpt: Gudea, son of Nin-jiczida, you will enjoy a long life!
+  excerptFrom: etcsl-217
   sources:
   - id: wp-gudea
     backs: telling
     says: A god orders the ruler to build his house.
-  excerpt: His arm was bent, holding a lapis lazuli tablet in his hand, and he was setting down the plan of the house.
-  excerptBy: ETCSL
-  excerptFrom: etcsl-217
 origin: Temple and dynasty belong together in royal texts. The refusal of the temple is the unusual part.
 sources:
 - id: wp-covenant

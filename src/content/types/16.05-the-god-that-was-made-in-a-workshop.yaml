@@ -26,10 +26,13 @@ variants:
   says: 'The craftsmen’s hands are bound and “cut off”, and they swear: I did not make him, the god of the craft made him.'
   tie: shared
   sure: high
+  excerpt: I did not make him (the statue), Ninagal (who is) Ea (god) of the smith made him.
+  excerptBy: C. Walker and M. Dick
+  excerptFrom: mcdowell
   sources:
-  - id: wp-mis-pi
-    backs: telling
-    says: The washing removes human contamination; the opening of the mouth brings the statue to life.
+  - id: mcdowell
+    backs: tie
+    says: The craftsmen’s oath that they did not make the statue is set beside Isaiah 44.
 - text: herodotus
   where: '1.131'
   says: The Persians have no images, temples or altars and laugh at those who do.

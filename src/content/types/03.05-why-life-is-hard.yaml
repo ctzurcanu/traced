@@ -11,10 +11,16 @@ hebrew: Pain in childbirth, thorns in the field and return to dust follow from t
 greek: Follows the Hebrew closely.
 variants:
 - text: atrahasis
-  where: Tablet III, end
+  where: III vii 2–4
   says: After the flood the gods bring in barrenness and infant death to limit people.
   tie: similar
   sure: medium
+  excerpt: Let there be among the peoples the woman who does not bear. … who snatches the baby from the mother’s lap.
+  excerptFrom: ib-atrahasis
+  sources:
+  - id: ib-atra-work
+    backs: tie
+    says: 'Batto: people were made to serve the gods; the page sets this beside the man’s work in Genesis 2:15.'
 - text: works-days
   where: lines 90–105
   says: Before the jar was opened, people lived free from toil and sickness.
@@ -22,9 +28,12 @@ variants:
   sure: medium
   excerpt: For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men.
   sources:
-  - id: wp-works-days
-    backs: telling
-    says: Hesiod’s own age, the iron one, is marked by toil and hardship.
+  - id: powell-bremmer
+    backs: tie
+    says: Bremmer treats Hesiod’s Pandora as a Greek Eve.
+  - id: wajdenbaum
+    backs: tie
+    says: Pandora and Prometheus are set beside Eve and the serpent.
 origin: Explaining hardship by a past event is widespread. No single source is likely.
 literature:
 - westermann

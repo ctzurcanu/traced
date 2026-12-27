@@ -8,10 +8,13 @@ variants:
   says: Boys are circumcised together, and the man is proud of it.
   tie: shared
   sure: high
+  excerpt: When I was circumcised, together with one hundred and twenty men, there was none thereof who hit out
+  excerptBy: J. A. Wilson
+  excerptFrom: king-circumcision
   sources:
-  - id: wp-circumcision
-    backs: telling
-    says: The account and the reliefs are from the 24th to the 23rd century BC.
+  - id: king-circumcision
+    backs: tie
+    says: The oldest written mention of circumcision is an Egyptian inscription of about 2300 BC.
 - text: herodotus
   where: '2.104'
   says: Egyptians, Colchians and Ethiopians circumcise; the Syrians of Palestine say they learnt it in Egypt.
@@ -19,3 +22,7 @@ variants:
   sure: high
   excerpt: … the Colchians, Egyptians, and Ethiopians alone of all the races of men have practised circumcision from the first. The Phenicians and the Syrians who dwell in Palestine confess themselves that they have learnt it from the Egyptians
   excerptFrom: ed-herodotus
+  sources:
+  - id: sayce-hebrews
+    backs: tie
+    says: Sayce discusses Herodotus’s report beside the circumcision of Abraham.

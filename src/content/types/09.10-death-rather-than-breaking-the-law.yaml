@@ -18,14 +18,16 @@ parts:
 greek: Eleazar will not even pretend to eat pork; seven brothers die one after another.
 variants:
 - text: plato
-  where: Apology, Crito, Phaedo
+  where: Apology 28e–29a
   says: Socrates chooses death over leaving his post.
   tie: similar
   sure: medium
+  excerpt: … when the deity, as I thought and believed, assigned it as my duty to pass my life in the study of philosophy, and examining myself and others, I should on that occasion, through fear of death or any thing else whatsoever, desert my post, strange indeed would it be
+  excerptFrom: ed-apology
   sources:
-  - id: wp-4macc
-    backs: telling
-    says: 4 Maccabees retells the martyrs as proof that reason masters the emotions, in Stoic and Platonic terms.
+  - id: ib-gorgias
+    backs: tie
+    says: Socrates ready to die for not flattering is set beside old Eleazar in 4 Maccabees.
 origin: The first stories of martyrs in the full sense. The Greek ideal of the noble death helped to shape them, most of all in 4 Maccabees.
 sources: []
 literature: []

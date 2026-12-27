@@ -4,10 +4,12 @@ status: draft
 summary: How to tell whom the god has really sent.
 variants:
 - text: mari
-  where: ARM 26 203 and others
+  where: ARM 26 213
   says: A prophet’s hair and hem are sent to the king so that the message can be checked.
   tie: similar
   sure: high
+  excerpt: I’ve sent my lord a lock of the temple attendant’s hair and the hem of his garment.
+  excerptFrom: ib-arm
   sources:
   - id: mdpi-mari
     backs: telling

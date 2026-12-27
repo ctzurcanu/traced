@@ -16,19 +16,24 @@ variants:
   says: If ox kills ox, the owners divide the price of the living one and the carcass; a warned owner pays.
   tie: shared
   sure: high
+  excerpt: If an ox gores an ox and causes it to die, both ox-owners shall divide the price of the living ox.
+  excerptFrom: westbrook
   sources:
-  - id: wp-eshnunna
-    backs: telling
-    says: Damage by a goring ox is one group of its laws.
+  - id: rosenberg-tishpak
+    backs: tie
+    says: Law 53 divides the living and the dead ox between the owners, as in Exodus 21:35.
+  - id: westbrook
+    backs: tie
+    says: The two ox laws divide the living and the dead ox in the same way.
 - text: hammurabi
   where: laws 250–252
   says: No claim for a first goring; a warned owner pays half a mina.
   tie: shared
   sure: high
   sources:
-  - id: wp-hammurabi
+  - id: yale-10
     backs: tie
-    says: The page discusses possible influence on the Covenant Code of Exodus.
+    says: Goring oxen are a common subject of Near Eastern laws, Hammurabi’s included.
   excerpt: If the ox has pushed a man, by pushing has made known his vice, and he has not blunted his horn, has not shut up his ox, and that ox has gored a man of gentle birth and caused him to die, he shall pay half a mina of silver.
   excerptFrom: ed-hammurabi
 - text: plato

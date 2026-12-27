@@ -4,12 +4,25 @@ status: draft
 summary: Whoever keeps the terms will prosper; whoever breaks them will lose everything.
 variants:
 - text: esarhaddon-treaty
-  where: sections 39–56
+  where: section 39
   says: Skin disease, blindness, hunger, exile and dead bodies for the birds await whoever breaks the oath.
   tie: shared
   sure: high
+  excerpt: May Sin, the brightness of heaven and earth, clothe you with leprosy
+  excerptFrom: bibleinterp-curses
+  sources:
+  - id: yale-8
+    backs: tie
+    says: Some curses in Deuteronomy 28 are almost word for word those of Esarhaddon’s treaty.
 - text: hammurabi
   where: epilogue
   says: Blessing for the king who keeps the laws, and a long curse by all the gods on the one who changes them.
   tie: shared
   sure: high
+
+  excerpt: May he decree with his heavy curse the ruin of his city, the scattering of his people, the removal of his sovereignty, the disappearance of his name and his race from the land.
+  excerptFrom: ed-johns
+  sources:
+  - id: wright-hammurabi
+    backs: tie
+    says: The closing part of the laws in Exodus corresponds in theme to Hammurabi’s epilogue.

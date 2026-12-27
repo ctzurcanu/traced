@@ -25,19 +25,21 @@ variants:
   says: A magician lays one half of a lake upon the other to find a lost pendant.
   tie: similar
   sure: medium
+  excerpt: … he placed one part of the waters of the lake upon the other, and discovered the jewel lying upon a shard; and he took it up and gave it unto its mistress
+  excerptFrom: ed-petrie-1
   sources:
-  - id: wp-westcar
-    backs: telling
-    says: Djadjaemankh splits the lake and stacks one half on the other. The page does not mention the Bible.
+  - id: sasson-jsb
+    backs: tie
+    says: Sasson names the magician who divides the waters among the texts compared with the Exodus.
 - text: baal-cycle
   where: KTU 1.2 iv
   says: Baal defeats Sea; the song in Exodus 15 also ends with a mountain, a sanctuary and kingship.
   tie: shared
   sure: medium
   sources:
-  - id: wp-baal
-    backs: telling
-    says: Baal defeats Yam, the sea; a palace marks his kingship.
+  - id: yale-8
+    backs: tie
+    says: In Exodus 15 Yahweh is described as a storm god.
   excerpt: It strikes the shoulders of Prince Yam … Yam sinks … Falls to the earth.
   excerptBy: A. Leitch, online text
   excerptFrom: hanover-baal

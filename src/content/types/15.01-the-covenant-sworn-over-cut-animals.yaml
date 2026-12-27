@@ -18,10 +18,12 @@ variants:
   says: King Abba-El grants a city and cuts the neck of a lamb as he swears.
   tie: shared
   sure: high
+  excerpt: placed himself under oath … had cut the neck of a sheep … If I take back that which I gave thee!
+  excerptFrom: parker-covenants
   sources:
-  - id: wp-covenant
+  - id: parker-covenants
     backs: tie
-    says: Covenants were often sealed by severing an animal; Genesis 15 is compared with the deed of Abba-El.
+    says: The deed is set beside Genesis 15, with later treaties that cut up a calf or a lamb.
 - text: sefire
   where: stele I A
   says: As this calf is cut in two, so may the king who breaks the treaty be cut.
@@ -31,7 +33,7 @@ variants:
   - id: quick
     backs: tie
     says: The Sefire treaties have curses in which what is done to an object will happen to the partner; Jeremiah 34 likens covenant-breakers to a calf cut in two.
-  excerpt: As this bow and these arrows are broken, thus Inurta and Hadad shall break [the bow of Matti’el] and the bows of his nobles.
+  excerpt: '[As] this calf is cut up, thus Matti’el and his nobles shall be cut up.'
   excerptBy: the page names none
   excerptFrom: wp-sefire
 - text: esarhaddon-treaty
@@ -39,6 +41,12 @@ variants:
   says: As young sheep are cut open, so may the entrails of the oath-breaker’s children roll at their feet.
   tie: shared
   sure: medium
+  excerpt: Just as young sheep and ewes and male and female spring lambs are slit open and their entrails rolled down over their feet, so may your entrails and the entrails of your sons and your daughters roll down over your feet.
+  excerptFrom: oracc-corpus
+  sources:
+  - id: parker-covenants
+    backs: tie
+    says: The treaty’s lambs cut open are set beside the divided animals of Genesis 15.
 origin: A real legal custom of Syria and Mesopotamia. In Genesis it is God, not the weaker party, who takes the oath upon himself.
 sources: []
 literature: []

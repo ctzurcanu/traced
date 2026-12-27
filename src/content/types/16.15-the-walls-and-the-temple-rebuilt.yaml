@@ -9,6 +9,8 @@ variants:
   says: A ruined city and its temple are rebuilt when the god’s anger is over.
   tie: similar
   sure: high
+  excerpt: The angry gods were reconciled and they repeatedly disclosed favorable signs concerning the rebuilding of Babylon and the renovation of Esagil. In a favorable month, on a propitious day, I laid its foundation platform over its previous foundations
+  excerptFrom: oracc-corpus
   sources:
   - id: rinap-esarhaddon
     backs: telling

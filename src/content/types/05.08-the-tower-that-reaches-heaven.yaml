@@ -26,10 +26,15 @@ variants:
   says: The king is told to make the tower’s top rival the heavens; it is built of baked brick and bitumen.
   tie: shared
   sure: high
+  excerpt: firmly secure its foundation on the surface of the netherworld … to have its summit rival the heavens
+  excerptFrom: ribo-nabopolassar
   sources:
-  - id: wp-genesis11
+  - id: ib-genesis-guide
     backs: tie
-    says: Modern scholars think the story was probably influenced by Etemenanki.
+    says: The Babylonian tower and the name “gate of god” stand behind Babel (J. Blenkinsopp, S. Bertman).
+  - id: ribo-nabopolassar
+    backs: telling
+    says: The king is told to found the tower on the netherworld and make its top rival the heavens.
 origin: The story is set at Babylon’s real temple tower and turns its official claim upside down. A tower there is older than the surviving inscriptions.
 literature:
 - george-tower

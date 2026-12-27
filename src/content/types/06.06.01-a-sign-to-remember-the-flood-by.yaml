@@ -30,10 +30,16 @@ variants:
     backs: telling
     says: The goddess vows never to forget, by her lapis lazuli necklace.
 - text: atrahasis
-  where: Tablet III
+  where: III vi 2
   says: The same goddess makes flies of lapis her reminder.
   tie: shared
   sure: medium
+  excerpt: Let these flies be lapis lazuli around my neck.
+  excerptFrom: ib-atrahasis
+  sources:
+  - id: ib-atra-bow
+    backs: tie
+    says: Kvanvig, after Kilmer, thinks the goddess’s necklace may stand for the rainbow; put as a possibility.
 - text: enuma-elish
   where: Tablet VI
   says: After his victory Marduk’s bow is set in the sky as a star.
@@ -41,6 +47,10 @@ variants:
   sure: low
   excerpt: '[Then] the god Anu lifted up [the bow] in the company of the gods, He kissed the bow [saying]: "That ..." He proclaimed [the names] of the bow to be as follows:– Verily, the first is ''Long Wood,'' the second is ... Its third name is ''Bow Star in heaven'' ..." He fixed a station for it'
   excerptFrom: ed-enuma
+  sources:
+  - id: ib-bow
+    backs: tie
+    says: Van Wolde calls the bow set in the sky the most important parallel to Genesis 9.
 origin: The goddess’s necklace, a reminder of the flood at the same point in the story, is the better parallel. A bow hung in the sky appears in Enuma Elish, in another setting.
 literature:
 - batto

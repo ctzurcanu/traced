@@ -10,3 +10,7 @@ variants:
   sure: high
   excerpt: If a man, in a case pending judgement, has uttered threats against the witnesses, or has not justified the word that he has spoken, if that case be a capital suit, that man shall be put to death.
   excerptFrom: ed-hammurabi
+  sources:
+  - id: westbrook
+    backs: tie
+    says: Sale without witnesses makes the buyer a thief.

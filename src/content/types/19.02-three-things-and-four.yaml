@@ -18,18 +18,27 @@ hebrew: The way of an eagle, a snake, a ship, and a man with a girl.
 greek: The same sayings, placed earlier in the book.
 variants:
 - text: baal-cycle
-  where: KTU 1.4 iii
+  where: KTU 1.4 III
   says: “Two feasts Baal hates, three the Rider on the Clouds.”
   tie: shared
   sure: high
+  excerpt: two feasts Baal hates, three
+  excerptFrom: ib-ktu
+  sources:
+  - id: ib-numbers
+    backs: tie
+    says: Ayali-Darshan calls the saying closely similar to Proverbs 6:16, without claiming that it was borrowed.
 - text: ahiqar
   where: sayings
   says: “Two things are good, and a third is pleasing to Shamash.”
   tie: shared
   sure: high
-  excerpt: For a word is a bird, and he who releases it is a fool.
-  excerptBy: J. M. Lindenberger
+  excerpt: There are two things which are good … pleasing to Shamash
   excerptFrom: posen-ahiqar
+  sources:
+  - id: posen-ahiqar
+    backs: telling
+    says: The Aramaic sayings from Elephantine in translation.
 origin: A form of verse in Syria and Canaan, known at Ugarit eight hundred years before.
 sources: []
 literature: []

@@ -19,12 +19,9 @@ variants:
   tie: borrowed
   sure: high
   sources:
-  - id: wp-amenemope
+  - id: schipper
     backs: tie
-    says: Most scholars hold that Proverbs 22:17–23:10 depends on it; a minority does not. The number thirty in 22:20 is a correction by A. Erman to fit it.
-  - id: wp-proverbs
-    backs: tie
-    says: A large part of 22:17–24:22 recasts it.
+    says: The parallels between Proverbs 22:17–23:11 and Amenemope are well established.
   excerpt: Look to these thirty chapters; they inform, they educate.
   excerptBy: the page names none
   excerptFrom: wp-amenemope

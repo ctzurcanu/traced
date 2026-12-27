@@ -23,9 +23,12 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-two-brothers
+  - id: bas-egypt
     backs: tie
-    says: The story of Joseph and Potiphar’s wife has the same pattern.
+    says: The tale is set beside Joseph and Potiphar’s wife.
+  - id: ed-barton
+    backs: tie
+    says: Scholars of all views have seen a striking parallel to Joseph in the house of Potiphar.
   excerpt: Come, stay with me, and it shall be well for thee, and I will make for thee beautiful garments." Then the youth became like a panther of the south with fury at the evil speech which she had made to him
   excerptFrom: ed-petrie-2
 - text: iliad

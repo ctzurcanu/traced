@@ -9,8 +9,22 @@ variants:
   says: Guard your mouth more than all else; a word is a bird, and no one can catch it once it is out.
   tie: shared
   sure: high
+  excerpt: For a word is a bird, and he who releases it is a fool.
+  excerptBy: J. M. Lindenberger
+  excerptFrom: posen-ahiqar
+  sources:
+  - id: posen-ahiqar
+    backs: telling
+    says: The Aramaic sayings from Elephantine in translation.
 - text: amenemope
   where: chapter 3
   says: Do not start a quarrel with the hot-mouthed; sleep a night before you speak.
   tie: shared
   sure: medium
+  excerpt: Do not start a quarrel with a hot-mouthed man … sleep (on it) before speaking.
+  excerptBy: W. van den Dungen
+  excerptFrom: sofiatopia-amenemope
+  sources:
+  - id: yale-21
+    backs: tie
+    says: The Egyptian teaching of Amenemope shows tremendous parallels with Proverbs.

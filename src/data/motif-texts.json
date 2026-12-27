@@ -401,6 +401,24 @@
 			"excerptFrom": "ed-enuma"
 		}
 	],
+	"1.7.19": [
+		{
+			"text": "plato",
+			"where": "Phaedo 97",
+			"tie": "shared",
+			"excerpt": "… that mind was the disposer and cause of all, and I was delighted at this notion, which appeared quite admirable",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
+	"1.7.22": [
+		{
+			"text": "plato",
+			"where": "Phaedo 76",
+			"tie": "shared",
+			"excerpt": "… our souls must also have existed without bodies before they were in the form of man, and must have had intelligence.",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
 	"1.8.1.4": [
 		{
 			"text": "iliad",
@@ -480,6 +498,15 @@
 		}
 	],
 	"1.8.1.20": [
+		{
+			"text": "amun-hymn",
+			"where": "stanza XVII",
+			"tie": "shared",
+			"excerpt": "All the animals cry out, \"Homage to thee.\" Every country adoreth thee, to the height of heaven, to the breadth of the earth, to the depths of the Great Green Sea.",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"1.8.1.26": [
 		{
 			"text": "amun-hymn",
 			"where": "stanza XVII",
@@ -674,6 +701,96 @@
 			"excerptFrom": "ib-aten"
 		}
 	],
+	"1.9.1": [
+		{
+			"text": "enuma-elish",
+			"where": "Tablet V, 1–4",
+			"tie": "shared",
+			"excerpt": "He appointed the Stations for the great gods,\nHe set in heaven the Stars of the Zodiac which are their likenesses.\nHe fixed the year, he appointed the limits thereof.\nHe set up for the twelve months three stars apiece."
+		}
+	],
+	"1.9.2": [
+		{
+			"text": "works-days",
+			"where": "lines 824–826",
+			"tie": "shared",
+			"excerpt": "Everyone praises a different day but few know their nature. Sometimes a day is a stepmother, sometimes a mother.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"1.9.3": [
+		{
+			"text": "amenemope",
+			"where": "chapter 25",
+			"tie": "shared",
+			"excerpt": "Man is clay and straw,\nthe god is his builder.",
+			"excerptBy": "W. van den Dungen",
+			"excerptFrom": "sofiatopia-amenemope"
+		}
+	],
+	"1.9.4": [
+		{
+			"text": "plato",
+			"where": "Phaedo 70",
+			"tie": "shared",
+			"excerpt": "Are not all things which have opposites generated out of their opposites? I mean such things as good and evil, just and unjust–and there are innumerable other opposites which are generated out of opposites.",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
+	"1.9.10": [
+		{
+			"text": "aten",
+			"where": "no line given",
+			"tie": "shared",
+			"excerpt": "You made the distant sky in order to shine in it, in order to look upon all that you have made.",
+			"excerptBy": "N. de Garis Davies and J. H. Breasted",
+			"excerptFrom": "ib-aten"
+		}
+	],
+	"1.9.14": [
+		{
+			"text": "enuma-elish",
+			"where": "tablet V",
+			"tie": "shared",
+			"excerpt": "He gave the god Nannar (i.e., the Moon-god) his brightness and committed the night to his care. He set him for the government of the night, to determine the day",
+			"excerptFrom": "ed-enuma"
+		}
+	],
+	"1.9.15": [
+		{
+			"text": "enuma-elish",
+			"where": "Tablet V, 1–4",
+			"tie": "shared",
+			"excerpt": "He appointed the Stations for the great gods,\nHe set in heaven the Stars of the Zodiac which are their likenesses.\nHe fixed the year, he appointed the limits thereof.\nHe set up for the twelve months three stars apiece."
+		}
+	],
+	"1.9.16": [
+		{
+			"text": "iliad",
+			"where": "11.26–28",
+			"tie": "shared",
+			"excerpt": "… like the rainbows which the son of Saturn has set in heaven as a sign to mortal men.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"1.9.17": [
+		{
+			"text": "iliad",
+			"where": "12.278–286",
+			"tie": "shared",
+			"excerpt": "… when Jove is minded to snow and to display these his arrows to mankind–he lulls the wind to rest, and snows hour after hour till he has buried the tops of the high mountains, the headlands that jut into the sea, the grassy plains, and the tilled fields of men",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"1.9.19": [
+		{
+			"text": "odyssey",
+			"where": "5.421–422",
+			"tie": "similar",
+			"excerpt": "… lest some monster of the flood receive Command to seize me, of the many such By the illustrious Amphitrite bred",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
 	"2.1.1.2": [
 		{
 			"text": "enki-ninhursag",
@@ -735,6 +852,47 @@
 			"tie": "similar",
 			"excerpt": "… he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind",
 			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"2.1.5": [
+		{
+			"text": "works-days",
+			"where": "60–61",
+			"tie": "similar",
+			"excerpt": "… he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind",
+			"excerptFrom": "ed-hesiod"
+		},
+		{
+			"text": "plato",
+			"where": "Protagoras 320d",
+			"tie": "similar",
+			"excerpt": "… the gods fashioned them out of earth and fire and various mixtures of both elements in the interior of the earth",
+			"excerptFrom": "ed-protagoras"
+		}
+	],
+	"2.1.6": [
+		{
+			"text": "xenophon",
+			"where": "Memorabilia 1.4",
+			"tie": "shared",
+			"excerpt": "… he who made man from the beginning did for some useful end furnish him with his several senses–giving him eyes to behold the visible word, and ears to catch the intonations of sound?",
+			"excerptFrom": "ed-memorabilia"
+		}
+	],
+	"2.1.8": [
+		{
+			"text": "works-days",
+			"where": "lines 267–268",
+			"tie": "shared",
+			"excerpt": "The eye of Zeus, seeing all and understanding all, beholds these things too",
+			"excerptFrom": "ed-hesiod"
+		},
+		{
+			"text": "plato",
+			"where": "Critias 109",
+			"tie": "shared",
+			"excerpt": "In the days of old, the gods had the whole earth distributed among them by allotment",
+			"excerptFrom": "ed-critias"
 		}
 	],
 	"2.2.1": [
@@ -910,6 +1068,51 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"2.5.14": [
+		{
+			"text": "herodotus",
+			"where": "1.32",
+			"tie": "shared",
+			"excerpt": "The limit of life for a man I lay down at seventy years",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"2.5.16": [
+		{
+			"text": "iliad",
+			"where": "17.446–447",
+			"tie": "shared",
+			"excerpt": "… of all creatures that live and move upon the earth there is none so pitiable as he is",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"2.6.1": [
+		{
+			"text": "plato",
+			"where": "Republic 617",
+			"tie": "shared",
+			"excerpt": "Virtue is free, and as a man honours or dishonours her he will have more or less of her; the responsibility is with the chooser–God is justified.",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"2.6.2": [
+		{
+			"text": "plato",
+			"where": "Republic 617",
+			"tie": "shared",
+			"excerpt": "Virtue is free, and as a man honours or dishonours her he will have more or less of her; the responsibility is with the chooser–God is justified.",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"2.6.3": [
+		{
+			"text": "works-days",
+			"where": "lines 287–290",
+			"tie": "shared",
+			"excerpt": "Badness can be got easily and in shoals: the road to her is smooth, and she lives very near us. But between us and Goodness the gods have placed the sweat of our brows: long and steep is the path",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
 	"3.1.1.1": [
 		{
 			"text": "odyssey",
@@ -962,6 +1165,15 @@
 			"tie": "similar",
 			"excerpt": "There grew luxuriant many a lofty tree, Pomegranate, pear, the apple blushing bright, The honied fig, and unctuous olive smooth. Those fruits, nor winter's cold nor summer's heat Fear ever, fail not, wither not, but hang Perennial",
 			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"3.1.7": [
+		{
+			"text": "works-days",
+			"where": "lines 90–95",
+			"tie": "shared",
+			"excerpt": "For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men; for in misery men grow old quickly. But the woman took off the great lid of the jar with her hands and scattered all these and her thought caused sorrow and mischief to men.",
+			"excerptFrom": "ed-hesiod"
 		}
 	],
 	"3.2.1.6": [
@@ -1217,6 +1429,15 @@
 			"excerptFrom": "ed-ptahhotep"
 		}
 	],
+	"4.3.8": [
+		{
+			"text": "dispute-ba",
+			"where": "first poem",
+			"tie": "shared",
+			"excerpt": "Death standeth before me this day, [and is to me as] the restoration to health of a man who hath been sick, and as the coming out into the fresh air after sickness.",
+			"excerptFrom": "ed-budge"
+		}
+	],
 	"4.4.2": [
 		{
 			"text": "baal-cycle",
@@ -1233,6 +1454,77 @@
 			"tie": "similar",
 			"excerpt": "With one lip grazing the ground, the other reaching the sky",
 			"excerptFrom": "ib-ktu"
+		}
+	],
+	"4.6.4": [
+		{
+			"text": "plato",
+			"where": "Phaedo 70",
+			"tie": "shared",
+			"excerpt": "… issuing forth dispersed like smoke or air and in her flight vanishing away into nothingness.",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
+	"4.6.5": [
+		{
+			"text": "siduri",
+			"where": "Old Babylonian tablet, column iii",
+			"tie": "shared",
+			"excerpt": "Thou, O Gilgamesh, let thy belly be filled! Day and night be merry, Daily celebrate a feast, Day and night dance and make merry! Clean be thy clothes, Thy head be washed, bathe in water! Look joyfully on the child that grasps thy hand",
+			"excerptFrom": "ed-mackenzie"
+		},
+		{
+			"text": "harper-song",
+			"where": "the refrain",
+			"tie": "shared",
+			"excerpt": "Put myrrh on your head, dress in fine linen, and anoint yourself with the god’s finest perfumes.",
+			"excerptFrom": "ib-papyrus-harris-500"
+		}
+	],
+	"4.6.6": [
+		{
+			"text": "plato",
+			"where": "Republic 361–362",
+			"tie": "shared",
+			"excerpt": "… the just man who is thought unjust will be scourged, racked, bound–will have his eyes burnt out; and, at last, after suffering every kind of evil, he will be impaled",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"4.6.7": [
+		{
+			"text": "plato",
+			"where": "Phaedo 80",
+			"tie": "shared",
+			"excerpt": "… the soul is in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable; and that the body is in the very likeness of the human, and mortal, and unintellectual, and multiform, and dissoluble, and changeable.",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
+	"4.6.8": [
+		{
+			"text": "plato",
+			"where": "Phaedo 62",
+			"tie": "similar",
+			"excerpt": "I too believe that the gods are our guardians, and that we are a possession of theirs.",
+			"excerptFrom": "ed-phaedo"
+		}
+	],
+	"4.6.9": [
+		{
+			"text": "theognis",
+			"where": "section 415",
+			"tie": "similar",
+			"excerpt": "even as gold is tried beside lead",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"4.6.15": [
+		{
+			"text": "herodotus",
+			"where": "1.31",
+			"tie": "shared",
+			"excerpt": "… prayed that she would give to Cleobis and Biton her sons, who had honoured her greatly, that gift which is best for man to receive: and after this prayer, when they had sacrificed and feasted, the young men lay down to sleep within the temple itself, and never rose again, but were held bound in this last end.",
+			"excerptFrom": "ed-herodotus"
 		}
 	],
 	"4.7.4": [
@@ -1332,6 +1624,69 @@
 			"tie": "shared",
 			"excerpt": "I hung the heads of Sanda-uarri and Abdi-Milkūti around the necks of their nobles and I paraded in the squares of Nineveh",
 			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"4.7.41": [
+		{
+			"text": "antigone",
+			"where": "entire play",
+			"tie": "similar",
+			"excerpt": "My brother, and, though thou deny him, thine No man shall say that I betrayed a brother.",
+			"excerptFrom": "ed-sophocles"
+		}
+	],
+	"4.7.42": [
+		{
+			"text": "antigone",
+			"where": "entire play",
+			"tie": "similar",
+			"excerpt": "My brother, and, though thou deny him, thine No man shall say that I betrayed a brother.",
+			"excerptFrom": "ed-sophocles"
+		}
+	],
+	"4.7.45": [
+		{
+			"text": "iliad",
+			"where": "23.69–71",
+			"tie": "shared",
+			"excerpt": "Bury me with all speed that I may pass the gates of Hades",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"4.7.46": [
+		{
+			"text": "iliad",
+			"where": "24.522–524",
+			"tie": "shared",
+			"excerpt": "… we will hide our sorrows in our hearts, for weeping will not avail us.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"4.7.48": [
+		{
+			"text": "iliad",
+			"where": "22.303–305",
+			"tie": "shared",
+			"excerpt": "My doom has come upon me; let me not then die ingloriously and without a struggle, but let me first do some great thing that shall be told among men hereafter.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"4.7.50": [
+		{
+			"text": "iliad",
+			"where": "18.80–82",
+			"tie": "similar",
+			"excerpt": "… seeing that my dear comrade Patroclus has fallen–he whom I valued more than all others, and loved as dearly as my own life?",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"4.7.51": [
+		{
+			"text": "iliad",
+			"where": "7.86–91",
+			"tie": "shared",
+			"excerpt": "… build him a mound by the wide waters of the Hellespont. Then will one say hereafter as he sails his ship",
+			"excerptFrom": "ed-iliad"
 		}
 	],
 	"5.1.2": [
@@ -2267,6 +2622,15 @@
 			"excerptFrom": "ed-iliad"
 		}
 	],
+	"7.2.18": [
+		{
+			"text": "plato",
+			"where": "Republic 330",
+			"tie": "similar",
+			"excerpt": "… when a man thinks himself to be near death, fears and cares enter into his mind which he never had before",
+			"excerptFrom": "ed-republic"
+		}
+	],
 	"7.3.1.2": [
 		{
 			"text": "sumer-ur-lament",
@@ -2451,6 +2815,16 @@
 			"excerpt": "My god, how long before your anger is quieted?",
 			"excerptBy": "S. Langdon",
 			"excerptFrom": "ib-prayer-to-any-god"
+		}
+	],
+	"7.3.1.39": [
+		{
+			"text": "gilgamesh-netherworld",
+			"where": "lines 36–46",
+			"tie": "shared",
+			"excerpt": "In its trunk, the phantom maid built herself a dwelling",
+			"excerptBy": "ETCSL",
+			"excerptFrom": "etcsl-1814"
 		}
 	],
 	"7.3.4": [
@@ -2900,6 +3274,25 @@
 		}
 	],
 	"7.9.28": [
+		{
+			"text": "babylonian-chronicle",
+			"where": "year 7 of Nebuchadnezzar",
+			"tie": "shared",
+			"excerpt": "he conquered the city and took the king … prisoner",
+			"excerptBy": "the page names none",
+			"excerptFrom": "wp-nebuchadnezzar-chronicle"
+		}
+	],
+	"7.9.29": [
+		{
+			"text": "herodotus",
+			"where": "2.159",
+			"tie": "shared",
+			"excerpt": "… on land Necos engaged battle at Magdolos with the Syrians, and conquered them",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"7.9.31": [
 		{
 			"text": "babylonian-chronicle",
 			"where": "year 7 of Nebuchadnezzar",
@@ -3465,6 +3858,33 @@
 			"excerptFrom": "ed-petrie-1"
 		}
 	],
+	"9.3.1.14": [
+		{
+			"text": "homeric-hymns",
+			"where": "To Hermes 25",
+			"tie": "similar",
+			"excerpt": "For it was Hermes who first made the tortoise a singer.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"9.3.1.15": [
+		{
+			"text": "esarhaddon-inscriptions",
+			"where": "opening",
+			"tie": "shared",
+			"excerpt": "I am my older brothers’ youngest brother and by the command of the gods Aššur, Sîn, Šamaš, Bēl, and Nabû, Ištar of Nineveh, and Ištar of Arbela, my father, who engendered me, elevated me firmly in the assembly of my brothers, saying: ‘This is the son who will succeed me.",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"9.3.1.16": [
+		{
+			"text": "sinuhe",
+			"where": "the duel",
+			"tie": "shared",
+			"excerpt": "My arrow fastened in his neck, he cried out, and fell on his face: I drove his lance into him, and raised my shout of victory on his back.",
+			"excerptFrom": "ed-petrie-1"
+		}
+	],
 	"9.3.2.5": [
 		{
 			"text": "iliad",
@@ -3618,6 +4038,24 @@
 			"excerptFrom": "ed-aeschylus-4"
 		}
 	],
+	"9.7.1.18": [
+		{
+			"text": "herodotus",
+			"where": "1.214",
+			"tie": "similar",
+			"excerpt": "Then Tomyris filled a skin with human blood and had search made among the Persian dead for the corpse of Cyrus: and when she found it, she let his head down into the skin",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"9.7.1.21": [
+		{
+			"text": "esarhaddon-inscriptions",
+			"where": "the war against Sidon",
+			"tie": "shared",
+			"excerpt": "I hung the heads of Sanda-uarri and Abdi-Milkūti around the necks of their nobles and I paraded in the squares of Nineveh",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
 	"9.7.8": [
 		{
 			"text": "herodotus",
@@ -3645,6 +4083,69 @@
 			"excerptFrom": "ed-herodotus-2"
 		}
 	],
+	"9.7.26": [
+		{
+			"text": "iliad",
+			"where": "14.170–186",
+			"tie": "shared",
+			"excerpt": "She cleansed all the dirt from her fair body with ambrosia, then she anointed herself with olive oil, ambrosial, very soft, and scented specially for herself",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"9.7.27": [
+		{
+			"text": "iliad",
+			"where": "3.154–160",
+			"tie": "shared",
+			"excerpt": "When they saw Helen coming towards the tower, they said softly to one another, Small wonder that Trojans and Achaeans should endure so much and so long, for the sake of a woman so marvellously and divinely lovely.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"9.7.28": [
+		{
+			"text": "iliad",
+			"where": "3.154–160",
+			"tie": "shared",
+			"excerpt": "When they saw Helen coming towards the tower, they said softly to one another, Small wonder that Trojans and Achaeans should endure so much and so long, for the sake of a woman so marvellously and divinely lovely.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"9.7.33": [
+		{
+			"text": "herodotus",
+			"where": "3.118",
+			"tie": "shared",
+			"excerpt": "He desired to enter into the king's palace and confer with the king; for the law was in fact so, that those who had risen up against the Magian were permitted to go in to the king's presence without any one to announce them, unless the king happened to be lying with his wife. Accordingly Intaphrenes did not think it fit that any one should announce his coming; but as he was one of the seven, he desired to enter. The gatekeeper however and the bearer of messages endeavoured to prevent him, saying that the king was lying with his wife: but Intaphrenes believing that they were not speaking the truth, drew his sword and cut off their ears and their noses, and stringing these upon his horse's bridle he tied them round their necks and so let them go.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"9.8.4": [
+		{
+			"text": "hammurabi",
+			"where": "law 122",
+			"tie": "shared",
+			"excerpt": "If a man shall give silver, gold, or anything whatever, to a man on deposit, all whatever he shall give he shall shew to witnesses and fix bonds and shall give on deposit.",
+			"excerptFrom": "ed-hammurabi"
+		}
+	],
+	"9.8.20": [
+		{
+			"text": "odyssey",
+			"where": "16.4–5",
+			"tie": "similar",
+			"excerpt": "Seeing Telemachus, the watchful dogs Bark'd not, but fawn'd around him.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"9.8.26": [
+		{
+			"text": "odyssey",
+			"where": "3.371–373",
+			"tie": "shared",
+			"excerpt": "So saying, the blue-eyed Goddess as upborne On eagle's wings, vanish'd; amazement seized The whole assembly",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
 	"9.9.4": [
 		{
 			"text": "herodotus",
@@ -3663,7 +4164,88 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"9.10.17": [
+		{
+			"text": "herodotus",
+			"where": "7.233",
+			"tie": "shared",
+			"excerpt": "… the greater number of them were branded by command of Xerxes with the royal marks",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"9.10.45": [
+		{
+			"text": "plato",
+			"where": "Symposium 207",
+			"tie": "shared",
+			"excerpt": "… the care of offspring, on whose behalf the weakest are ready to battle against the strongest even to the uttermost, and to die for them",
+			"excerptFrom": "ed-symposium"
+		}
+	],
+	"9.10.47": [
+		{
+			"text": "odyssey",
+			"where": "12.39–43",
+			"tie": "shared",
+			"excerpt": "… they the hearts Enchant of all who on their coast arrive. The wretch, who unforewarn'd approaching, hears The Sirens' voice",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"9.10.50": [
+		{
+			"text": "iliad",
+			"where": "18.54–60",
+			"tie": "shared",
+			"excerpt": "… woe in that I have borne the most glorious of offspring. I bore him fair and strong, hero among heroes, and he shot up as a sapling; I tended him as a plant in a goodly garden, and sent him with his ships to Ilius to fight the Trojans, but never shall I welcome him back",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"9.10.53": [
+		{
+			"text": "iliad",
+			"where": "8.555–559",
+			"tie": "shared",
+			"excerpt": "As when the stars shine clear, and the moon is bright–there is not a breath of air, not a peak nor glade nor jutting headland but it stands out in the ineffable radiance that breaks from the serene of heaven",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"9.11.28": [
+		{
+			"text": "works-days",
+			"where": "lines 174–176",
+			"tie": "shared",
+			"excerpt": "… would that I were not among the men of the fifth generation, but either had died before or been born afterwards.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"9.11.33": [
+		{
+			"text": "herodotus",
+			"where": "6.106",
+			"tie": "similar",
+			"excerpt": "… on the ninth day they said they would not go forth, nor until the circle of the moon should be full.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"9.11.36": [
+		{
+			"text": "herodotus",
+			"where": "1.207",
+			"tie": "similar",
+			"excerpt": "… for the affairs of men there is a revolving wheel, and that this in its revolution suffers not the same persons always to have good fortune.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
 	"9.12.2": [
+		{
+			"text": "herodotus",
+			"where": "1.86–87",
+			"tie": "similar",
+			"excerpt": "… clouds gathered and a storm burst, and it rained with a very violent shower, and the pyre was extinguished.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"9.12.4": [
 		{
 			"text": "herodotus",
 			"where": "1.86–87",
@@ -3720,6 +4302,15 @@
 			"tie": "shared",
 			"excerpt": "And the elder brother became as a panther of the south; he sharpened his knife; he took it in his hand; he stood behind the door of his stable to slay his younger brother as he came in the evening to bring his cattle into the stable.",
 			"excerptFrom": "ed-petrie-2"
+		}
+	],
+	"10.1.10": [
+		{
+			"text": "iliad",
+			"where": "6.155–195",
+			"tie": "shared",
+			"excerpt": "… kill Bellerophon or die, for he would have had converse with me against my will.'",
+			"excerptFrom": "ed-iliad"
 		}
 	],
 	"10.2.1.5.1": [
@@ -3795,6 +4386,62 @@
 			"excerptFrom": "ib-the-poem-of-the-righteous-sufferer"
 		}
 	],
+	"10.3.17": [
+		{
+			"text": "ludlul",
+			"where": "tablet V, 14–15",
+			"tie": "shared",
+			"excerpt": "On the mouth of the lion about to devour me,\nMarduk placed a muzzle.",
+			"excerptBy": "B. R. Foster",
+			"excerptFrom": "ib-the-poem-of-the-righteous-sufferer"
+		}
+	],
+	"10.3.19": [
+		{
+			"text": "ludlul",
+			"where": "tablet V, 14–15",
+			"tie": "shared",
+			"excerpt": "On the mouth of the lion about to devour me,\nMarduk placed a muzzle.",
+			"excerptBy": "B. R. Foster",
+			"excerptFrom": "ib-the-poem-of-the-righteous-sufferer"
+		}
+	],
+	"10.4.3": [
+		{
+			"text": "euripides",
+			"where": "420–423",
+			"tie": "shared",
+			"excerpt": "No grudge hath he of the great; No scorn of the mean estate; But to all that liveth His wine he giveth",
+			"excerptFrom": "ed-bacchae"
+		}
+	],
+	"10.4.5": [
+		{
+			"text": "plato",
+			"where": "Symposium 191d",
+			"tie": "similar",
+			"excerpt": "… so ancient is the desire of one another which is implanted in us, reuniting our original nature, making one of two, and healing the state of man.",
+			"excerptFrom": "ed-symposium"
+		}
+	],
+	"10.4.7": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 5",
+			"tie": "shared",
+			"excerpt": "Great is Truth, appointing a straight path; never hath it been overthrown since the reign of Osiris.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"10.7.7": [
+		{
+			"text": "hammurabi",
+			"where": "law 3",
+			"tie": "shared",
+			"excerpt": "If a man, in a case pending judgement, has uttered threats against the witnesses, or has not justified the word that he has spoken, if that case be a capital suit, that man shall be put to death.",
+			"excerptFrom": "ed-hammurabi"
+		}
+	],
 	"11.2.2": [
 		{
 			"text": "euripides",
@@ -3850,6 +4497,24 @@
 			"excerpt": "Gudea lay down for a dream oracle, and while he was sleeping a message came to him.",
 			"excerptBy": "ETCSL",
 			"excerptFrom": "etcsl-217"
+		}
+	],
+	"11.5.8": [
+		{
+			"text": "prometheus",
+			"where": "454–461",
+			"tie": "shared",
+			"excerpt": "I showed to them the risings of the stars and their settings, hard to be discerned. And verily I discover for them Numbers, the surpassing all inventions, the combinations too of letters, and Memory, effective mother-nurse of all arts.",
+			"excerptFrom": "ed-prometheus"
+		}
+	],
+	"11.5.11": [
+		{
+			"text": "plato",
+			"where": "Phaedo 81",
+			"tie": "shared",
+			"excerpt": "… this corporeal element, my friend, is heavy and weighty and earthy, and is that element of sight by which a soul is depressed and dragged down again into the visible world",
+			"excerptFrom": "ed-phaedo"
 		}
 	],
 	"11.6.11": [
@@ -4063,6 +4728,24 @@
 			"excerptFrom": "ed-iliad"
 		}
 	],
+	"12.6.33": [
+		{
+			"text": "odyssey",
+			"where": "19.560–567",
+			"tie": "shared",
+			"excerpt": "Dreams are inexplicable, O my guest! And oft-times mere delusions that receive No just accomplishment. There are two gates Through which the fleeting phantoms pass; of horn Is one, and one of ivory. Such dreams As through the thin-leaf'd iv'ry portal come Sooth, but perform not, utt'ring empty sounds",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"12.6.34": [
+		{
+			"text": "odyssey",
+			"where": "19.560–567",
+			"tie": "shared",
+			"excerpt": "Dreams are inexplicable, O my guest! And oft-times mere delusions that receive No just accomplishment. There are two gates Through which the fleeting phantoms pass; of horn Is one, and one of ivory. Such dreams As through the thin-leaf'd iv'ry portal come Sooth, but perform not, utt'ring empty sounds",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
 	"12.7.20": [
 		{
 			"text": "assyrian-prophecy",
@@ -4154,6 +4837,15 @@
 			"excerptFrom": "etcsl-217"
 		}
 	],
+	"12.11.14": [
+		{
+			"text": "herodotus",
+			"where": "8.85",
+			"tie": "shared",
+			"excerpt": "Phylacos was recorded as a benefactor of the king and received much land as a reward. Now the benefactors of the king are called in the Persian tongue orosangai.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
 	"13.1.1": [
 		{
 			"text": "westcar",
@@ -4204,6 +4896,15 @@
 			"tie": "similar",
 			"excerpt": "… the Persians who had been posted for this very purpose entered by the bed of the river Euphrates into Babylon, the stream having sunk so far that it reached about to the middle of a man's thigh.",
 			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"13.2.22": [
+		{
+			"text": "plato",
+			"where": "Timaeus 49",
+			"tie": "shared",
+			"excerpt": "… what we just now called water, by condensation, I suppose, becomes stone and earth; and this same element, when melted and dispersed, passes into vapour and air.",
+			"excerptFrom": "ed-timaeus"
 		}
 	],
 	"13.3.14": [
@@ -4322,6 +5023,33 @@
 			"excerptFrom": "ed-hesiod"
 		}
 	],
+	"13.10.15": [
+		{
+			"text": "euripides",
+			"where": "Bacchae 152–156",
+			"tie": "similar",
+			"excerpt": "Hither, O fragrant of Tmolus the Golden, Come with the voice of timbrel and drum; Let the cry of your joyance uplift and embolden The God of the joy-cry; O Bacchanals, come!",
+			"excerptFrom": "ed-bacchae"
+		}
+	],
+	"13.10.18": [
+		{
+			"text": "baal-cycle",
+			"where": "KTU 1.4 vii",
+			"tie": "shared",
+			"excerpt": "At his holy thunder, earth shudders, earth’s mountain ridges tremble",
+			"excerptFrom": "ib-ktu"
+		}
+	],
+	"13.10.19": [
+		{
+			"text": "iliad",
+			"where": "7.81–83",
+			"tie": "shared",
+			"excerpt": "I will strip him of his armour and take it to the city of Ilius, where I will hang it in the temple of Apollo",
+			"excerptFrom": "ed-iliad"
+		}
+	],
 	"13.11.17": [
 		{
 			"text": "assyrian-prophecy",
@@ -4363,6 +5091,60 @@
 			"excerpt": "everyone has their food, and their span of life is counted.",
 			"excerptBy": "N. de Garis Davies and J. H. Breasted",
 			"excerptFrom": "ib-aten"
+		}
+	],
+	"13.11.56": [
+		{
+			"text": "sumerian-flood",
+			"where": "column V",
+			"tie": "shared",
+			"excerpt": "When the wind-storm had driven the great boat over the mighty waters",
+			"excerptFrom": "ed-king"
+		}
+	],
+	"13.11.57": [
+		{
+			"text": "iliad",
+			"where": "24.602–617",
+			"tie": "similar",
+			"excerpt": "… the son of Saturn turned the people into stone",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"13.11.60": [
+		{
+			"text": "westcar",
+			"where": "third tale",
+			"tie": "similar",
+			"excerpt": "Then the chief reciter Zazamankh spake his magic speech. And he placed one part of the waters of the lake upon the other",
+			"excerptFrom": "ed-petrie-1"
+		}
+	],
+	"13.11.61": [
+		{
+			"text": "ipuwer",
+			"where": "2.10",
+			"tie": "shared",
+			"excerpt": "Indeed, the river is blood, yet men drink of it. Men shrink from human beings and thirst after water.",
+			"excerptBy": "A. Dollinger, after R. O. Faulkner",
+			"excerptFrom": "whe-ipuwer"
+		},
+		{
+			"text": "euripides",
+			"where": "Bacchae 704–707",
+			"tie": "similar",
+			"excerpt": "And one would raise Her wand and smite the rock, and straight a jet Of quick bright water came.",
+			"excerptFrom": "ed-bacchae"
+		}
+	],
+	"13.11.68": [
+		{
+			"text": "ipuwer",
+			"where": "4.3",
+			"tie": "similar",
+			"excerpt": "… the children of princes are dashed against walls, and the children of the neck are laid out on the high ground.",
+			"excerptBy": "A. Dollinger, after R. O. Faulkner",
+			"excerptFrom": "whe-ipuwer"
 		}
 	],
 	"13.12.7": [
@@ -4440,6 +5222,26 @@
 			"excerpt": "he searched everywhere and then he took a righteous king, his favorite, by the hand, he called out his name",
 			"excerptBy": "M. Cogan, adapted",
 			"excerptFrom": "livius-cyrus"
+		}
+	],
+	"13.12.66": [
+		{
+			"text": "udjahorresnet",
+			"where": "statue inscription",
+			"tie": "shared",
+			"excerpt": "to re-establish the school of the Hierogrammatists and (restore) what had fallen in ruin",
+			"excerptBy": "P. Le Page Renouf",
+			"excerptFrom": "attalus-udja"
+		}
+	],
+	"13.12.67": [
+		{
+			"text": "udjahorresnet",
+			"where": "statue inscription",
+			"tie": "shared",
+			"excerpt": "to re-establish the school of the Hierogrammatists and (restore) what had fallen in ruin",
+			"excerptBy": "P. Le Page Renouf",
+			"excerptFrom": "attalus-udja"
 		}
 	],
 	"14.1.4": [
@@ -4750,6 +5552,108 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"14.5.69": [
+		{
+			"text": "iliad",
+			"where": "5.136–139",
+			"tie": "shared",
+			"excerpt": "He was like a lion that some mountain shepherd has wounded, but not killed, as he is springing over the wall of a sheep-yard to attack the sheep.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"14.5.89": [
+		{
+			"text": "aristotle",
+			"where": "History of Animals 8",
+			"tie": "similar",
+			"excerpt": "An elephant has been known to drink as much as fourteen Macedonian measures at once, and eight more again in the evening.",
+			"excerptFrom": "ed-animals"
+		}
+	],
+	"14.5.99": [
+		{
+			"text": "herodotus",
+			"where": "2.141",
+			"tie": "shared",
+			"excerpt": "… there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled, and being without defence of arms great numbers fell.",
+			"excerptFrom": "ed-herodotus"
+		},
+		{
+			"text": "babylonian-chronicle-1",
+			"where": "column iii, 34–35",
+			"tie": "shared",
+			"excerpt": "was killed by his son in a rebellion",
+			"excerptFrom": "livius-abc1"
+		}
+	],
+	"14.5.100": [
+		{
+			"text": "esarhaddon-inscriptions",
+			"where": "the war against Sidon",
+			"tie": "shared",
+			"excerpt": "I hung the heads of Sanda-uarri and Abdi-Milkūti around the necks of their nobles and I paraded in the squares of Nineveh",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.5.109": [
+		{
+			"text": "herodotus",
+			"where": "8.38–39",
+			"tie": "shared",
+			"excerpt": "… two men (they said) in full armour and of stature more than human followed them slaying and pursuing.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"14.5.112": [
+		{
+			"text": "herodotus",
+			"where": "8.38–39",
+			"tie": "shared",
+			"excerpt": "… two men (they said) in full armour and of stature more than human followed them slaying and pursuing.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"14.5.125": [
+		{
+			"text": "ashurbanipal",
+			"where": "fifth Elamite war",
+			"tie": "shared",
+			"excerpt": "… the goddess Ištar who resides in the city Arbela showed a dream to my troops and said the following to them, saying: \"I myself will go before Ashurbanipal, the king that my own two hands created.\" My troops trusted this dream and they safely crossed the Idide River.",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.5.126": [
+		{
+			"text": "herodotus",
+			"where": "2.141",
+			"tie": "shared",
+			"excerpt": "… there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled, and being without defence of arms great numbers fell.",
+			"excerptFrom": "ed-herodotus"
+		},
+		{
+			"text": "babylonian-chronicle-1",
+			"where": "column iii, 34–35",
+			"tie": "shared",
+			"excerpt": "was killed by his son in a rebellion",
+			"excerptFrom": "livius-abc1"
+		}
+	],
+	"14.5.128": [
+		{
+			"text": "esarhaddon-inscriptions",
+			"where": "the war against Sidon",
+			"tie": "shared",
+			"excerpt": "I hung the heads of Sanda-uarri and Abdi-Milkūti around the necks of their nobles and I paraded in the squares of Nineveh",
+			"excerptFrom": "oracc-corpus"
+		},
+		{
+			"text": "ashurbanipal",
+			"where": "annals",
+			"tie": "shared",
+			"excerpt": "… who had uttered grievous blasphemies against my gods, I ripped out their tongues and flayed them inside the city Arbela.",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
 	"14.6.5": [
 		{
 			"text": "iliad",
@@ -4811,6 +5715,33 @@
 			"where": "oracle of Ishtar of Arbela",
 			"tie": "shared",
 			"excerpt": "What words have I spoken to you that you could not rely upon?",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.7.58": [
+		{
+			"text": "tiglath-pileser",
+			"where": "palace inscription",
+			"tie": "shared",
+			"excerpt": "… great king, mighty king, king of the world, king of Assyria, king of Sumer and Akkad, king of the four quarters of the world",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.7.59": [
+		{
+			"text": "sargon-inscriptions",
+			"where": "eighth campaign",
+			"tie": "shared",
+			"excerpt": "I let the animals of my military camp loose in his meadows like swarming locusts; they pulled up the plants on which he relied and laid waste to his fields.",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.7.60": [
+		{
+			"text": "tiglath-pileser",
+			"where": "against Bit-Amukani",
+			"tie": "shared",
+			"excerpt": "I cut down the orchards and musukkannu-trees that were near his city wall; I did not leave a single one standing.",
 			"excerptFrom": "oracc-corpus"
 		}
 	],
@@ -4898,6 +5829,15 @@
 			"where": "the war against the Arabs",
 			"tie": "similar",
 			"excerpt": "… they the Assyrians could purchase a camel for one shekel or even a half shekel of silver at the market gate.",
+			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"14.12.9": [
+		{
+			"text": "ashurbanipal",
+			"where": "against Tyre",
+			"tie": "shared",
+			"excerpt": "By sea and dry land, I took control of all of his routes and thus cut off all access to him. I made water and food for the preservation of their lives scarce for their mouths.",
 			"excerptFrom": "oracc-corpus"
 		}
 	],
@@ -5120,6 +6060,15 @@
 			"tie": "shared",
 			"excerpt": "The people of the land of the Arabs constantly asked one another: Why have evil deeds such as these (this) befallen the land of the Arabs? The other answered: Because we did not honor the great treaties sworn by the god Aššur",
 			"excerptFrom": "oracc-corpus"
+		}
+	],
+	"15.2.1.50": [
+		{
+			"text": "esarhaddon-treaty",
+			"where": "curses with animals",
+			"tie": "shared",
+			"excerpt": "Just as this ewe is cut open and the flesh of its young placed in its mouth, so may he (Shamash?) make you eat …",
+			"excerptFrom": "bas-curses"
 		}
 	],
 	"15.3.1.4": [
@@ -5637,6 +6586,15 @@
 			"excerptFrom": "ed-hammurabi"
 		}
 	],
+	"15.6.18": [
+		{
+			"text": "eloquent-peasant",
+			"where": "first speech",
+			"tie": "shared",
+			"excerpt": "… thou who art the father of the orphan, the husband of the widow, the brother of the woman who hath been put away by her husband, and the clother of the motherless",
+			"excerptFrom": "ed-budge"
+		}
+	],
 	"15.7.1": [
 		{
 			"text": "ur-nammu",
@@ -5727,6 +6685,22 @@
 			"tie": "shared",
 			"excerpt": "Scales made with sinews are a trap contrived of dishonesty",
 			"excerptFrom": "ib-sumerian-proverbs"
+		}
+	],
+	"15.7.10": [
+		{
+			"text": "herodotus",
+			"where": "1.153",
+			"tie": "shared",
+			"excerpt": "… who have a place appointed in the midst of their city where they gather together and deceive one another by false oaths",
+			"excerptFrom": "ed-herodotus"
+		},
+		{
+			"text": "ankhsheshonq",
+			"where": "28.4",
+			"tie": "shared",
+			"excerpt": "Do not befriend a merchant. He lives by taking a cut.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
 		}
 	],
 	"15.8.4": [
@@ -6022,6 +6996,44 @@
 			"excerptFrom": "ed-hammurabi"
 		}
 	],
+	"15.10.9": [
+		{
+			"text": "shuruppak",
+			"where": "lines 19–20",
+			"tie": "shared",
+			"excerpt": "You should not vouch for someone: that man will have a hold on you",
+			"excerptBy": "ETCSL",
+			"excerptFrom": "etcsl-561"
+		}
+	],
+	"15.10.10": [
+		{
+			"text": "works-days",
+			"where": "lines 349–351",
+			"tie": "shared",
+			"excerpt": "Take fair measure from your neighbour and pay him back fairly with the same measure, or better, if you can; so that if you are in need afterwards, you may find him sure.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"15.10.13": [
+		{
+			"text": "shuruppak",
+			"where": "lines 19–20",
+			"tie": "shared",
+			"excerpt": "You should not vouch for someone: that man will have a hold on you",
+			"excerptBy": "ETCSL",
+			"excerptFrom": "etcsl-561"
+		}
+	],
+	"15.10.14": [
+		{
+			"text": "ankhsheshonq",
+			"where": "23.8",
+			"tie": "shared",
+			"excerpt": "Your own little house is a better dwelling than someone else’s great house.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
 	"15.11.2": [
 		{
 			"text": "plato",
@@ -6185,6 +7197,24 @@
 			"tie": "similar",
 			"excerpt": "If a builder has built a house for a man and has not made strong his work, and the house he built has fallen, and he has caused the death of the owner of the house, that builder shall be put to death.",
 			"excerptFrom": "ed-hammurabi"
+		}
+	],
+	"15.13.41": [
+		{
+			"text": "counsels-wisdom",
+			"where": "on the enemy",
+			"tie": "shared",
+			"excerpt": "Do not return evil to your adversary",
+			"excerptFrom": "fordham-precepts"
+		}
+	],
+	"15.13.43": [
+		{
+			"text": "ankhsheshonq",
+			"where": "22.3",
+			"tie": "shared",
+			"excerpt": "Do not kindle a fire you cannot extinguish.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
 		}
 	],
 	"16.1.2.4": [
@@ -6523,6 +7553,42 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"16.5.32": [
+		{
+			"text": "herodotus",
+			"where": "1.199",
+			"tie": "shared",
+			"excerpt": "… in the sacred enclosure of Aphrodite sit great numbers of women with a wreath of cord about their heads; some come and others go; and there are passages in straight lines going between the women in every direction, through which the strangers pass by and make their choice.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"16.5.38": [
+		{
+			"text": "herodotus",
+			"where": "1.131",
+			"tie": "shared",
+			"excerpt": "… they sacrifice to the Sun and the Moon and the Earth, to Fire and to Water and to the Winds",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"16.5.39": [
+		{
+			"text": "herodotus",
+			"where": "2.172",
+			"tie": "shared",
+			"excerpt": "… there was a foot-basin of gold in which both Amasis himself and all his guests were wont always to wash their feet. This he broke up, and of it he caused to be made the image of a god, and set it up in the city",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"16.5.46": [
+		{
+			"text": "herodotus",
+			"where": "2.172",
+			"tie": "shared",
+			"excerpt": "… there was a foot-basin of gold in which both Amasis himself and all his guests were wont always to wash their feet. This he broke up, and of it he caused to be made the image of a god, and set it up in the city",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
 	"16.6.4": [
 		{
 			"text": "ketef-hinnom",
@@ -6689,6 +7755,31 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"16.11.25": [
+		{
+			"text": "herodotus",
+			"where": "8.38–39",
+			"tie": "shared",
+			"excerpt": "… two men (they said) in full armour and of stature more than human followed them slaying and pursuing.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"16.11.31": [
+		{
+			"text": "herodotus",
+			"where": "7.35",
+			"tie": "shared",
+			"excerpt": "… bade them scourge the Hellespont with three hundred strokes of the lash and let down into the sea a pair of fetters.",
+			"excerptFrom": "ed-herodotus-2"
+		},
+		{
+			"text": "persians",
+			"where": "745–750",
+			"tie": "shared",
+			"excerpt": "He sought to shackle and control the Hellespontine wave, That rushes from the Bosphorus, with fetters of a slave!– To curb and bridge, with welded links, the streaming water-way, And guide across the passage broad his manifold array!",
+			"excerptFrom": "ed-aeschylus-4"
+		}
+	],
 	"16.12.1": [
 		{
 			"text": "plato",
@@ -6760,6 +7851,33 @@
 			"excerptFrom": "ed-laws"
 		}
 	],
+	"16.12.23": [
+		{
+			"text": "plato",
+			"where": "Laws 716e",
+			"tie": "similar",
+			"excerpt": "… neither a good man nor God can without impropriety receive gifts. Wherefore the unholy do only waste their much service upon the Gods, but when offered by any holy man, such service is most acceptable to them.",
+			"excerptFrom": "ed-laws"
+		}
+	],
+	"16.12.26": [
+		{
+			"text": "plato",
+			"where": "Laws 716e",
+			"tie": "similar",
+			"excerpt": "… neither a good man nor God can without impropriety receive gifts. Wherefore the unholy do only waste their much service upon the Gods, but when offered by any holy man, such service is most acceptable to them.",
+			"excerptFrom": "ed-laws"
+		}
+	],
+	"16.12.27": [
+		{
+			"text": "works-days",
+			"where": "lines 336–341",
+			"tie": "shared",
+			"excerpt": "… as far as you are able, sacrifice to the deathless gods purely and cleanly, and burn rich meats also, and at other times propitiate them with libations and incense, both when you go to bed and when the holy light has come back, that they may be gracious to you in heart and spirit, and so you may buy another's holding and not another yours.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
 	"16.13.11": [
 		{
 			"text": "udjahorresnet",
@@ -6778,6 +7896,15 @@
 			"excerpt": "His Majesty gave order that the temple of Neith should be purified",
 			"excerptBy": "P. Le Page Renouf",
 			"excerptFrom": "attalus-udja"
+		}
+	],
+	"16.13.20": [
+		{
+			"text": "ur-lament",
+			"where": "line 273",
+			"tie": "similar",
+			"excerpt": "My orchards and gardens that produced abundant syrup and wine have grown mountain thornbushes",
+			"excerptFrom": "ib-lamentations-over-the-destruction-of-ur"
 		}
 	],
 	"16.14.5": [
@@ -6809,6 +7936,34 @@
 			"excerptFrom": "ib-prayer-to-any-god"
 		}
 	],
+	"16.14.25": [
+		{
+			"text": "plato",
+			"where": "Republic 602",
+			"tie": "shared",
+			"excerpt": "… the arts of measuring and numbering and weighing come to the rescue of the human understanding–there is the beauty of them",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"16.14.26": [
+		{
+			"text": "plato",
+			"where": "Timaeus 29",
+			"tie": "shared",
+			"excerpt": "He was good, and the good can never have any jealousy of anything. And being free from jealousy, he desired that all things should be as like himself as they could be.",
+			"excerptFrom": "ed-timaeus"
+		}
+	],
+	"16.14.28": [
+		{
+			"text": "amenemope",
+			"where": "chapter 25",
+			"tie": "similar",
+			"excerpt": "Man is clay and straw,\nthe god is his builder.",
+			"excerptBy": "W. van den Dungen",
+			"excerptFrom": "sofiatopia-amenemope"
+		}
+	],
 	"16.15.6": [
 		{
 			"text": "elephantine-petition",
@@ -6837,6 +7992,45 @@
 			"excerpt": "to Delaiah and Shelemiah sons of Sanballat governor of Samaria",
 			"excerptBy": "A. Yardeni and B. Porten",
 			"excerptFrom": "bibleca-elephantine"
+		}
+	],
+	"16.15.25": [
+		{
+			"text": "elephantine-petition",
+			"where": "the request",
+			"tie": "shared",
+			"excerpt": "take thought of that Temple to (re)build (it) since they do not let us (re)build it.",
+			"excerptBy": "A. Yardeni and B. Porten",
+			"excerptFrom": "bibleca-elephantine"
+		}
+	],
+	"16.15.27": [
+		{
+			"text": "elephantine-petition",
+			"where": "the reply",
+			"tie": "shared",
+			"excerpt": "to (re)build it on its site as it was formerly",
+			"excerptBy": "B. Porten",
+			"excerptFrom": "bibleca-elephantine"
+		}
+	],
+	"16.15.28": [
+		{
+			"text": "elephantine-petition",
+			"where": "the reply",
+			"tie": "shared",
+			"excerpt": "to (re)build it on its site as it was formerly",
+			"excerptBy": "B. Porten",
+			"excerptFrom": "bibleca-elephantine"
+		}
+	],
+	"16.15.30": [
+		{
+			"text": "elephantine-passover",
+			"where": "lines 4–8",
+			"tie": "shared",
+			"excerpt": "Do not drink [any fermented drink. And do] not [eat] anything of leaven",
+			"excerptFrom": "cojs-passover"
 		}
 	],
 	"16.16.1": [
@@ -7463,6 +8657,15 @@
 			"excerptFrom": "ed-herodotus"
 		}
 	],
+	"17.12.93": [
+		{
+			"text": "odyssey",
+			"where": "11.409–411",
+			"tie": "shared",
+			"excerpt": "Bidding me to his board, where as the ox Is slaughter'd at his crib, he slaughter'd me.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
 	"17.14.9": [
 		{
 			"text": "herodotus",
@@ -7558,6 +8761,134 @@
 			"excerptFrom": "oracc-corpus"
 		}
 	],
+	"17.16.2": [
+		{
+			"text": "herodotus",
+			"where": "1.98",
+			"tie": "shared",
+			"excerpt": "… he built large and strong walls, those which are now called Agbatana, standing in circles one within the other.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"17.16.8": [
+		{
+			"text": "herodotus",
+			"where": "2.104",
+			"tie": "shared",
+			"excerpt": "… those of the Phenicians who have intercourse with Hellas cease to follow the example of the Egyptians in this matter, and do not circumcise their children.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"17.16.13": [
+		{
+			"text": "ur-lament",
+			"where": "line 359",
+			"tie": "shared",
+			"excerpt": "Your song has been turned into weeping before you—how long will this last?",
+			"excerptFrom": "ib-lamentations-over-the-destruction-of-ur"
+		}
+	],
+	"17.16.16": [
+		{
+			"text": "ramesses-hattusili-treaty",
+			"where": "closing clauses",
+			"tie": "similar",
+			"excerpt": "upon a silver tablet",
+			"excerptBy": "after J. B. Pritchard",
+			"excerptFrom": "digfir-treaty"
+		}
+	],
+	"17.16.17": [
+		{
+			"text": "ramesses-hattusili-treaty",
+			"where": "on enemies",
+			"tie": "shared",
+			"excerpt": "Come to me to help me against him.",
+			"excerptBy": "after J. B. Pritchard",
+			"excerptFrom": "digfir-treaty"
+		}
+	],
+	"17.16.38": [
+		{
+			"text": "amarna",
+			"where": "EA 158",
+			"tie": "shared",
+			"excerpt": "The lands of Amurru are your lands, and my house is your house, and all your wish, write, and indeed I will perform your wish.",
+			"excerptFrom": "ed-pfeiffer"
+		}
+	],
+	"17.16.39": [
+		{
+			"text": "amarna",
+			"where": "EA 158",
+			"tie": "shared",
+			"excerpt": "The lands of Amurru are your lands, and my house is your house, and all your wish, write, and indeed I will perform your wish.",
+			"excerptFrom": "ed-pfeiffer"
+		}
+	],
+	"17.16.40": [
+		{
+			"text": "herodotus",
+			"where": "4.134–135",
+			"tie": "shared",
+			"excerpt": "… as soon as night comes on, we kindle the camp-fires as we are wont to do at other times also, and deceive with a false tale those of our men who are weakest to endure hardships, and tie up all the asses and get us away",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"17.17.2": [
+		{
+			"text": "works-days",
+			"where": "lines 240–241",
+			"tie": "similar",
+			"excerpt": "Often even a whole city suffers for a bad man who sins and devises presumptuous deeds",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"17.17.4": [
+		{
+			"text": "herodotus",
+			"where": "1.5",
+			"tie": "shared",
+			"excerpt": "… those which in old times were great have for the most part become small, while those that were in my own time great used in former times to be small: so then, since I know that human prosperity never continues steadfast",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"17.17.5": [
+		{
+			"text": "herodotus",
+			"where": "1.207",
+			"tie": "similar",
+			"excerpt": "… for the affairs of men there is a revolving wheel, and that this in its revolution suffers not the same persons always to have good fortune.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"17.17.7": [
+		{
+			"text": "works-days",
+			"where": "lines 5–8",
+			"tie": "shared",
+			"excerpt": "For easily he makes strong, and easily he brings the strong man low; easily he humbles the proud and raises the obscure, and easily he straightens the crooked and blasts the proud",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"17.17.15": [
+		{
+			"text": "herodotus",
+			"where": "7.35",
+			"tie": "shared",
+			"excerpt": "… bade them scourge the Hellespont with three hundred strokes of the lash and let down into the sea a pair of fetters.",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"17.17.16": [
+		{
+			"text": "herodotus",
+			"where": "4.205",
+			"tie": "shared",
+			"excerpt": "… she died an evil death, having become suddenly full of worms while yet alive: for, as it seems, too severe punishments inflicted by men prove displeasing to the gods.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
 	"17.18.1": [
 		{
 			"text": "herodotus",
@@ -7621,6 +8952,36 @@
 			"text": "cyrus-cylinder",
 			"where": "lines 28–36",
 			"tie": "shared",
+			"excerpt": "The people of Babylon blessed my kingship, and I settled all the lands in peaceful abodes.",
+			"excerptBy": "M. Cogan, adapted",
+			"excerptFrom": "livius-cyrus"
+		}
+	],
+	"17.18.12": [
+		{
+			"text": "cyrus-cylinder",
+			"where": "lines 28–36",
+			"tie": "shared",
+			"excerpt": "The people of Babylon blessed my kingship, and I settled all the lands in peaceful abodes.",
+			"excerptBy": "M. Cogan, adapted",
+			"excerptFrom": "livius-cyrus"
+		}
+	],
+	"17.18.13": [
+		{
+			"text": "cyrus-cylinder",
+			"where": "lines 30–34",
+			"tie": "shared",
+			"excerpt": "I returned the images of the gods, who had resided there, to their places and I let them dwell in eternal abodes.",
+			"excerptBy": "M. Cogan, adapted",
+			"excerptFrom": "livius-cyrus"
+		}
+	],
+	"17.18.20": [
+		{
+			"text": "cyrus-cylinder",
+			"where": "lines 28–36",
+			"tie": "similar",
 			"excerpt": "The people of Babylon blessed my kingship, and I settled all the lands in peaceful abodes.",
 			"excerptBy": "M. Cogan, adapted",
 			"excerptFrom": "livius-cyrus"
@@ -8024,6 +9385,60 @@
 			"excerptFrom": "ed-ptahhotep"
 		}
 	],
+	"19.1.2.4": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 7",
+			"tie": "shared",
+			"excerpt": "If thou look at him that is before thee (thine host), pierce him not with many glances. It is abhorred of the soul to stare at him.",
+			"excerptFrom": "ed-ptahhotep"
+		},
+		{
+			"text": "amenemope",
+			"where": "23.13",
+			"tie": "shared",
+			"excerpt": "Do not eat bread in the presence of the governor",
+			"excerptFrom": "ib-amenemope"
+		}
+	],
+	"19.1.2.8": [
+		{
+			"text": "theognis",
+			"where": "section 499",
+			"tie": "shared",
+			"excerpt": "Cunning men know gold and silver in the fire",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.1.2.9": [
+		{
+			"text": "theognis",
+			"where": "section 211",
+			"tie": "shared",
+			"excerpt": "Surely to drink much wine is an ill",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.1.2.11": [
+		{
+			"text": "odyssey",
+			"where": "4.15–19",
+			"tie": "shared",
+			"excerpt": "A sacred bard sang sweetly to his harp, While, in the midst, two dancers smote the ground With measur'd steps responsive to his song.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"19.1.2.12": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 7",
+			"tie": "shared",
+			"excerpt": "Speak not till he address thee; one knoweth not what may be evil in his opinion.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
 	"19.1.4": [
 		{
 			"text": "shuruppak",
@@ -8195,6 +9610,127 @@
 			"excerptFrom": "ed-ptahhotep"
 		}
 	],
+	"19.1.35": [
+		{
+			"text": "ani",
+			"where": "on the mother",
+			"tie": "shared",
+			"excerpt": "I gave thee thy mother who bore thee, and in bearing thee she took upon herself a great burden, which she bore without help from me. When after some months thou wast born, she placed herself under a yoke, for three years she suckle",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.1.38": [
+		{
+			"text": "works-days",
+			"where": "line 370",
+			"tie": "similar",
+			"excerpt": "Let the wage promised to a friend be fixed",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.1.40": [
+		{
+			"text": "book-dead",
+			"where": "chapter 125",
+			"tie": "shared",
+			"excerpt": "I have given bread to the hungry, water to the thirsty, raiment to the naked, and a boat to him that needed one.",
+			"excerptFrom": "ed-budge-dead"
+		},
+		{
+			"text": "counsels-wisdom",
+			"where": "on giving",
+			"tie": "shared",
+			"excerpt": "Give food to eat, beer to drink, grant what is requested.",
+			"excerptFrom": "fordham-precepts"
+		}
+	],
+	"19.1.41": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 1",
+			"tie": "shared",
+			"excerpt": "Be not proud because thou art learned; but discourse with the ignorant man, as with the sage.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.1.42": [
+		{
+			"text": "ankhsheshonq",
+			"where": "6.6",
+			"tie": "shared",
+			"excerpt": "Care for your parents, so you may live successfully.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.1.43": [
+		{
+			"text": "plato",
+			"where": "Laws 931",
+			"tie": "shared",
+			"excerpt": "… the curses of parents are, as they ought to be, mighty against their children as no others are.",
+			"excerptFrom": "ed-laws"
+		}
+	],
+	"19.1.44": [
+		{
+			"text": "works-days",
+			"where": "lines 185–188",
+			"tie": "shared",
+			"excerpt": "Men will dishonour their parents as they grow quickly old, and will carp at them, chiding them with bitter words, hard-hearted they, not knowing the fear of the gods. They will not repay their aged parents the cost their nurture",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.1.46": [
+		{
+			"text": "ani",
+			"where": "on the mother",
+			"tie": "shared",
+			"excerpt": "I gave thee thy mother who bore thee, and in bearing thee she took upon herself a great burden, which she bore without help from me. When after some months thou wast born, she placed herself under a yoke, for three years she suckle",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.1.47": [
+		{
+			"text": "ankhsheshonq",
+			"where": "21.20",
+			"tie": "shared",
+			"excerpt": "A stone statue is preferable to a foolish son.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.1.50": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 12",
+			"tie": "shared",
+			"excerpt": "If he be heedless and trespass thy rules of conduct, and is violent; if every speech that cometh from his mouth be a vile word; then beat thou him, that his talk may be fitting.",
+			"excerptFrom": "ed-ptahhotep"
+		},
+		{
+			"text": "ankhsheshonq",
+			"where": "7.2",
+			"tie": "shared",
+			"excerpt": "Discipline your son yourself. Do not leave that discipline to your servant.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		},
+		{
+			"text": "ahiqar",
+			"where": "sayings",
+			"tie": "shared",
+			"excerpt": "Spare not your son from the rod; otherwise, can you save him [from wickedness]?",
+			"excerptBy": "J. M. Lindenberger",
+			"excerptFrom": "posen-ahiqar"
+		}
+	],
+	"19.1.51": [
+		{
+			"text": "plato",
+			"where": "Symposium 207",
+			"tie": "shared",
+			"excerpt": "… generation always leaves behind a new existence in the place of the old.",
+			"excerptFrom": "ed-symposium"
+		}
+	],
 	"19.2.3": [
 		{
 			"text": "ptahhotep",
@@ -8343,6 +9879,49 @@
 			"tie": "shared",
 			"excerpt": "… work, high-born Perses, that Hunger may hate you, and venerable Demeter richly crowned may love you and fill your barn with food",
 			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.4.1": [
+		{
+			"text": "trades",
+			"where": "opening",
+			"tie": "shared",
+			"excerpt": "I have compared the people who are artisans and handicraftsmen [with the scribe], and indeed I am convinced that there is nothing superior to letters.",
+			"excerptFrom": "ed-budge"
+		},
+		{
+			"text": "trades",
+			"where": "the farmer",
+			"tie": "shared",
+			"excerpt": "The farmer weareth always the same clothes. His voice is like the croak of a bird, his skin is cracked by the wind; if he is healthy his health is that of the beasts.",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.4.2": [
+		{
+			"text": "trades",
+			"where": "the mason",
+			"tie": "shared",
+			"excerpt": "The stone mason–at the end of the day his arms are powerless; he sitteth huddled up together until the morning, and his knees and back are broken.",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.4.3": [
+		{
+			"text": "trades",
+			"where": "the smith",
+			"tie": "shared",
+			"excerpt": "I have watched the blacksmith at the door of his furnace. His hands are like crocodiles' hide",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.4.6": [
+		{
+			"text": "trades",
+			"where": "on learning",
+			"tie": "shared",
+			"excerpt": "… the man who devoteth himself thereto from his youth is honoured, and he is despatched on missions.",
+			"excerptFrom": "ed-budge"
 		}
 	],
 	"19.5.3": [
@@ -8504,6 +10083,137 @@
 			"tie": "shared",
 			"excerpt": "… if any mischief happen in the place, neighbours come ungirt, but kinsmen stay to gird themselves",
 			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.5.30": [
+		{
+			"text": "theognis",
+			"where": "section 115",
+			"tie": "shared",
+			"excerpt": "Many, for sure, are cup-and-trencher friends, but few a man’s comrades in a grave matter.",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.5.31": [
+		{
+			"text": "theognis",
+			"where": "section 77",
+			"tie": "shared",
+			"excerpt": "In a sore dissension, Cyrnus, a trusty man is to be reckoned against gold and silver.",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.5.32": [
+		{
+			"text": "theognis",
+			"where": "section 77",
+			"tie": "shared",
+			"excerpt": "In a sore dissension, Cyrnus, a trusty man is to be reckoned against gold and silver.",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.5.37": [
+		{
+			"text": "theognis",
+			"where": "section 105",
+			"tie": "shared",
+			"excerpt": "the mind of the bad is insatiable",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.5.38": [
+		{
+			"text": "aristotle",
+			"where": "Nicomachean Ethics 8.1–3",
+			"tie": "shared",
+			"excerpt": "And in poverty and in other misfortunes men think friends are the only refuge. … men cannot know each other till they have ‘eaten salt together’",
+			"excerptBy": "W. D. Ross",
+			"excerptFrom": "mit-ethics8"
+		}
+	],
+	"19.5.41": [
+		{
+			"text": "theognis",
+			"where": "section 87",
+			"tie": "shared",
+			"excerpt": "Whosoever is in two minds with one tongue, he, Cyrnus, is a dangerous comrade",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.5.43": [
+		{
+			"text": "aristotle",
+			"where": "Nicomachean Ethics 8.1–3",
+			"tie": "similar",
+			"excerpt": "And in poverty and in other misfortunes men think friends are the only refuge. … men cannot know each other till they have ‘eaten salt together’",
+			"excerptBy": "W. D. Ross",
+			"excerptFrom": "mit-ethics8"
+		}
+	],
+	"19.5.45": [
+		{
+			"text": "plato",
+			"where": "Protagoras 319",
+			"tie": "shared",
+			"excerpt": "… when we are met together in the assembly, and the matter in hand relates to building, the builders are summoned as advisers; when the question is one of ship-building, then the ship-wrights",
+			"excerptFrom": "ed-protagoras"
+		}
+	],
+	"19.6.1": [
+		{
+			"text": "plato",
+			"where": "Republic 441",
+			"tie": "shared",
+			"excerpt": "… ought not the rational principle, which is wise, and has the care of the whole soul, to rule, and the passionate or spirited principle to be the subject and ally?",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"19.6.2": [
+		{
+			"text": "plato",
+			"where": "Republic 427",
+			"tie": "shared",
+			"excerpt": "… being perfect, is therefore wise and valiant and temperate and just.",
+			"excerptFrom": "ed-republic"
+		}
+	],
+	"19.6.3": [
+		{
+			"text": "plato",
+			"where": "Timaeus 69",
+			"tie": "shared",
+			"excerpt": "… first of all, pleasure, the greatest incitement to evil; then, pain, which deters from good",
+			"excerptFrom": "ed-timaeus"
+		}
+	],
+	"19.6.8": [
+		{
+			"text": "plato",
+			"where": "Republic 441",
+			"tie": "shared",
+			"excerpt": "… ought not the rational principle, which is wise, and has the care of the whole soul, to rule, and the passionate or spirited principle to be the subject and ally?",
+			"excerptFrom": "ed-republic"
+		},
+		{
+			"text": "plato",
+			"where": "Timaeus 69",
+			"tie": "shared",
+			"excerpt": "… placing the neck between them to be the isthmus and boundary, which they constructed between the head and breast, to keep them apart.",
+			"excerptFrom": "ed-timaeus"
+		}
+	],
+	"19.6.10": [
+		{
+			"text": "plato",
+			"where": "Republic 439",
+			"tie": "shared",
+			"excerpt": "… if you suppose something which pulls a thirsty soul away from drink, that must be different from the thirsty principle which draws him like a beast to drink",
+			"excerptFrom": "ed-republic"
 		}
 	],
 	"19.7.7": [
@@ -8810,6 +10520,113 @@
 			"excerptFrom": "fordham-precepts"
 		}
 	],
+	"19.8.1.68": [
+		{
+			"text": "works-days",
+			"where": "lines 317–319",
+			"tie": "shared",
+			"excerpt": "An evil shame is the needy man's companion, shame which both greatly harms and prospers men: shame is with poverty, but confidence with wealth.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.1.72": [
+		{
+			"text": "theognis",
+			"where": "section 87",
+			"tie": "shared",
+			"excerpt": "Whosoever is in two minds with one tongue, he, Cyrnus, is a dangerous comrade",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.8.1.75": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 23",
+			"tie": "shared",
+			"excerpt": "Repeat not extravagant speech, neither listen thereto; for it is the utterance of a body heated by wrath. When such speech is repeated to thee, hearken not thereto, look to the ground.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.8.1.76": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 23",
+			"tie": "shared",
+			"excerpt": "Repeat not extravagant speech, neither listen thereto; for it is the utterance of a body heated by wrath. When such speech is repeated to thee, hearken not thereto, look to the ground.",
+			"excerptFrom": "ed-ptahhotep"
+		},
+		{
+			"text": "theognis",
+			"where": "section 421",
+			"tie": "shared",
+			"excerpt": "the doors of many a man’s lips do not meet",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.8.1.81": [
+		{
+			"text": "ankhsheshonq",
+			"where": "23.4",
+			"tie": "shared",
+			"excerpt": "Keeping quiet hides stupidity.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.1.82": [
+		{
+			"text": "ankhsheshonq",
+			"where": "10.7",
+			"tie": "shared",
+			"excerpt": "In a great man’s house, a stumble with your feet is allowable. A stumble with your tongue is not.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.1.85": [
+		{
+			"text": "ani",
+			"where": "on the tongue",
+			"tie": "shared",
+			"excerpt": "The ruin of a man resteth on his tongue; take heed that thou harmest not thyself.",
+			"excerptFrom": "ed-budge"
+		},
+		{
+			"text": "works-days",
+			"where": "lines 719–720",
+			"tie": "shared",
+			"excerpt": "The best treasure a man can have is a sparing tongue",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.1.90": [
+		{
+			"text": "theognis",
+			"where": "section 421",
+			"tie": "shared",
+			"excerpt": "the doors of many a man’s lips do not meet",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		},
+		{
+			"text": "ahiqar",
+			"where": "sayings",
+			"tie": "shared",
+			"excerpt": "For a word is a bird, and he who releases it is a fool.",
+			"excerptBy": "J. M. Lindenberger",
+			"excerptFrom": "posen-ahiqar"
+		}
+	],
+	"19.8.1.91": [
+		{
+			"text": "theognis",
+			"where": "section 87",
+			"tie": "shared",
+			"excerpt": "Whosoever is in two minds with one tongue, he, Cyrnus, is a dangerous comrade",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
 	"19.8.2.6": [
 		{
 			"text": "iliad",
@@ -9048,6 +10865,77 @@
 			"where": "maxim 6",
 			"tie": "shared",
 			"excerpt": "It is another that attaineth by giving unto him that hath not; not he that causeth men dread.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.8.2.70": [
+		{
+			"text": "iliad",
+			"where": "24.527–533",
+			"tie": "shared",
+			"excerpt": "… on the floor of Jove's palace there stand two urns, the one filled with evil gifts, and the other with good ones. He for whom Jove the lord of thunder mixes the gifts he sends, will meet now with good and now with evil fortune",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"19.8.2.74": [
+		{
+			"text": "herodotus",
+			"where": "1.32",
+			"tie": "shared",
+			"excerpt": "… before he comes to his end it is well to hold back and not to call him yet happy but only fortunate.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"19.8.2.75": [
+		{
+			"text": "theognis",
+			"where": "section 19",
+			"tie": "shared",
+			"excerpt": "Of good men shalt thou learn good, but if thou mingle with the bad, thou shalt e’en lose the wit thou hast already.",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.8.2.80": [
+		{
+			"text": "iliad",
+			"where": "22.262–264",
+			"tie": "shared",
+			"excerpt": "There can be no covenants between men and lions, wolves and lambs can never be of one mind, but hate each other out and out all through.",
+			"excerptFrom": "ed-iliad"
+		},
+		{
+			"text": "odyssey",
+			"where": "17.217–218",
+			"tie": "shared",
+			"excerpt": "The villain leads the vile– Thus evermore the Gods join like to like.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"19.8.2.82": [
+		{
+			"text": "ankhsheshonq",
+			"where": "11.13",
+			"tie": "shared",
+			"excerpt": "A man’s face reveals his character.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.2.84": [
+		{
+			"text": "ankhsheshonq",
+			"where": "12.18",
+			"tie": "similar",
+			"excerpt": "Do not be miserly. Possessions cannot guarantee safety.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.2.89": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 35",
+			"tie": "shared",
+			"excerpt": "It is more important than the dignities of a man; and the wealth of one passeth to another. The good repute of a man's son is a glory unto him; and a good character is for remembrance.",
 			"excerptFrom": "ed-ptahhotep"
 		}
 	],
@@ -9292,6 +11180,31 @@
 			"tie": "shared",
 			"excerpt": "He does mischief to himself who does mischief to another, and evil planned harms the plotter most.",
 			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.3.97": [
+		{
+			"text": "odyssey",
+			"where": "17.217–218",
+			"tie": "shared",
+			"excerpt": "The villain leads the vile– Thus evermore the Gods join like to like.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"19.8.3.98": [
+		{
+			"text": "works-days",
+			"where": "lines 265–266",
+			"tie": "shared",
+			"excerpt": "He does mischief to himself who does mischief to another, and evil planned harms the plotter most.",
+			"excerptFrom": "ed-hesiod"
+		},
+		{
+			"text": "ankhsheshonq",
+			"where": "22.5",
+			"tie": "shared",
+			"excerpt": "Disturb a stone, and it drops on your foot.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
 		}
 	],
 	"19.8.7": [
@@ -9585,6 +11498,191 @@
 			"excerptFrom": "ed-hesiod"
 		}
 	],
+	"19.8.132": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 25",
+			"tie": "shared",
+			"excerpt": "Exalt not thine heart, that it be not brought low.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.8.141": [
+		{
+			"text": "works-days",
+			"where": "lines 299–301",
+			"tie": "shared",
+			"excerpt": "… work, high-born Perses, that Hunger may hate you, and venerable Demeter richly crowned may love you and fill your barn with food",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.143": [
+		{
+			"text": "ankhsheshonq",
+			"where": "14.19",
+			"tie": "shared",
+			"excerpt": "Keep your servant supplied with food and clothes.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.144": [
+		{
+			"text": "herodotus",
+			"where": "1.33",
+			"tie": "similar",
+			"excerpt": "… bade men look to the end of every matter",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"19.8.145": [
+		{
+			"text": "works-days",
+			"where": "lines 210–211",
+			"tie": "shared",
+			"excerpt": "He is a fool who tries to withstand the stronger, for he does not get the mastery and suffers pain besides his shame.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.151": [
+		{
+			"text": "ankhsheshonq",
+			"where": "13.17",
+			"tie": "similar",
+			"excerpt": "Do not confide in your wife or your servant.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		},
+		{
+			"text": "theognis",
+			"where": "section 421",
+			"tie": "shared",
+			"excerpt": "the doors of many a man’s lips do not meet",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"19.8.158": [
+		{
+			"text": "herodotus",
+			"where": "1.207",
+			"tie": "similar",
+			"excerpt": "… for the affairs of men there is a revolving wheel, and that this in its revolution suffers not the same persons always to have good fortune.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"19.8.159": [
+		{
+			"text": "ptahhotep",
+			"where": "maxim 17",
+			"tie": "shared",
+			"excerpt": "… be gracious when thou hearkenest unto the speech of a suppliant. Let him not hesitate to deliver himself of that which he hath thought to tell thee",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.8.162": [
+		{
+			"text": "herodotus",
+			"where": "1.207",
+			"tie": "similar",
+			"excerpt": "… for the affairs of men there is a revolving wheel, and that this in its revolution suffers not the same persons always to have good fortune.",
+			"excerptFrom": "ed-herodotus"
+		}
+	],
+	"19.8.164": [
+		{
+			"text": "ankhsheshonq",
+			"where": "16.12",
+			"tie": "shared",
+			"excerpt": "Do not borrow at interest to pay for a life of luxury.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.165": [
+		{
+			"text": "works-days",
+			"where": "lines 361–362",
+			"tie": "similar",
+			"excerpt": "… if you add only a little to a little and do this often, soon that little will become great.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.171": [
+		{
+			"text": "works-days",
+			"where": "lines 220–221",
+			"tie": "similar",
+			"excerpt": "There is a noise when Justice is being dragged in the way where those who devour bribes and give sentence with crooked judgements, take her.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.175": [
+		{
+			"text": "ankhsheshonq",
+			"where": "10.6",
+			"tie": "similar",
+			"excerpt": "When offered instruction, the fool says, ‘What they are doing is an insult to me.’",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.179": [
+		{
+			"text": "works-days",
+			"where": "lines 299–301",
+			"tie": "shared",
+			"excerpt": "… work, high-born Perses, that Hunger may hate you, and venerable Demeter richly crowned may love you and fill your barn with food",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.8.180": [
+		{
+			"text": "ankhsheshonq",
+			"where": "7.4",
+			"tie": "shared",
+			"excerpt": "Do not try to teach a fool and earn his hatred.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.185": [
+		{
+			"text": "ankhsheshonq",
+			"where": "7.18",
+			"tie": "shared",
+			"excerpt": "A servant who receives no beating has a heart full of curses.",
+			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.8.192": [
+		{
+			"text": "iliad",
+			"where": "11.514–515",
+			"tie": "shared",
+			"excerpt": "A physician is worth more than several other men put together, for he can cut out arrows and spread healing herbs.",
+			"excerptFrom": "ed-iliad"
+		},
+		{
+			"text": "odyssey",
+			"where": "4.227–232",
+			"tie": "shared",
+			"excerpt": "Ægypt teems with drugs, yielding no few Which, mingled with the drink, are good, and many Of baneful juice, and enemies to life. There ev'ry man in skill medicinal Excels",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"19.8.197": [
+		{
+			"text": "ur-nammu",
+			"where": "prologue",
+			"tie": "shared",
+			"excerpt": "He fashioned the bronze sila-measure, standardized the one-mina weight",
+			"excerptBy": "S. N. Kramer",
+			"excerptFrom": "wp-ur-nammu"
+		},
+		{
+			"text": "book-dead",
+			"where": "spell 125",
+			"tie": "shared",
+			"excerpt": "I have not added to the weights of the scales. I have not falsified the pointer of the scales.",
+			"excerptFrom": "ed-budge"
+		}
+	],
 	"19.9.2": [
 		{
 			"text": "works-days",
@@ -9645,6 +11743,49 @@
 			"tie": "shared",
 			"excerpt": "Do not let a flaunting woman coax and cozen and deceive you: she is after your barn.",
 			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.9.12": [
+		{
+			"text": "ani",
+			"where": "on the woman of the street",
+			"tie": "shared",
+			"excerpt": "Beware of the woman in the street who is not known in her native town. Follow her not, nor any woman who is like her.",
+			"excerptFrom": "ed-budge"
+		}
+	],
+	"19.9.13": [
+		{
+			"text": "ani",
+			"where": "on the woman of the street",
+			"tie": "shared",
+			"excerpt": "Beware of the woman in the street who is not known in her native town. Follow her not, nor any woman who is like her.",
+			"excerptFrom": "ed-budge"
+		},
+		{
+			"text": "ptahhotep",
+			"where": "maxim 18",
+			"tie": "shared",
+			"excerpt": "Even death is reached thereby; it is a wretched thing.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"19.9.15": [
+		{
+			"text": "works-days",
+			"where": "lines 267–268",
+			"tie": "shared",
+			"excerpt": "The eye of Zeus, seeing all and understanding all, beholds these things too",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.9.16": [
+		{
+			"text": "hammurabi",
+			"where": "law 129",
+			"tie": "shared",
+			"excerpt": "If the wife of a man has been caught in lying with another male, one shall bind them and throw them into the waters.",
+			"excerptFrom": "ed-hammurabi"
 		}
 	],
 	"19.10.3": [
@@ -9736,6 +11877,42 @@
 			"excerptFrom": "ed-ptahhotep"
 		}
 	],
+	"19.10.15": [
+		{
+			"text": "works-days",
+			"where": "lines 702–705",
+			"tie": "shared",
+			"excerpt": "For a man wins nothing better than a good wife, and, again, nothing worse than a bad one, a greedy soul who roasts her man without fire, strong though he may be, and brings him to a raw old age.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.10.18": [
+		{
+			"text": "works-days",
+			"where": "lines 702–705",
+			"tie": "shared",
+			"excerpt": "For a man wins nothing better than a good wife, and, again, nothing worse than a bad one, a greedy soul who roasts her man without fire, strong though he may be, and brings him to a raw old age.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.10.21": [
+		{
+			"text": "works-days",
+			"where": "lines 702–705",
+			"tie": "shared",
+			"excerpt": "For a man wins nothing better than a good wife, and, again, nothing worse than a bad one, a greedy soul who roasts her man without fire, strong though he may be, and brings him to a raw old age.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"19.10.23": [
+		{
+			"text": "works-days",
+			"where": "lines 702–705",
+			"tie": "shared",
+			"excerpt": "For a man wins nothing better than a good wife, and, again, nothing worse than a bad one, a greedy soul who roasts her man without fire, strong though he may be, and brings him to a raw old age.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
 	"19.12.2": [
 		{
 			"text": "prayer-any-god",
@@ -9753,6 +11930,90 @@
 			"tie": "shared",
 			"excerpt": "Perform a kindness and cast it into the river. You will find it when the water dries.",
 			"excerptFrom": "ib-the-instruction-of-ankhsheshonq"
+		}
+	],
+	"19.13.3": [
+		{
+			"text": "odyssey",
+			"where": "4.561–565",
+			"tie": "similar",
+			"excerpt": "… far hence the Gods Will send thee to Elysium, and the earth's Extremest bounds; (there Rhadamanthus dwells, The golden-hair'd, and there the human kind Enjoy the easiest life",
+			"excerptFrom": "ed-odyssey"
+		},
+		{
+			"text": "iliad",
+			"where": "20.232–235",
+			"tie": "similar",
+			"excerpt": "Ganymede who was comeliest of mortal men; wherefore the gods carried him off to be Jove's cupbearer, for his beauty's sake, that he might dwell among the immortals.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"19.13.4": [
+		{
+			"text": "gilgamesh-xi",
+			"where": "Tablet XI, 23–26",
+			"tie": "shared",
+			"excerpt": "O man of Shurippak, son of Ubara-Tutu. Throw down the house, build a ship, Forsake wealth, seek after life, Abandon possessions, save thy life",
+			"excerptFrom": "ed-deluge"
+		}
+	],
+	"19.13.11": [
+		{
+			"text": "iliad",
+			"where": "2.412–418",
+			"tie": "shared",
+			"excerpt": "… grant that the sun may not go down, nor the night fall, till the palace of Priam is laid low, and its gates are consumed with fire.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"19.13.14": [
+		{
+			"text": "odyssey",
+			"where": "11.90–91",
+			"tie": "similar",
+			"excerpt": "Then came the spirit of the Theban seer Himself, his golden sceptre in his hand, Who knew me, and, enquiring, thus began",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
+	"19.13.15": [
+		{
+			"text": "sinuhe",
+			"where": "the duel",
+			"tie": "shared",
+			"excerpt": "My arrow fastened in his neck, he cried out, and fell on his face: I drove his lance into him, and raised my shout of victory on his back.",
+			"excerptFrom": "ed-petrie-1"
+		}
+	],
+	"19.13.20": [
+		{
+			"text": "famine-stela",
+			"where": "opening",
+			"tie": "similar",
+			"excerpt": "I am in misery on my throne. My heart is very sore because of the calamity which hath happened, for the Nile hath not come forth for seven years. There is no grain, there are no vegetables, there is no food",
+			"excerptFrom": "ed-legends"
+		},
+		{
+			"text": "aqhat",
+			"where": "KTU 1.19 I",
+			"tie": "shared",
+			"excerpt": "Neither dew nor shower, no surging of twin deeps, no sweetness of Baal's thunder!",
+			"excerptFrom": "ib-aqhat"
+		}
+	],
+	"19.13.25": [
+		{
+			"text": "siloam",
+			"where": "lines 4–5",
+			"tie": "shared",
+			"excerpt": "and the water flowed from the spring toward the reservoir for 1,200 cubits",
+			"excerptFrom": "livius-siloam"
+		},
+		{
+			"text": "sennacherib",
+			"where": "the waterworks of Nineveh",
+			"tie": "similar",
+			"excerpt": "I cut with iron picks a canal straight through mountain and valley, from the border of the city Kisiru to the plain of Nineveh.",
+			"excerptFrom": "oracc-corpus"
 		}
 	],
 	"20.1.1.3": [
@@ -9969,6 +12230,15 @@
 			"excerptFrom": "ib-dialogue-between-a-man-and-his-god"
 		}
 	],
+	"20.1.46": [
+		{
+			"text": "antigone",
+			"where": "entire play",
+			"tie": "similar",
+			"excerpt": "My brother, and, though thou deny him, thine No man shall say that I betrayed a brother.",
+			"excerptFrom": "ed-sophocles"
+		}
+	],
 	"20.2.1.1": [
 		{
 			"text": "prayer-any-god",
@@ -10035,6 +12305,24 @@
 			"tie": "shared",
 			"excerpt": "at the city’s gate I will declare them, ones forgotten and ones visible.",
 			"excerptFrom": "ib-man-and-his-god"
+		}
+	],
+	"20.2.1.23": [
+		{
+			"text": "plato",
+			"where": "Laws 716e",
+			"tie": "similar",
+			"excerpt": "… neither a good man nor God can without impropriety receive gifts. Wherefore the unholy do only waste their much service upon the Gods, but when offered by any holy man, such service is most acceptable to them.",
+			"excerptFrom": "ed-laws"
+		}
+	],
+	"20.2.1.24": [
+		{
+			"text": "enuma-elish",
+			"where": "Tablet IV, 139–140",
+			"tie": "shared",
+			"excerpt": "He pulled the bolt, he posted a guard, He ordered them not to let her water escape.",
+			"excerptFrom": "ed-enuma"
 		}
 	],
 	"20.2.2": [
@@ -10459,6 +12747,24 @@
 			"excerptFrom": "ib-the-poem-of-the-righteous-sufferer"
 		}
 	],
+	"20.2.120": [
+		{
+			"text": "herodotus",
+			"where": "9.24",
+			"tie": "shared",
+			"excerpt": "… the whole army and also Mardonios made great mourning for Masistios, cutting off their own hair and that of their horses and baggage-animals",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
+	"20.2.121": [
+		{
+			"text": "herodotus",
+			"where": "7.136",
+			"tie": "shared",
+			"excerpt": "… commanded them and endeavoured to compel them by force to do obeisance to the king by falling down before him, they said that they would not do any such deed, though they should be pushed down by them head foremost; for it was not their custom to do obeisance to a man",
+			"excerptFrom": "ed-herodotus-2"
+		}
+	],
 	"20.3.1.5": [
 		{
 			"text": "ludlul",
@@ -10500,6 +12806,54 @@
 			"where": "the refrain",
 			"tie": "shared",
 			"excerpt": "Follow your desire as long as you live.",
+			"excerptFrom": "ib-papyrus-harris-500"
+		}
+	],
+	"20.3.4": [
+		{
+			"text": "siduri",
+			"where": "Old Babylonian tablet, column iii",
+			"tie": "shared",
+			"excerpt": "Thou, O Gilgamesh, let thy belly be filled! Day and night be merry, Daily celebrate a feast, Day and night dance and make merry! Clean be thy clothes, Thy head be washed, bathe in water! Look joyfully on the child that grasps thy hand",
+			"excerptFrom": "ed-mackenzie"
+		},
+		{
+			"text": "harper-song",
+			"where": "the refrain",
+			"tie": "shared",
+			"excerpt": "Put myrrh on your head, dress in fine linen, and anoint yourself with the god’s finest perfumes.",
+			"excerptFrom": "ib-papyrus-harris-500"
+		},
+		{
+			"text": "ptahhotep",
+			"where": "maxim 11",
+			"tie": "shared",
+			"excerpt": "Follow thine heart during thy lifetime; do not more than is commanded thee. Diminish not the time of following the heart; it is abhorred of the soul, that its time [of ease] be taken away.",
+			"excerptFrom": "ed-ptahhotep"
+		}
+	],
+	"20.3.5": [
+		{
+			"text": "iliad",
+			"where": "6.146–149",
+			"tie": "shared",
+			"excerpt": "Men come and go as leaves year by year upon the trees. Those of autumn the wind sheds upon the ground, but when spring returns the forest buds forth with fresh vines. Even so is it with the generations of mankind, the new spring up as the old are passing away.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"20.3.8": [
+		{
+			"text": "siduri",
+			"where": "Old Babylonian tablet, column iii",
+			"tie": "shared",
+			"excerpt": "Thou, O Gilgamesh, let thy belly be filled! Day and night be merry, Daily celebrate a feast, Day and night dance and make merry! Clean be thy clothes, Thy head be washed, bathe in water! Look joyfully on the child that grasps thy hand",
+			"excerptFrom": "ed-mackenzie"
+		},
+		{
+			"text": "harper-song",
+			"where": "the refrain",
+			"tie": "shared",
+			"excerpt": "Put myrrh on your head, dress in fine linen, and anoint yourself with the god’s finest perfumes.",
 			"excerptFrom": "ib-papyrus-harris-500"
 		}
 	],
@@ -10546,6 +12900,42 @@
 			"where": "lines 267–269",
 			"tie": "similar",
 			"excerpt": "The eye of Zeus, seeing all and understanding all",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"20.4.16": [
+		{
+			"text": "iliad",
+			"where": "5.733–744",
+			"tie": "similar",
+			"excerpt": "… donned the shirt of Jove, arming herself for battle. She threw her tasselled aegis about her shoulders, wreathed round with Rout as with a fringe, and on it were Strife, and Strength, and Panic whose blood runs cold; moreover there was the head of the dread monster Gorgon, grim and awful to behold, portent of aegis-bearing Jove.",
+			"excerptFrom": "ed-iliad"
+		}
+	],
+	"20.4.18": [
+		{
+			"text": "works-days",
+			"where": "189–192",
+			"tie": "similar",
+			"excerpt": "… might shall be their right: and one man will sack another's city. There will be no favour for the man who keeps his oath or for the just or for the good; but rather men will praise the evil-doer and his violent dealing.",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"20.4.20": [
+		{
+			"text": "works-days",
+			"where": "lines 267–268",
+			"tie": "shared",
+			"excerpt": "The eye of Zeus, seeing all and understanding all, beholds these things too",
+			"excerptFrom": "ed-hesiod"
+		}
+	],
+	"20.4.24": [
+		{
+			"text": "works-days",
+			"where": "lines 287–290",
+			"tie": "shared",
+			"excerpt": "… the road to her is smooth, and she lives very near us. But between us and Goodness the gods have placed the sweat of our brows: long and steep is the path that leads to her",
 			"excerptFrom": "ed-hesiod"
 		}
 	],
@@ -10779,6 +13169,25 @@
 			"excerptFrom": "ed-budge"
 		}
 	],
+	"20.7.28": [
+		{
+			"text": "theognis",
+			"where": "section 415",
+			"tie": "similar",
+			"excerpt": "even as gold is tried beside lead",
+			"excerptBy": "J. M. Edmonds",
+			"excerptFrom": "topos-theognis"
+		}
+	],
+	"20.7.32": [
+		{
+			"text": "odyssey",
+			"where": "1.1–4",
+			"tie": "shared",
+			"excerpt": "… who far and wide A Wand'rer, after Ilium overthrown, Discover'd various cities, and the mind And manners learn'd of men, in lands remote.",
+			"excerptFrom": "ed-odyssey"
+		}
+	],
 	"20.8.4": [
 		{
 			"text": "sennacherib",
@@ -10940,6 +13349,15 @@
 			"excerpt": "I will carry you on my hip like a nurse",
 			"excerptBy": "S. Parpola",
 			"excerptFrom": "tianmu-saa9"
+		}
+	],
+	"22.4.31": [
+		{
+			"text": "tiglath-pileser",
+			"where": "tribute of the Arabs",
+			"tie": "similar",
+			"excerpt": "As one, they brought before me gold, silver, camels, she-camels, and all types of aromatics as their payment and they kissed my feet.",
+			"excerptFrom": "oracc-corpus"
 		}
 	],
 	"22.5.3": [

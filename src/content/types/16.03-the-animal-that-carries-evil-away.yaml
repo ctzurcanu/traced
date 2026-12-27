@@ -21,18 +21,18 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-scapegoat
+  - id: ayali-darshan
     backs: tie
-    says: Some scholars trace the biblical ritual back to Ebla; there the goat carries evil, not sins.
+    says: The rites of Ebla that drive evil away with a goat are set beside Leviticus 16.
 - text: pharmakos
   where: the Thargelia and times of plague
   says: A poor man or criminal is fed, then driven out.
   tie: similar
   sure: medium
   sources:
-  - id: wp-scapegoat
+  - id: powell-bremmer
     backs: tie
-    says: Describes the Greek rite beside the biblical one.
+    says: Bremmer compares the scapegoat of Leviticus with the Greek rite.
 origin: 'The rite is older than Israel in Syria. Leviticus gives it a new content: the confession of sins.'
 sources: []
 literature: []

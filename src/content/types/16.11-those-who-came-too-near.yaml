@@ -4,10 +4,12 @@ status: draft
 summary: Whoever takes a holy office or touches a holy thing without right is struck dead.
 variants:
 - text: hittite-temple
-  where: the rules for priests
+  where: section 14
   says: Whoever comes near the gods unclean or takes their food dies with his family.
   tie: shared
   sure: high
+  excerpt: both are liable to the death penalty and must die.
+  excerptFrom: intertextual-temple
   sources:
   - id: intertextual-hittite
     backs: tie

@@ -18,6 +18,10 @@ variants:
   excerpt: “My brother, what part of you hurts you?” “My ribs hurt me.” She gave birth to Ninti out of it.
   excerptBy: ETCSL
   excerptFrom: etcsl-111
+  sources:
+  - id: ib-genesis-guide
+    backs: tie
+    says: The healing of the rib resembles the making of Eve; a resemblance, not a proven debt (J. Blenkinsopp, Z. Zevit).
 - text: plato
   where: Symposium 189d–191d
   says: One human being is cut in two, and the halves long to be one again.
@@ -25,6 +29,10 @@ variants:
   sure: medium
   excerpt: … so ancient is the desire of one another which is implanted in us, reuniting our original nature, making one of two, and healing the state of man.
   excerptFrom: ed-symposium
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: L. Niesiołowski-Spanò finds the influence of Plato’s writings in Genesis 1–11.
 origin: Kramer proposed that this Sumerian pun lies behind the rib. The idea is well known but contested, because the pun works only in Sumerian.
 literature:
 - kramer

@@ -17,14 +17,16 @@ hebrew: Israel walks around Jericho once a day, seven times on the seventh day; 
 greek: The same story, shorter in places.
 variants:
 - text: kirta
-  where: KTU 1.14 iii–v
+  where: KTU 1.14 III
   says: El tells Kirta to march for days and camp in silence before Udum for seven days; the king gives up on the seventh.
   tie: shared
   sure: medium
+  excerpt: Then, at sunrise on the seventh, you will arrive at Udum the Great, even at Udum the Grand.
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-kirta
-    backs: telling
-    says: El tells him in a dream to besiege Udum and ask for the king’s daughter.
+  - id: natan-yulzary
+    backs: tie
+    says: Natan-Yulzary compares the seven silent days before Udum with Jericho, and finds the differences weigh more.
 origin: Both texts share the seven days and the seventh as the turning point, but in Ugarit there is no miracle of walls.
 sources: []
 literature: []

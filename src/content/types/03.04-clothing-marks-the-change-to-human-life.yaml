@@ -42,6 +42,10 @@ variants:
   sure: medium
   excerpt: … he found that the other animals were suitably furnished, but that man alone was naked and shoeless, and had neither bed nor arms of defence.
   excerptFrom: ed-protagoras
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: L. Niesiołowski-Spanò finds the influence of Plato’s writings in Genesis 1–11.
 origin: The sequence of woman, knowledge, “like a god” and clothing is close. Whether Genesis knew the epic is debated.
 literature:
 - bailey

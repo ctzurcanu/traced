@@ -16,9 +16,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-genesis11
+  - id: ib-genesis-guide
     backs: tie
-    says: The incantation about the languages is given as a parallel to Babel.
+    says: A Sumerian tale of one shared language stands beside Babel; what the passage means is debated (J. Klein, J. Blenkinsopp).
   excerpt: May they all address Enlil together in a single language! … shall change the speech in their mouths, as many as he had placed there
   excerptBy: ETCSL
   excerptFrom: etcsl-1823

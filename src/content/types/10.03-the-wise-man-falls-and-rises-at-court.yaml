@@ -29,9 +29,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ahiqar
+  - id: posen-ahiqar-2
     backs: telling
-    says: Nadab plots against him; the executioner spares him; in later texts he returns in triumph.
+    says: The story of the false charge, the hiding and the return to court.
 origin: The story of Ahiqar was read by Jews in Egypt in the 5th century BC. Tobit names him and makes him a relative.
 sources:
 - id: wp-ahiqar

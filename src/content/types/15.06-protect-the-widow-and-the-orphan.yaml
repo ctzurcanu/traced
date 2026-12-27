@@ -27,9 +27,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ur-nammu
-    backs: telling
-    says: Quotes this claim from the prologue.
+  - id: lockshin-widow
+    backs: tie
+    says: “I did not deliver the orphan to the rich. I did not deliver the widow to the mighty.”
   excerpt: The orphan was not delivered up to the rich man; the widow was not delivered up to the mighty man
   excerptBy: S. N. Kramer
   excerptFrom: wp-ur-nammu
@@ -38,15 +38,23 @@ variants:
   says: That the strong may not oppress the weak, and to give justice to orphan and widow.
   tie: shared
   sure: high
+  excerpt: That the great should not oppress the weak, to counsel the widow and orphan, in Babylon, the city of Anu and Bêl, I raised up its head
+  excerptFrom: ed-johns
   sources:
-  - id: wp-hammurabi
-    backs: telling
-    says: The king is “to prevent the strong from oppressing the weak”.
+  - id: lockshin-widow
+    backs: tie
+    says: The gods appointed Hammurabi to keep the strong from oppressing the weak.
 - text: kirta
-  where: tablet 3
+  where: KTU 1.16 VI
   says: A son accuses the sick king of failing the widow and the orphan.
   tie: shared
   sure: medium
+  excerpt: You used to judge the cause of the widow, to adjudicate the case of the wretched
+  excerptFrom: ib-kirta
+  sources:
+  - id: ib-houtman
+    backs: tie
+    says: 'Houtman: care for widows and orphans was the mark of a good king across the ancient Near East; Kirta is shown failing in it.'
 origin: A fixed duty of the just king across the region. The Bible lays it on everyone, and adds the foreigner.
 sources: []
 literature: []

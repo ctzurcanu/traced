@@ -5,10 +5,12 @@ ref: Joel 2:12-17
 summary: The guilty are called to turn round; if they do, the god changes his mind.
 variants:
 - text: mursili-prayers
-  where: second prayer
+  where: §§8–9
   says: The king admits the guilt and asks the gods to relent.
   tie: similar
   sure: high
+  excerpt: It is true. We did it. … Let the plague in Hatti end!
+  excerptFrom: ib-mursili
   sources:
   - id: collector-plague
     backs: telling

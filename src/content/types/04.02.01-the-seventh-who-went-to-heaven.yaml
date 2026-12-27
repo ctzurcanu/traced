@@ -27,10 +27,12 @@ variants:
   says: The seventh sage, Utuabzu, “went up to heaven”.
   tie: shared
   sure: high
+  excerpt: who ascended to heaven
+  excerptFrom: mdpi-watchers
   sources:
-  - id: wp-apkallu
+  - id: mdpi-watchers
     backs: tie
-    says: Enoch’s ascent has been proposed to be a variant of, or influenced by, that of the seventh sage Utuabzu.
+    says: Utuabzu, “who ascended to heaven”, is tied to the tradition of Enoch’s ascent.
 links:
 - from: king-list
   to: bit-meseri

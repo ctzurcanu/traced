@@ -4,11 +4,13 @@ status: draft
 summary: After the rescue the people sing what the god has done.
 variants:
 - text: kadesh
-  where: the Poem
+  where: the Poem, the king to his troops
   says: A king has his victory sung on temple walls and gives the glory to his god.
   tie: similar
   sure: medium
+  excerpt: See, Amun has given me his victory, although there is no infantry nor chariotry with me
+  excerptFrom: ib-kadesh
   sources:
-  - id: wp-kadesh
-    backs: telling
-    says: The Poem is written on the walls of five temples.
+  - id: berman-kadesh
+    backs: tie
+    says: 'Berman lists the shared steps of the Kadesh poem and Exodus 14–15: troops in fear, a plea to the god, corpses in the water, praise of the king’s strong arm.'

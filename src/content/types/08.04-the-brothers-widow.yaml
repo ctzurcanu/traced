@@ -21,9 +21,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-hittite-laws
-    backs: telling
-    says: The laws date from c. 1650–1500 BC and resemble many in the Hebrew Bible. The page does not mention this law.
+  - id: feinstein
+    backs: tie
+    says: Marriage with a dead man’s wife reached further among the Hittites than in Deuteronomy.
 origin: Hittite and Assyrian laws know similar duties, without the aim of raising a son to the dead man.
 sources: []
 literature: []

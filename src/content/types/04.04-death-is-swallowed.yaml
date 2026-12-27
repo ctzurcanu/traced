@@ -21,14 +21,16 @@ hebrew: On his mountain God swallows up death forever.
 greek: 'The other way round: “Death prevailed and swallowed them; but God took away every tear.”'
 variants:
 - text: baal-cycle
-  where: KTU 1.5 i–ii
+  where: KTU 1.5 ii
   says: 'Death (Mot): one lip to the earth, one to the heavens; Baal goes down into his mouth. Later Mot is defeated.'
   tie: shared
   sure: high
+  excerpt: With one lip grazing the ground, the other reaching the sky
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-baal
-    backs: telling
-    says: Mot eats Baal; Anat kills Mot and scatters him.
+  - id: smith-ugarit
+    backs: tie
+    says: Death swallows in the Baal Cycle; in Isaiah 25:8 Death is swallowed.
 origin: The Hebrew word for death is the name of the Ugaritic god. The prophet turns his chief trait against him.
 sources: []
 literature: []

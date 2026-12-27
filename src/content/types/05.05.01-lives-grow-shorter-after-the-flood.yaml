@@ -16,9 +16,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-king-list
-    backs: telling
-    says: The reigns before the flood are the longest.
+  - id: ib-genesis-guide
+    backs: tie
+    says: The line before the flood in Genesis runs parallel to a list of rulers before the flood; the exact source is unclear (J. Day, J. Hutzli).
   excerpt: After the flood had swept over … In Kic, Jucur became king; he ruled for 1200 years.
   excerptBy: ETCSL
   excerptFrom: etcsl-211

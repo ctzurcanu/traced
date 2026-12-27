@@ -16,6 +16,9 @@ variants:
   says: The boat is to be roofed over and made strong with pitch.
   tie: shared
   sure: high
+  excerpt: Roof it like the Apsu
+  excerptBy: S. Dalley
+  excerptFrom: gvsu-atrahasis
   sources:
   - id: livius-flood
     backs: tie
@@ -37,9 +40,9 @@ variants:
 
     Three sar of pitch I poured into the inside.'
   sources:
-  - id: wp-gilgamesh-flood
-    backs: telling
-    says: The walls are 120 cubits.
+  - id: ib-genesis-guide
+    backs: tie
+    says: The instructions for the boat closely match Genesis (D. M. Carr, J. Blenkinsopp).
 - text: berossus
   where: in Alexander Polyhistor
   says: A vessel five stadia long and two wide.

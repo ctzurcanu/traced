@@ -4,10 +4,12 @@ status: draft
 summary: Spies look at the land, and their report decides what the people will do.
 variants:
 - text: kadesh
-  where: the Bulletin
+  where: the Bulletin, the false message
   says: Two captured men give a false report, and the army walks into a trap.
   tie: similar
   sure: high
+  excerpt: These Shasu spoke falsely to his majesty, because the vanquished chief of Hatti had sent them to spy
+  excerptFrom: ib-kadesh
   sources:
   - id: wp-kadesh
     backs: telling

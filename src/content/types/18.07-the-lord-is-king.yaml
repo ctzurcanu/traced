@@ -12,6 +12,10 @@ variants:
   excerpt: Thou wilt take Thine eternal kingdom … Thine everlasting sovereignty!
   excerptBy: A. Leitch, online text
   excerptFrom: hanover-baal
+  sources:
+  - id: ib-ps93
+    backs: tie
+    says: Ballentine (2015) reads Psalm 93 as the same fight with the sea, used to show the king’s power.
 - text: enuma-elish
   where: tablet IV, opening
   says: 'The gods give Marduk the throne and call out: “Marduk is king!”'
@@ -19,3 +23,7 @@ variants:
   sure: medium
   excerpt: From this day onward thy command shall not be abrogated. The power to exalt to heaven and to cast down to the earth both shall be in thy hand, That which goeth forth from thy mouth shall be established, against thy utterance shall be no appeal.
   excerptFrom: ed-enuma
+  sources:
+  - id: gillmayr-ps93
+    backs: tie
+    says: 'Gillmayr-Bucher: like Marduk or Baal, the god of Psalm 93 is king over the mighty waters.'

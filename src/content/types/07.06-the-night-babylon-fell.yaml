@@ -22,9 +22,12 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-cyrus
+  - id: rollston-mad
     backs: telling
-    says: Marduk took the hand of Cyrus to make him ruler.
+    says: Babylon falls because Marduk is angry with Nabonidus and raises up Cyrus.
+  - id: ed-barton
+    backs: tie
+    says: The capture of the city without a blow is compared with Daniel 5.
   excerpt: He made him enter his city Babylon without fighting or battle; he saved Babylon from hardship.
   excerptBy: M. Cogan, adapted
   excerptFrom: livius-cyrus
@@ -35,6 +38,10 @@ variants:
   sure: medium
   excerpt: … the Persians who had been posted for this very purpose entered by the bed of the river Euphrates into Babylon, the stream having sunk so far that it reached about to the middle of a man's thigh.
   excerptFrom: ed-herodotus
+  sources:
+  - id: young-cyaxares
+    backs: tie
+    says: 'Young: Herodotus and Xenophon both say Babylon fell during a festival, as in Daniel 5.'
 origin: The fall of 539 BC as remembered from different sides. Belshazzar was the son of Nabonidus and never king.
 sources: []
 literature: []

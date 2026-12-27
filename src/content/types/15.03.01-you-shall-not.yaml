@@ -16,10 +16,13 @@ hebrew: The Ten Commandments.
 greek: The same. In Swete’s text the order is adultery, theft, murder; here it is shown in the English order.
 variants:
 - text: shuruppak
-  where: lines 28–60
+  where: lines 28–31
   says: Do not steal, do not kill, do not lie.
   tie: similar
   sure: medium
+  excerpt: My son, you should not commit robbery
+  excerptBy: ETCSL
+  excerptFrom: etcsl-561
   sources:
   - id: wp-shuruppak
     backs: tie

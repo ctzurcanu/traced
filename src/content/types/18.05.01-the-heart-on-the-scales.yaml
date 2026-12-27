@@ -22,23 +22,28 @@ hebrew: “Does not He who weighs hearts consider it?”
 greek: “The Lord knows the hearts of all.”
 variants:
 - text: book-dead
-  where: spell 125
+  where: the judgement scene
   says: The heart is laid on the scales against the feather of right order; Thoth writes the result.
   tie: shared
   sure: medium
+  excerpt: … the heart of Osiris hath been weighed, and his soul hath borne testimony concerning him; according to the Great Balance his case is truth
+  excerptFrom: ed-budge-dead
   sources:
-  - id: wp-book-dead
-    backs: telling
-    says: The heart is weighed against the feather of Maat.
+  - id: ib-hays-heart
+    backs: tie
+    says: Hays and others set the weighing of the heart beside Proverbs 21:2 and 24:12.
 - text: plato
   where: Republic 614c–d
   says: The dead are judged, and the just are sent up to the right.
   tie: similar
   sure: high
+  excerpt: judges seated, who commanded the just … to ascend by the heavenly way on the right hand; and in like manner the unjust were bidden by them to descend by the lower way on the left hand
+  excerptBy: B. Jowett
+  excerptFrom: ed-republic
   sources:
-  - id: wp-myth-er
+  - id: ed-republic
     backs: telling
-    says: The just go up to heaven, the unjust down below the earth.
+    says: The just go up by the way on the right hand.
 origin: In Egypt it is a scene after death; in Proverbs a saying about life. The picture is most likely Egyptian.
 sources: []
 literature: []

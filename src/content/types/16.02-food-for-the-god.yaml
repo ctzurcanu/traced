@@ -22,10 +22,12 @@ hebrew: Burnt, grain and peace offerings, “a pleasing aroma to the Lord”.
 greek: Peace offerings become “sacrifice of salvation”.
 variants:
 - text: gilgamesh-xi
-  where: XI 161–163
+  where: Tablet XI, 160–162
   says: The gods smell the sweet savour and gather like flies.
   tie: shared
   sure: high
+  excerpt: The gods smelt the savour, The gods smelt the sweet savour. The gods gathered together like flies over him that sacrificed.
+  excerptFrom: ed-deluge
   sources:
   - id: livius-flood
     backs: tie

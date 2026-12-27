@@ -19,10 +19,13 @@ hebrew: “Hear, my son, your father’s instruction”; wisdom is better than s
 greek: The same, with small additions, such as the bee beside the ant (6:8).
 variants:
 - text: shuruppak
-  where: opening and whole text
+  where: lines 1–13
   says: 'Shuruppak instructs his son Ziusudra: do not stand surety, do not quarrel, do not go alone with a married woman.'
   tie: shared
   sure: high
+  excerpt: The instructions of an old man are precious
+  excerptBy: ETCSL
+  excerptFrom: etcsl-561
   sources:
   - id: wp-shuruppak
     backs: tie
@@ -33,9 +36,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ptahhotep
-    backs: telling
-    says: An elderly vizier instructs his son as he hands over his office.
+  - id: yale-21
+    backs: tie
+    says: Proverbs has many affinities with Egyptian wisdom literature.
   excerpt: Be not proud because thou art learned; but discourse with the ignorant man, as with the sage.
   excerptFrom: ed-ptahhotep
 - text: ahiqar
@@ -44,9 +47,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ahiqar
-    backs: tie
-    says: Some of his sayings resemble Proverbs and Sirach.
+  - id: posen-ahiqar
+    backs: telling
+    says: The Aramaic sayings from Elephantine in translation.
   excerpt: Spare not your son from the rod; otherwise, can you save him [from wickedness]?
   excerptBy: J. M. Lindenberger
   excerptFrom: posen-ahiqar

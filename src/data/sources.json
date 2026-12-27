@@ -1182,5 +1182,513 @@
 	"ib-amenemope": {
 		"label": "Instruction of Amenemope, intertextual.bible",
 		"url": "https://intertextual.bible/read/instruction-of-amenemope"
+	},
+	"digfir-treaty": {
+		"label": "The “Eternal Treaty” between the Egyptians and Hittites, after J. B. Pritchard (ed.), Ancient Near Eastern Texts (1969), Macmillan",
+		"url": "https://digfir-published.macmillanusa.com/hunt4e/hunt4e_ch01_6.html"
+	},
+	"ed-barton": {
+		"label": "G. A. Barton, Archæology and the Bible, third edition (1920), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Arch-ology-and-the-Bible_43070"
+	},
+	"ed-johns": {
+		"label": "C. H. W. Johns, Babylonian and Assyrian Laws, Contracts and Letters (1904), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/28674"
+	},
+	"ed-politics": {
+		"label": "Aristotle, Politics, translated by W. Ellis (1776), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Politics--A-Treatise-on-Government_6762"
+	},
+	"ed-smith": {
+		"label": "G. Smith and A. H. Sayce, The Chaldean Account of Genesis (1880), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/60559"
+	},
+	"ib-arm": {
+		"label": "The Royal Archives of Mari (ARM), intertextual.bible",
+		"url": "https://intertextual.bible/read/arm"
+	},
+	"ib-gilgamesh": {
+		"label": "Epic of Gilgamesh, intertextual.bible",
+		"url": "https://intertextual.bible/read/epic-of-gilgamesh"
+	},
+	"ib-atrahasis": {
+		"label": "Atrahasis, after B. R. Foster (2024), A. T. Clay (1922), N. Wasserman and M. P. Streck (2024), intertextual.bible",
+		"url": "https://intertextual.bible/read/atrahasis"
+	},
+	"ib-kadesh": {
+		"label": "Battle of Kadesh Inscriptions, after J. H. Breasted (1906) and J. A. Wilson (1927), intertextual.bible",
+		"url": "https://intertextual.bible/read/battle-of-kadesh-inscriptions"
+	},
+	"ib-mursili": {
+		"label": "Mursili II’s Second Plague Prayer, after E. Rieken and others (2017), intertextual.bible",
+		"url": "https://intertextual.bible/read/mursili-iis-second-plague-prayer"
+	},
+	"ib-enuma": {
+		"label": "Enuma Elish, translated by B. R. Foster (2021), intertextual.bible",
+		"url": "https://intertextual.bible/read/enuma-elish"
+	},
+	"etcsl-214": {
+		"label": "Sargon and Ur-Zababa, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section2/tr214.htm"
+	},
+	"livius-4q242": {
+		"label": "4Q242: Prayer of Nabonidus, Livius.org",
+		"url": "https://livius.org/sources/content/dss/4q242-prayer-of-nabonidus"
+	},
+	"dospel-gezer": {
+		"label": "M. Dospěl, The Gezer Calendar, Biblical Archaeology Society",
+		"url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/the-gezer-calendar/"
+	},
+	"mcdowell": {
+		"label": "C. McDowell on the mouth-washing of statues, Isaiah 44 and Genesis 2, Southeastern Baptist Theological Seminary",
+		"url": "https://www.sebts.edu/wp-content/uploads/2023/06/Catherine-McDowell.pdf"
+	},
+	"king-circumcision": {
+		"label": "P. J. King, Circumcision, Biblical Archaeology Review (2006), quoting J. A. Wilson",
+		"url": "https://library.biblicalarchaeology.org/article/circumcision-2/"
+	},
+	"mdpi-watchers": {
+		"label": "The Story of the Watchers as a Counter Narrative, Religions 15.9 (2024)",
+		"url": "https://www.mdpi.com/2077-1444/15/9/1024"
+	},
+	"ib-genesis-guide": {
+		"label": "The Primordial History: Genesis 1–11 and the Ancient Near East, with the scholars it draws on, intertextual.bible (2026)",
+		"url": "https://intertextual.bible/guide/genesis-1-11-and-the-ancient-near-east"
+	},
+	"yale-4": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 4, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1727"
+	},
+	"smith-ugarit": {
+		"label": "M. S. Smith, Ancient Syria and the Bible, handout, University of Göttingen",
+		"url": "https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf"
+	},
+	"yale-7": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 7, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1730"
+	},
+	"yale-8": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 8, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1731"
+	},
+	"erisman": {
+		"label": "A. Roskop Erisman, Moses Is Modeled on Horus and Sargon, TheTorah.com (2025)",
+		"url": "https://thetorah.com/article/moses-is-modeled-on-horus-and-sargon-but-his-story-is-about-king-hezekiah"
+	},
+	"yale-13": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 13, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1736"
+	},
+	"yale-20": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 20, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1743"
+	},
+	"schipper": {
+		"label": "B. Schipper, Proverbs in Egyptian Scribal Style, TheTorah.com (2026)",
+		"url": "https://thetorah.com/article/proverbs-in-egyptian-scribal-style"
+	},
+	"yale-21": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 21, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1744"
+	},
+	"ayali-darshan": {
+		"label": "N. Ayali-Darshan, The Scapegoat Ritual and Its Ancient Near Eastern Parallels, TheTorah.com (2020)",
+		"url": "https://thetorah.com/article/the-scapegoat-ritual-and-its-ancient-near-eastern-parallels"
+	},
+	"fidler": {
+		"label": "R. Fidler, Solomon’s Divine Wisdom: Legitimizing His Kingship, TheTorah.com (2021)",
+		"url": "https://thetorah.com/article/solomons-divine-wisdom-legitimizing-his-kingship"
+	},
+	"bricker": {
+		"label": "D. P. Bricker, Innocent Suffering in Mesopotamia, Tyndale Bulletin 51.2 (2000)",
+		"url": "https://tyndalebulletin.org/article/30290-innocent-suffering-in-mesopotamia.pdf"
+	},
+	"yale-10": {
+		"label": "C. Hayes, Introduction to the Old Testament, lecture 10, Open Yale Courses",
+		"url": "https://oyc.yale.edu/node/1733"
+	},
+	"wright-hammurabi": {
+		"label": "D. P. Wright, How Exodus Revises the Laws of Hammurabi, TheTorah.com (2019)",
+		"url": "https://thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi"
+	},
+	"rosenberg-tishpak": {
+		"label": "S. G. Rosenberg, The Covenant Code and the Gate of Tishpak, The Bible and Interpretation (2010)",
+		"url": "https://bibleinterp.arizona.edu/opeds/gate357910"
+	},
+	"koller-aten": {
+		"label": "A. Koller, Psalm 104 and Its Parallels in Pharaoh Akhenaten’s Hymn, TheTorah.com (2022)",
+		"url": "https://thetorah.com/article/psalm-104-and-its-parallels-in-pharaoh-akhenatens-hymn"
+	},
+	"mizrahi-sotah": {
+		"label": "A. Cohen Mizrahi, The Suspected Adulteress Ordeal, TheTorah.com (2026)",
+		"url": "https://www.thetorah.com/article/the-suspected-adulteress-ordeal-a-ritual-that-provokes-yhwh"
+	},
+	"lockshin-widow": {
+		"label": "M. Lockshin, You Shall Not Ill-Treat Any Widow or Orphan, TheTorah.com (2023)",
+		"url": "https://thetorah.com/article/you-shall-not-ill-treat-any-widow-or-orphan-a-moral-value-made-law"
+	},
+	"feinstein": {
+		"label": "E. Levavi Feinstein, Sexual Prohibitions in the Bible and the ANE, TheTorah.com (2018)",
+		"url": "https://www.thetorah.com/article/sexual-prohibitions-in-the-bible-and-the-ane-a-comparison"
+	},
+	"gnuse-greek": {
+		"label": "Greek Literature and the Primary History, The Bible and Interpretation",
+		"url": "https://bibleinterp.arizona.edu/articles/greek-literature-and-primary-history"
+	},
+	"bas-solomon": {
+		"label": "Searching for the Temple of King Solomon, Biblical Archaeology Society, after J. Monson and L. Stager",
+		"url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/temple-at-jerusalem/searching-for-the-temple-of-king-solomon/"
+	},
+	"falk-ark": {
+		"label": "D. A. Falk, The Ark of the Covenant in its Egyptian Context, Biblical Archaeology Society",
+		"url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/ark-of-the-covenant-in-egyptian-context/"
+	},
+	"frankel-balaam": {
+		"label": "D. Frankel, The Prehistory of the Balaam Story, TheTorah.com (2015)",
+		"url": "https://www.thetorah.com/article/the-prehistory-of-the-balaam-story"
+	},
+	"doukhan-inanna": {
+		"label": "A. Doukhan, Eve and the Goddess Inanna, Religions 15.8 (2024)",
+		"url": "https://www.mdpi.com/2077-1444/15/8/917"
+	},
+	"parker-covenants": {
+		"label": "J. T. Parker, Cutting Covenants, BYU Religious Studies Center (2009)",
+		"url": "https://rsc.byu.edu/gospel-jesus-christ-old-testament/cutting-covenants"
+	},
+	"asmussen-aesma": {
+		"label": "J. P. Asmussen, Aēšma, Encyclopaedia Iranica (1983)",
+		"url": "https://iranicaonline.org/articles/aesma-wrath"
+	},
+	"posen-ahiqar-2": {
+		"label": "The Words of Ahiqar, Posen Library",
+		"url": "https://www.posenlibrary.com/node/9492"
+	},
+	"livius-akl": {
+		"label": "The Assyrian King List, Livius",
+		"url": "https://www.livius.org/sources/content/anet/564-566-the-assyrian-king-list/"
+	},
+	"westbrook": {
+		"label": "R. Westbrook, Law in the Ancient World: Model Syllabus and Sources (2005)",
+		"url": "https://arhiv.pf.uni-lj.si/media/katja.skrubej.westbrook.pdf"
+	},
+	"ribo-nabopolassar": {
+		"label": "Nabopolassar 06, Royal Inscriptions of Babylonia online, ORACC",
+		"url": "https://oracc.museum.upenn.edu/ribo/babylon7/Q005365"
+	},
+	"gortyn-fordham": {
+		"label": "The Law Code of Gortyn, Ancient History Sourcebook, Fordham University",
+		"url": "https://sourcebooks.web.fordham.edu/ancient/450-gortyn.asp"
+	},
+	"hittite-online": {
+		"label": "S. E. Kimball and J. Slocum, Hittite Online, University of Texas at Austin",
+		"url": "https://lrc.la.utexas.edu/eieol/hitol/60"
+	},
+	"martin-topsy": {
+		"label": "F. Martin, The World Turned Upside Down (thesis, University of Washington, 2023)",
+		"url": "https://digital.lib.washington.edu/researchworks/bitstreams/fb2bac4c-e0d8-4d3a-9ed0-5bbffec05c6a/download"
+	},
+	"noegel-kirtu": {
+		"label": "S. B. Noegel, Kirtu’s Allusive Dream, Aula Orientalis 32 (2014)",
+		"url": "https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20142AuOrNoegel.pdf"
+	},
+	"ucl-trades": {
+		"label": "The Teaching of Khety (Satire of the Trades), Digital Egypt, University College London",
+		"url": "https://www.ucl.ac.uk/museums-static/digitalegypt//literature/satiretransl.html"
+	},
+	"livius-sennacherib": {
+		"label": "The Sennacherib Prism, Livius",
+		"url": "https://www.livius.org/sources/content/anet/287-the-sennacherib-prism/"
+	},
+	"bas-plagues": {
+		"label": "Pandemic, Plague, and Biblical History, Biblical Archaeology Society",
+		"url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/plagues-pandemics-and-biblical-history/"
+	},
+	"graff-substitute": {
+		"label": "S. Graff, The Solar Eclipse and the Substitute King, Metropolitan Museum of Art (2017)",
+		"url": "https://www.metmuseum.org/articles/solar-eclipse-substitute-king"
+	},
+	"shaked-eschatology": {
+		"label": "S. Shaked, Eschatology i. In Zoroastrianism, Encyclopaedia Iranica (1998)",
+		"url": "https://www.iranicaonline.org/?p=9937"
+	},
+	"noegel-magicians": {
+		"label": "S. B. Noegel, The Egyptian “Magicians”, TheTorah.com (2017)",
+		"url": "https://www.thetorah.com/article/the-egyptian-magicians"
+	},
+	"kaplan-jubilee": {
+		"label": "J. Kaplan, The Credibility of Liberty, Catholic Biblical Quarterly 81 (2019)",
+		"url": "https://www.cooperative-individualism.org/kaplan-jonathan_credibility-of-liberty-the-plausibility-of-the-jubilee-2019.pdf"
+	},
+	"brown-arslan": {
+		"label": "W. Brown, Arslan Tash Amulet, World History Encyclopedia",
+		"url": "https://www.worldhistory.org/Arslan_Tash_Amulet"
+	},
+	"bas-egypt": {
+		"label": "Similarity Between Egyptian and Biblical Texts: Indirect Influence?, Biblical Archaeology Society",
+		"url": "https://library.biblicalarchaeology.org/sidebar/similarity-between-egyptian-and-biblical-texts-indirect-influence/"
+	},
+	"rollston-mad": {
+		"label": "C. A. Rollston, “We’re Bad and God’s Mad”, The Bible and Interpretation (2013)",
+		"url": "https://bibleinterp.arizona.edu/opeds/2013/07/rol378029"
+	},
+	"smith-monotheism": {
+		"label": "M. S. Smith, The Origins of Biblical Monotheism, The Bible and Interpretation",
+		"url": "https://bibleinterp.arizona.edu/articles/MSmith_BiblicalMonotheism"
+	},
+	"gainsford-daniel": {
+		"label": "P. Gainsford, Daniel, Kiwi Hellenist (2024)",
+		"url": "https://kiwihellenist.blogspot.com/2024/04/daniel.html"
+	},
+	"toorn-ecclesiastes": {
+		"label": "K. van der Toorn, Did Ecclesiastes Copy Gilgamesh?, Bible Review",
+		"url": "https://library.biblicalarchaeology.org/article/did-ecclesiastes-copy-gilgamesh/"
+	},
+	"jwa-hagar": {
+		"label": "T. Frymer-Kensky, Hagar: Bible, Jewish Women’s Archive",
+		"url": "https://jwa.org/encyclopedia/article/hagar-bible"
+	},
+	"sharon-gudea": {
+		"label": "D. M. Sharon, A Biblical Parallel to a Sumerian Temple Hymn?, JANES 24 (1996)",
+		"url": "https://janes.scholasticahq.com/article/2411-a-biblical-parallel-to-a-sumerian-temple-hymn-ezekiel-40-48-and-gudea/attachment/6352.pdf"
+	},
+	"parpola-saa9": {
+		"label": "S. Parpola, Assyrian Prophecies, introduction, State Archives of Assyria 9",
+		"url": "https://oracc.museum.upenn.edu/saao/knpp/downloads/parpola_saa9intro.pdf"
+	},
+	"cojs-amenemope": {
+		"label": "The Wisdom of Amenemope, Center for Online Judaic Studies",
+		"url": "https://cojs.org/?p=8266"
+	},
+	"weiss-udja": {
+		"label": "D. Weiss, The Man in the Middle, Archaeology (2023)",
+		"url": "https://archaeology.org/issues/may-june-2023/features/egypt-persian-period-udjahorresnet/"
+	},
+	"ed-alcestis": {
+		"label": "Euripides, Alcestis, translated by G. Murray, Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/10523"
+	},
+	"ed-iph-aulis": {
+		"label": "Euripides, Iphigenia in Aulis, translated by E. P. Coleridge (1891), Perseus Digital Library",
+		"url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0006/tlg018/tlg0006.tlg018.perseus-eng2.xml"
+	},
+	"ed-dem-23": {
+		"label": "Demosthenes 23, Against Aristocrates, translated by J. H. Vince, Perseus Digital Library",
+		"url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0014/tlg023/tlg0014.tlg023.perseus-eng2.xml"
+	},
+	"powell-bremmer": {
+		"label": "B. B. Powell, review of J. N. Bremmer, Greek Religion and Culture, the Bible, and the Ancient Near East, Bryn Mawr Classical Review (2009)",
+		"url": "https://bmcr.brynmawr.edu/2009/2009.01.13/"
+	},
+	"wajdenbaum": {
+		"label": "P. Wajdenbaum, From Plato to Moses: Genesis–Kings as a Platonic Epic, The Bible and Interpretation (2016)",
+		"url": "https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/docs/thomaspdf%20(1).pdf"
+	},
+	"kohler-immortality": {
+		"label": "K. Kohler, Immortality of the Soul, Jewish Encyclopedia (1906)",
+		"url": "https://jewishencyclopedia.com/articles/8092-immortality-of-the-soul"
+	},
+	"ib-bow": {
+		"label": "Enuma Elish VI and Genesis 9:13, citing E. van Wolde (2013), intertextual.bible",
+		"url": "https://intertextual.bible/text/enuma-elish-vi.90-genesis-9.13"
+	},
+	"ib-famine": {
+		"label": "Atrahasis and Lamentations 2:20, citing Walton, Matthews and Chavalas (2000), intertextual.bible",
+		"url": "https://intertextual.bible/read/atrahasis-2.187/lamentations-2.20"
+	},
+	"sayce-hebrews": {
+		"label": "A. H. Sayce, The Early History of the Hebrews (1897), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-early-history-of-the-Hebrews_75324"
+	},
+	"frazer-bough": {
+		"label": "J. G. Frazer, The Golden Bough (1922), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Golden-Bough-A-Study-of-Magic-and-Religion_3623"
+	},
+	"pinches-ot": {
+		"label": "T. G. Pinches, The Old Testament in the Light of the Historical Records and Legends of Assyria and Babylonia (third edition, 1908), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Old-Testament-In-the-Light-of-The-Historical-Records-and-Legendsof-Assyria-and-Babylonia_38732"
+	},
+	"ib-ps93": {
+		"label": "Baal Cycle (KTU 1.2 IV) and Psalm 93:4, citing D. Ballentine (2015), intertextual.bible",
+		"url": "https://intertextual.bible/read/psalm-93.4/ktu-1.2-iv.25"
+	},
+	"ib-gorgias": {
+		"label": "Plato, Gorgias and 4 Maccabees 5:33, intertextual.bible",
+		"url": "https://intertextual.bible/read/plato-dialogue-with-gorgias-1.1106/4-maccabees-5.33"
+	},
+	"speiser-census": {
+		"label": "E. A. Speiser, Census and Ritual Expiation in Mari and Israel, BASOR 149 (1958)",
+		"url": "https://static1.squarespace.com/static/54694fa6e4b0eaec4530f99d/t/620c3f601ff8436438955948/1644969825450/Census+and+Ritual+Expiation+in+Mari+and+Israel.pdf"
+	},
+	"hagan-heroic": {
+		"label": "H. Hagan, Mighty in Battle, chapter 2 (PALNI Open Press, 2021)",
+		"url": "https://pressbooks.palni.org/mightyinbattle/chapter/2the-heroic-battle-pattern-in-the-ancient-near-east/"
+	},
+	"berman-kadesh": {
+		"label": "J. Berman (Bar-Ilan University), At Passover we talk like an Egyptian",
+		"url": "https://blogs.timesofisrael.com/at-passover-we-talk-like-an-egyptian/"
+	},
+	"bosman-merikare": {
+		"label": "H. Bosman, Scriptura (2010), on people as the image of God",
+		"url": "https://scriptura.journals.ac.za/pub/article/view/157/753"
+	},
+	"noegel-zakkur": {
+		"label": "S. Noegel, The Zakkur Inscription, in The Ancient Near East: Historical Sources in Translation (2006)",
+		"url": "https://faculty.washington.edu/snoegel/PDFs/articles/Noegel%2047%20-%20ANEHST%202006b.pdf"
+	},
+	"hoffner-ob": {
+		"label": "H. A. Hoffner, Second Millennium Antecedents to the Hebrew ’ôb, JBL 86 (1967)",
+		"url": "https://godawa.com/wp-content/uploads/2025/09/Hoffner-Second-Millennium-Antecedents-of-Ob.pdf"
+	},
+	"ib-weinfeld": {
+		"label": "Book of the Dead 125 and Psalm 24:3, citing M. Weinfeld, intertextual.bible",
+		"url": "https://intertextual.bible/p/4936"
+	},
+	"ib-hays-heart": {
+		"label": "Book of the Dead 125 and Proverbs 21:2, citing C. Hays (CBQ, 2015), intertextual.bible",
+		"url": "https://intertextual.bible/read/book-of-the-dead-125.146/proverbs-21.2"
+	},
+	"ib-filarski": {
+		"label": "Lament for Ur and Lamentations 5:18, citing W. Filarski (2017), intertextual.bible",
+		"url": "https://intertextual.bible/text/lamentations-over-the-destruction-of-ur-269/lamentations-5.18"
+	},
+	"natan-yulzary": {
+		"label": "S. Natan-Yulzary, Reading Ugaritic Narrative Poetry: Kirta’s Expedition to Udum, JANES 35 (2021)",
+		"url": "https://janes.scholasticahq.com/article/32971-reading-ugaritic-narrative-poetry-the-epic-description-of-kirta-s-expediation-to-udum-in-ktu-1-14/attachment/89554.pdf"
+	},
+	"young-cyaxares": {
+		"label": "R. C. Young, Xenophon’s Cyaxares, JETS 64.2 (2021)",
+		"url": "https://www.rcyoung.org/articles/Cyaxares.html"
+	},
+	"bolyki-burial": {
+		"label": "J. Bolyki, Burial as an Ethical Task in the Book of Tobit, in the Bible and in the Greek Tragedies (2005), record of the article",
+		"url": "https://orion-bibliography.huji.ac.il/node/62708"
+	},
+	"ib-atra-bow": {
+		"label": "Atrahasis and Genesis 9:13, citing H. S. Kvanvig (2011), intertextual.bible",
+		"url": "https://intertextual.bible/read/atrahasis/genesis-9.13"
+	},
+	"ib-numbers": {
+		"label": "Baal Cycle (KTU 1.4 III) and Proverbs 6:16, citing N. Ayali-Darshan (2022), intertextual.bible",
+		"url": "https://intertextual.bible/read/ktu-1.4-iii.17/proverbs-6.16"
+	},
+	"ib-atra-work": {
+		"label": "Atrahasis and Genesis 2:15, citing B. F. Batto (1992), intertextual.bible",
+		"url": "https://intertextual.bible/read/atrahasis/genesis-2.15"
+	},
+	"ib-hallo-law": {
+		"label": "Laws of Ur-Nammu and Exodus 22:22, citing W. W. Hallo (2010), intertextual.bible",
+		"url": "https://intertextual.bible/p/5002"
+	},
+	"sasson-jsb": {
+		"label": "J. M. Sasson, Reconnecting with the Ancient World, in The Jewish Study Bible",
+		"url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2018/05/Sasson-2014-Bible-ANE-JSB.pdf"
+	},
+	"gillmayr-ps93": {
+		"label": "S. Gillmayr-Bucher, “The Rivers Have Lifted up their Voice”, Old Testament Essays 32/2 (2019)",
+		"url": "https://www.scielo.org.za/j/ote/a/FjS79wvnwWtBZRHQgMpyW4J/?lang=en"
+	},
+	"feder-iphigenia": {
+		"label": "T. H. Feder, Iphigenia & Isaac, Archaeology Odyssey (2002), opening only",
+		"url": "https://library.biblicalarchaeology.org/article/iphigenia-isaac/"
+	},
+	"darshan-woman": {
+		"label": "G. Darshan, The Creation of the First Woman and the Origin of Evil (Cambridge, 2023), summary",
+		"url": "https://www.cambridge.org/core/books/stories-of-origins-in-the-bible-and-ancient-mediterranean-literature/creation-of-the-first-woman-and-the-origin-of-evil/23E89A72FC2B3ABCA2B67687F0FFE840"
+	},
+	"ib-cuth-ez": {
+		"label": "Cuthean Legend of Naram-Sin and Ezekiel 38:21, citing L. E. Boadt and D. Bodi, intertextual.bible",
+		"url": "https://intertextual.bible/read/cuthean-legend-of-naram-sin-5.130/ezekiel-38.21"
+	},
+	"williams-nehushtan": {
+		"label": "G. Williams and M. Harcombe, on the Nehushtan, Religions 14/11, 1404 (2023)",
+		"url": "https://www.mdpi.com/2077-1444/14/11/1404"
+	},
+	"daubney-bel": {
+		"label": "W. H. Daubney, The Three Additions to Daniel: A Study",
+		"url": "https://www.ccel.org/ccel/daubney/additions/additions.ix.viii.html"
+	},
+	"ib-houtman": {
+		"label": "Kirta and Psalm 82:3, citing C. Houtman, Exodus (1993), intertextual.bible",
+		"url": "https://intertextual.bible/text/legend-of-keret/psalm-82.3"
+	},
+	"louden-lots": {
+		"label": "B. Louden, Greek Myth and the Bible (Routledge, 2019), p. 45, as excerpted on a blog",
+		"url": "https://scripturalmormonism.blogspot.com/2021/09/bruce-louden-on-deuteronomy-328-9.html"
+	},
+	"wp-dream-stele": {
+		"label": "Wikipedia, “Dream Stele”, quoting D. Mallet (1889)",
+		"url": "https://en.wikipedia.org/wiki/Dream_Stele"
+	},
+	"purdue-inanna": {
+		"label": "The Courtship of Inanna and Dumuzi, after D. Wolkenstein and S. N. Kramer (1983), Purdue University",
+		"url": "https://web.ics.purdue.edu/~kdickson/inanna.html"
+	},
+	"bmcr-louden": {
+		"label": "J. L. Ready, review of B. Louden, Homer’s Odyssey and the Near East, Bryn Mawr Classical Review (2011)",
+		"url": "https://bmcr.brynmawr.edu/2011/2011.08.25/"
+	},
+	"zeichmann-worms": {
+		"label": "C. B. Zeichmann, Worm Food, Ancient Narrative 17 (2020)",
+		"url": "https://ancientnarrative.com/article/download/36952/34878/47440"
+	},
+	"hamel-jonah": {
+		"label": "G. Hamel, Taking the Argo to Nineveh: Jonah and Jason in a Mediterranean Context",
+		"url": "https://cpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/9/20/files/2015/06/Jonah.pdf"
+	},
+	"ib-carr": {
+		"label": "Aqhat (KTU 1.17 I) and Genesis 9:23, citing D. Carr (2020), intertextual.bible",
+		"url": "https://intertextual.bible/read/ktu-1.17-i.30/genesis-9.23"
+	},
+	"rendsburg-ancestral": {
+		"label": "G. A. Rendsburg, The Ancestral Narratives, Rutgers University (chapter text and notes)",
+		"url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/ch.%201%20text%20%20notes.pdf"
+	},
+	"day-eden": {
+		"label": "J. Day, The Serpent in the Garden of Eden and its Background, The Bible and Interpretation (2015)",
+		"url": "https://bibleinterp.arizona.edu/articles/2015/04/day398028"
+	},
+	"ib-walton-rest": {
+		"label": "The Baal Cycle and Genesis 2:2, citing J. H. Walton (2011), intertextual.bible",
+		"url": "https://intertextual.bible/text/the-baal-cycle/genesis-2.2"
+	},
+	"putrawan-chia": {
+		"label": "B. K. Putrawan and P. S. Chia, Baal and Yahweh as storm gods, Verbum et Ecclesia 47 (2026)",
+		"url": "https://verbumetecclesia.org.za/index.php/ve/article/view/3787/9803"
+	},
+	"frymer-atrahasis": {
+		"label": "T. Frymer-Kensky, The Atrahasis Epic and Its Significance for Our Understanding of Genesis 1–9, Biblical Archaeologist (1977)",
+		"url": "https://godawa.com/wp-content/uploads/2026/05/Frymer-Kensky-Atrahasis-Epic-And-Its-Significance-For-Our-Understanding-Of-Genesis-1-9.pdf"
+	},
+	"markind-exodus": {
+		"label": "J. Markind, Exodus Reworks the Atrahasis Flood Epic, TheTorah.com",
+		"url": "https://www.thetorah.com/article/exodus-reworks-the-atrahasis-flood-epic"
+	},
+	"ib-dyssel": {
+		"label": "Gilgamesh IX and Genesis 3:24, citing A. Dyssel (2017), intertextual.bible",
+		"url": "https://intertextual.bible/text/epic-of-gilgamesh-ix/genesis-3.24"
+	},
+	"abarrio-mari": {
+		"label": "J. A. Sánchez Abarrio, Words That Act: Rhetorical Devices in the Mari Prophetic Letters and in Biblical Prophecy, Religions 17 (2026)",
+		"url": "https://www.mdpi.com/2077-1444/17/12/1511"
+	},
+	"westenholz-shepherd": {
+		"label": "J. G. Westenholz, The Good Shepherd, Melammu Symposia 4 (2004)",
+		"url": "http://www.melammu-project.eu/pdf/westenholz2004.pdf"
+	},
+	"mcdonnell-aqhat": {
+		"label": "E. D. McDonnell, Will Womankind Now Go Hunting? Constructions of Gender in the Aqhat Epic, Antiguo Oriente",
+		"url": "https://archaeopresspublishing.com/ojs/index.php/AntOr/article/download/1940/1515/14282"
+	},
+	"sandberg-plague": {
+		"label": "M. Sandberg, article on images of epidemics, University of Münster, Religion and Politics",
+		"url": "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/schwerpunkte/epidemien/01_Thema_Bilder_Metaphern_Allegorien.shtml"
+	},
+	"wikander-drought": {
+		"label": "O. Wikander, Drought, Death, and the Sun in Ugarit and Ancient Israel (2014)",
+		"url": "https://lup.lub.lu.se/search/files/96387483/Ola_Wikander_2014_Drought_Death_and_the_Sun_in_Ugarit_and_Ancient_Israel_a_Philological_and_Comparative_Study.pdf"
+	},
+	"samet-laments": {
+		"label": "N. Samet, Sumerian City Laments and the Book of Lamentations, TheTorah.com",
+		"url": "https://thetorah.com/sumerian-city-laments-and-the-book-of-lamentations"
 	}
 }

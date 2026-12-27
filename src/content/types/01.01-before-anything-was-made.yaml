@@ -59,6 +59,13 @@ variants:
     Of the holy house, the house of the gods, the dwelling-place had not been made.
 
     All the lands were sea'
+  sources:
+  - id: ed-barton
+    backs: tie
+    says: This account has often been compared with Genesis 2:4 and the verses after it.
+  - id: ed-jastrow
+    backs: tie
+    says: Jastrow sets the Eridu account and Genesis side by side.
 - text: atrahasis
   where: Tablet I, opening
   says: 'Opens with a time clause: when the gods still did the work of men.'
@@ -69,6 +76,10 @@ variants:
     they did forced labor, they bore drudgery'
   excerptBy: after B. R. Foster
   excerptFrom: livius-atrahasis
+  sources:
+  - id: frymer-atrahasis
+    backs: telling
+    says: Frymer-Kensky retells the opening, in which the gods still work like men.
 - text: theogony
   where: 116–125
   says: First comes Chaos, then earth and love; night and day are born from it.
@@ -77,9 +88,9 @@ variants:
   excerpt: Verily at the first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundations of all the deathless ones who hold the peaks of snowy Olympus
   excerptFrom: ed-hesiod
   sources:
-  - id: wp-theogony
-    backs: telling
-    says: Chaos is the first state of the universe; the page compares it with the watery chaos of Enuma Elish.
+  - id: gnuse-greek
+    backs: tie
+    says: Some scholars count the Theogony among the sources of the creation account in Genesis 1.
 - text: plato
   where: Timaeus 30a
   says: The maker finds everything in disordered motion and brings it to order.

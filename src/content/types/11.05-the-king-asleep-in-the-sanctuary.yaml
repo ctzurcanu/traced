@@ -23,19 +23,25 @@ variants:
   says: El comes to the weeping king in a dream, asks what he wants, and tells him what to do.
   tie: shared
   sure: high
+  excerpt: For in my dream El has granted, in my vision the Father of Man
+  excerptBy: S. B. Noegel
+  excerptFrom: noegel-kirtu
   sources:
-  - id: wp-kirta
-    backs: telling
-    says: In a dream El tells him how to win a wife.
+  - id: fidler
+    backs: tie
+    says: Kirta’s dream has been read as a sought dream, like Solomon’s at Gibeon.
+  - id: noegel-kirtu
+    backs: tie
+    says: Cites Kim’s study of dreams in a sanctuary in Aqhat, Kirta and the story of Hannah.
 - text: gudea
   where: cylinder A
   says: Gudea seeks a second dream in the temple to understand the first.
   tie: shared
   sure: high
   sources:
-  - id: wp-gudea
-    backs: telling
-    says: The god orders the temple in a dream.
+  - id: fidler
+    backs: tie
+    says: The Gudea Cylinder tells of dreams sought in a sanctuary, like Solomon’s at Gibeon.
   excerpt: Gudea lay down for a dream oracle, and while he was sleeping a message came to him.
   excerptBy: ETCSL
   excerptFrom: etcsl-217
@@ -44,10 +50,13 @@ variants:
   says: The prince sleeps in the Sphinx’s shadow; the god promises him the crown.
   tie: shared
   sure: medium
+  excerpt: I will give to thee my Kingdom upon earth.
+  excerptBy: D. Mallet (1889)
+  excerptFrom: wp-dream-stele
   sources:
-  - id: wp-dream-stela
-    backs: telling
-    says: The Sphinx promises Thutmose the kingship if he clears away the sand.
+  - id: fidler
+    backs: tie
+    says: The dream of Thutmose IV has been grouped with Solomon’s at Gibeon.
 origin: A fixed scene in royal texts of the whole region. In Kirta and at Gibeon the god asks “what do you want?” and the king turns down riches.
 sources: []
 literature: []

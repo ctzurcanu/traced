@@ -27,9 +27,12 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-cyrus
+  - id: rollston-mad
     backs: telling
-    says: Marduk sought a righteous king and “took the hand of Cyrus”.
+    says: Marduk in his anger raises up Cyrus.
+  - id: ed-barton
+    backs: tie
+    says: Cyrus lets carried-off peoples go home and rebuild temples; the return of the Jews was part of that policy.
   excerpt: he searched everywhere and then he took a righteous king, his favorite, by the hand, he called out his name
   excerptBy: M. Cogan, adapted
   excerptFrom: livius-cyrus

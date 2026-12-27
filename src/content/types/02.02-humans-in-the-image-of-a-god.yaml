@@ -18,6 +18,10 @@ variants:
   excerpt: Well tended is mankind - the cattle of the god
   excerptBy: W. van den Dungen
   excerptFrom: sofiatopia-merikare
+  sources:
+  - id: bosman-merikare
+    backs: tie
+    says: 'Bosman reads Merikare beside Genesis 1: people in the god’s likeness, with sky, plants, cattle and fish made for them.'
 - text: fekheriye
   where: Aramaic text
   says: 'A statue that stands for the ruler before the god is his “likeness” and “image”: the same word pair as Genesis 1:26.'

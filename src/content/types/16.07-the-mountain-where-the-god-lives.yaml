@@ -21,14 +21,16 @@ hebrew: '“Mount Zion, the heights of Zaphon”: the north.'
 greek: “The mountains of Zion, the sides of the north.”
 variants:
 - text: baal-cycle
-  where: passim
+  where: KTU 1.3 III
   says: Baal’s palace is on Mount Zaphon, “the heights of Zaphon”.
   tie: shared
   sure: high
+  excerpt: in the pleasant place on my hill of triumph
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-baal
-    backs: telling
-    says: Baal’s home is Mount Zaphon, Jebel Aqra.
+  - id: smith-ugarit
+    backs: tie
+    says: Zaphon, Baal’s mountain, is named in Psalm 48:3 and Isaiah 14:13.
 origin: Jerusalem does not lie in the north, nor is it high. The psalm gives Zion the title of the Syrian mountain.
 sources: []
 literature: []

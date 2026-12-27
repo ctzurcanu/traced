@@ -14,14 +14,16 @@ hebrew: Samson, a Nazirite, loses his strength when Delilah has his hair cut.
 greek: The same story.
 variants:
 - text: gilgamesh-ob
-  where: Enkidu
+  where: standard version, Tablet I, 199
   says: A wild man of great strength and long hair is tamed by a woman.
   tie: similar
   sure: low
+  excerpt: Enkidu was diminished, he could not run as he had before
+  excerptFrom: ib-gilgamesh
   sources:
-  - id: wp-samson
+  - id: ed-jastrow
     backs: tie
-    says: Gilgamesh, Enkidu, Heracles and Samson are seen as one type of folk hero.
+    says: 'Jastrow thinks that Samson is modelled on Gilgamesh: both are strong men brought low through a woman.'
 origin: Samson’s stories are set beside the Philistines, who came from the Aegean, so contact with Greek hero tales is possible but not proven.
 sources: []
 literature: []

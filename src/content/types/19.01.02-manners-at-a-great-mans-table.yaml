@@ -22,15 +22,19 @@ variants:
   sure: high
   excerpt: If thou be among the guests of a man that is greater than thou, accept that which he giveth thee, putting it to thy lips. If thou look at him that is before thee (thine host), pierce him not with many glances.
   excerptFrom: ed-ptahhotep
+  sources:
+  - id: yale-21
+    backs: tie
+    says: Proverbs has many affinities with Egyptian wisdom literature.
 - text: amenemope
   where: chapter 23
   says: Do not eat before a noble; look at the bowl in front of you.
   tie: borrowed
   sure: high
   sources:
-  - id: wp-amenemope
+  - id: yale-21
     backs: tie
-    says: Chapter 23 is set beside Proverbs 23:1.
+    says: The Egyptian teaching of Amenemope shows tremendous parallels with Proverbs.
   excerpt: Eat not bread in the presence of a ruler, And lunge not forward(?) with thy mouth before a governor(?).
   excerptBy: Glanville and Oesterley, The Legacy of Egypt (1942)
   excerptFrom: wp-amenemope

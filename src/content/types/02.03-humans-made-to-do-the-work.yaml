@@ -45,9 +45,9 @@ variants:
 
     The service of the gods shall be established, and I will set them (i.e., the gods) free.'
   sources:
-  - id: wp-enuma
-    backs: telling
-    says: Man is made to serve the gods.
+  - id: ib-genesis-guide
+    backs: tie
+    says: People are made to take over the work of the gods; Genesis turns this into a royal task for all humans (D. M. Carr).
 links:
 - from: atrahasis
   to: enuma-elish

@@ -26,9 +26,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-resurrection
+  - id: shaked-eschatology
     backs: tie
-    says: The Zoroastrian renewal includes a revival of the dead, attested not before the 4th century BC.
+    says: Shaked argues for Iranian influence on the Jewish belief in resurrection, and says that not all scholars accept it.
 - text: plato
   where: Republic 614b–621b
   says: Judges sit between heaven and earth and send the just up and the unjust down.

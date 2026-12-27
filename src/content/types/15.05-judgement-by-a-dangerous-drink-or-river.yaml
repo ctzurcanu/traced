@@ -18,9 +18,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-ordeal
+  - id: mizrahi-sotah
     backs: tie
-    says: Treats the river ordeals of Ur-Nammu and Hammurabi and the bitter water of Numbers 5 as the same kind of trial.
+    says: 'The river ordeal is set beside the rite of Numbers 5: the river god judges by drowning or sparing.'
   excerpt: If a man is accused of sorcery, he must undergo ordeal by water; if he is proven innocent, his accuser must pay 3 shekels.
   excerptBy: S. N. Kramer
   excerptFrom: wp-ur-nammu
@@ -30,9 +30,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-ordeal
+  - id: mizrahi-sotah
     backs: tie
-    says: The same page describes both of Hammurabi’s laws.
+    says: In Hammurabi’s law 131 the accused wife clears herself by an oath before the god.
   excerpt: If a man has put a spell upon a man, and has not justified himself, he upon whom the spell is laid shall go to the holy river, he shall plunge into the holy river, and if the holy river overcome him, he who wove the spell upon him shall take to himself his house.
   excerptFrom: ed-hammurabi
 origin: The same legal idea, with a mild drink where Babylon has the river.

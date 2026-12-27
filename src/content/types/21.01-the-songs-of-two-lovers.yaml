@@ -17,23 +17,28 @@ hebrew: “You have captivated my heart, my sister, my bride.”
 greek: In 1:2 “your breasts are better than wine” instead of “your love”.
 variants:
 - text: egypt-love
-  where: Papyrus Chester Beatty I and others
+  where: Papyrus Harris 500
   says: The girl is “sister”; her body is praised part by part; the boy stands at her closed door, ill with love.
   tie: shared
   sure: high
+  excerpt: My sister’s mouth is a lotus blossom, and her breast is a field of mandrakes.
+  excerptFrom: ib-papyrus-harris-500
   sources:
-  - id: wp-song
+  - id: bas-egypt
     backs: tie
-    says: The Song has parallels with Egyptian and Mesopotamian love poetry.
+    says: Egyptian love poems are set beside the Song of Songs.
 - text: inanna-love
   where: courtship songs
   says: Inanna calls her bridegroom “brother”; garden, honey and apple tree.
   tie: shared
   sure: medium
+  excerpt: My honey-man, my honey-man sweetens me always.
+  excerptBy: D. Wolkenstein
+  excerptFrom: purdue-inanna
   sources:
-  - id: wp-song
+  - id: doukhan-inanna
     backs: tie
-    says: A connection with the sacred marriage of Ishtar and Tammuz has been proposed.
+    says: S. N. Kramer traced the Song of Songs to the cult of Dumuzi and Inanna; the likeness extends to theme, motif and phrase.
 - text: theocritus
   where: Idylls
   says: Shepherds sing of love; a bride is as fair as a horse in a chariot.

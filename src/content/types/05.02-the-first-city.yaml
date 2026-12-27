@@ -16,9 +16,9 @@ variants:
   tie: similar
   sure: medium
   sources:
-  - id: wp-king-list
-    backs: telling
-    says: Kingship came down from heaven, first to Eridu.
+  - id: ed-king
+    backs: tie
+    says: King pairs Cain’s city-building with that of Enmerkar in the list.
   excerpt: After the kingship descended from heaven, the kingship was in Eridug.
   excerptBy: ETCSL
   excerptFrom: etcsl-211
@@ -37,9 +37,9 @@ variants:
 
     Fifthly, Shuruppak he gave to "the God of Shuruppak".'
   sources:
-  - id: wp-eridu
+  - id: ed-king
     backs: telling
-    says: 'Names the first cities: Eridu, Badtibira, Larak, Sippar, Shuruppak.'
+    says: The text tells of the creation, then of the first cities, then of the flood.
 links:
 - from: sumerian-flood
   to: king-list

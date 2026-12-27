@@ -19,10 +19,12 @@ hebrew: The received Hebrew says “according to the number of the sons of Israe
 greek: '“According to the number of the angels of God”: closer to the Qumran text than to the received Hebrew.'
 variants:
 - text: atrahasis
-  where: I 11–16
+  where: I 12
   says: 'The gods cast lots and divide: Anu heaven, Enlil the earth, Enki the waters.'
   tie: shared
   sure: medium
+  excerpt: They cast lots, the gods took their shares
+  excerptFrom: ib-atrahasis
   sources:
   - id: chavel
     backs: tie
@@ -34,6 +36,10 @@ variants:
   sure: medium
   excerpt: Heaven and earth were divided into three parts, and each of us was to have an equal share. When we cast lots, it fell to me to have my dwelling in the sea for evermore; Hades took the darkness of the realms under the earth
   excerptFrom: ed-iliad
+  sources:
+  - id: louden-lots
+    backs: tie
+    says: Louden sees broad likeness between the lots of Zeus and his brothers and Deuteronomy 32:8–9, but the Bible has no drawing of lots.
 origin: At Ugarit El has seventy sons, and Genesis 10 counts seventy nations. The Greek and the Qumran text show that the Hebrew was changed to avoid other gods.
 sources:
 - id: chavel

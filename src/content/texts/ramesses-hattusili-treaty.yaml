@@ -1,0 +1,20 @@
+title: Treaty of Ramesses II and Hattusili III
+tradition: Hittite and Egyptian
+language: Akkadian and Egyptian
+start: -1260
+end: -1258
+when: c. 1259 BC
+evidence:
+  kind: copy
+  source: digfir-treaty
+disputed: false
+place:
+  name: Hattusa
+  lat: 40.02
+  lon: 34.615
+  note: clay copies from the Hittite capital; Egyptian copies stand on temple walls at Thebes
+about: Two great kings swear peace and brotherhood and promise each other soldiers against any enemy.
+edition:
+  label: The “Eternal Treaty”, after J. B. Pritchard (ed.), ANET (1969) 202–203, Macmillan
+  url: https://digfir-published.macmillanusa.com/hunt4e/hunt4e_ch01_6.html
+  reproduced: false

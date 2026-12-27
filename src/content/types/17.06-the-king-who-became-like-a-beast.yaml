@@ -20,10 +20,12 @@ variants:
   says: Nabonidus is ill for seven years at Teman; a Jew tells him to honour the true God.
   tie: shared
   sure: high
+  excerpt: for seven years, and far from [men] I [was driven, until I prayed to the most high God.] And … an exorcist pardoned my sins. He was a Jew
+  excerptFrom: livius-4q242
   sources:
-  - id: wp-nabonidus
+  - id: livius-4q242
     backs: tie
-    says: The seven years match Daniel’s “seven times”; whether one text depends on the other is debated.
+    says: 'The story closely matches Daniel 4: a sick Babylonian king, seven years alone, who comes to honour one God.'
 origin: The king who really left Babylon for years was Nabonidus. His story seems to have passed to the better known Nebuchadnezzar.
 sources: []
 literature: []

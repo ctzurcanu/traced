@@ -16,17 +16,19 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-eden
+  - id: ib-genesis-guide
     backs: tie
-    says: Calls the garden of the gods “the oldest Sumerian analog of the Garden of Eden”; Dilmun knew no sickness or death.
+    says: Dilmun’s purity and its plants resemble Eden; a resemblance, not a proven debt (J. Blenkinsopp, B. Batto).
   excerpt: The lion did not slay, the wolf was not carrying off lambs
   excerptBy: ETCSL
   excerptFrom: etcsl-111
 - text: gilgamesh-xi
-  where: Tablet IX, end
+  where: Tablet IX, 173–175
   says: Beyond the mountain of the sunrise Gilgamesh finds trees that bear jewels.
   tie: similar
   sure: medium
+  excerpt: A carnelian tree was in fruit, … A lapis lazuli tree bore foliage
+  excerptFrom: ib-gilgamesh
   sources:
   - id: wp-eden
     backs: tie
@@ -48,6 +50,10 @@ variants:
   sure: medium
   excerpt: In those days God himself was their shepherd, and ruled over them, just as man, who is by comparison a divine being, still rules over the lower animals.
   excerptFrom: ed-statesman
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: L. Niesiołowski-Spanò finds the influence of Plato’s writings in Genesis 1–11.
 origin: 'The theme is widespread. Dilmun is the closest early text, but its paradise is partly a matter of translation: some scholars read its opening as a land that is not yet alive.'
 literature:
 - kramer

@@ -12,23 +12,25 @@ hebrew: David sends Uriah back to the siege with the order to leave him alone in
 greek: The same story.
 variants:
 - text: sargon-urzababa
-  where: last part
+  where: segment B, 53–56
   says: Ur-Zababa sends Sargon to Uruk with a tablet about killing Sargon.
   tie: shared
   sure: medium
+  excerpt: King Ur-Zababa dispatched Sargon, the creature of the gods, to Lugal-zage-si in Unug with a message written on clay
+  excerptFrom: etcsl-214
   sources:
-  - id: wp-sargon
-    backs: tie
-    says: The letter is a parallel to Bellerophon and to the story of Uriah.
+  - id: etcsl-214
+    backs: telling
+    says: Sargon dreams of the king’s death and is sent off with a message on clay.
 - text: iliad
   where: 6.168–170
   says: Proetus gives Bellerophon a folded tablet with deadly signs.
   tie: similar
   sure: medium
   sources:
-  - id: wp-bellerophon
-    backs: telling
-    says: He is sent off with a sealed tablet asking that the bearer be removed from the world.
+  - id: wajdenbaum
+    backs: tie
+    says: Bellerophon’s sealed letter is set beside the letter that Uriah carries.
   excerpt: … sent him to Lycia with lying letters of introduction, written on a folded tablet, and containing much ill against the bearer
   excerptFrom: ed-iliad
 origin: One folktale motif in three literatures; the Sumerian version is the oldest. In the other two the bearer survives; Uriah does not.

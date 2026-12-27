@@ -30,9 +30,12 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-siege
+  - id: livius-sennacherib
     backs: tie
-    says: Sets the prism, Herodotus and the Bible side by side as accounts of the same campaign.
+    says: The king’s own account of the siege of Jerusalem, set beside 2 Kings 18–19.
+  - id: ed-barton
+    backs: tie
+    says: The king’s record is compared at length with 2 Kings 18–19.
 - text: herodotus
   where: '2.141'
   says: Mice eat the bowstrings of Sennacherib’s army in the night, and it flees.
@@ -41,9 +44,12 @@ variants:
   excerpt: … there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled, and being without defence of arms great numbers fell.
   excerptFrom: ed-herodotus
   sources:
-  - id: wp-siege
+  - id: bas-plagues
     backs: tie
-    says: The page sets this story beside the biblical one.
+    says: Herodotus’s mice are set beside the angel of 2 Kings.
+  - id: ed-barton
+    backs: tie
+    says: 'The mice are set beside 2 Kings 19: both are explained as a plague in the camp.'
 - text: zakkur
   where: side A
   says: A besieged king is told not to be afraid, and his god sends the besiegers away.
@@ -53,9 +59,9 @@ variants:
   excerptBy: the page names none
   excerptFrom: wp-zakkur
   sources:
-  - id: wp-zakkur
-    backs: telling
-    says: Seventeen kings lay siege to Hazrach.
+  - id: noegel-zakkur
+    backs: tie
+    says: Noegel names 2 Kings 18:13–19:37 and Isaiah 7:4–9 among the biblical parallels to the stele.
 origin: Here the other texts are not models but independent reports of one event of 701 BC. They agree on the campaign and tribute, not on the ending.
 sources: []
 literature: []

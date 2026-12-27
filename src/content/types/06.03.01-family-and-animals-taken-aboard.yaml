@@ -15,6 +15,9 @@ variants:
   says: Animals and family go aboard, and the door is sealed with pitch.
   tie: shared
   sure: high
+  excerpt: The bitumen [a kind of tar] strong
+  excerptBy: S. Dalley
+  excerptFrom: gvsu-atrahasis
   sources:
   - id: livius-flood
     backs: tie
@@ -36,9 +39,9 @@ variants:
 
     I went into the ship and shut my door.'
   sources:
-  - id: wp-gilgamesh-flood
-    backs: telling
-    says: He loads relatives, craftsmen and “all the beasts and animals of the field”.
+  - id: ib-genesis-guide
+    backs: tie
+    says: The instructions for the boat closely match Genesis (D. M. Carr, J. Blenkinsopp).
 - text: berossus
   where: in Alexander Polyhistor
   says: Friends, relations, birds and four-footed animals.

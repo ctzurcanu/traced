@@ -22,9 +22,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-aten
+  - id: koller-aten
     backs: tie
-    says: J. H. Breasted thought the psalm was inspired by the hymn; M. Lichtheim called the likeness more probably generic, and interest in even indirect influence has cooled.
+    says: Themes of Akhenaten’s hymn appear in Psalm 104.
   excerpt: How manifold it is, what thou hast made!
   excerptBy: in J. B. Pritchard, The Ancient Near East (1958)
   excerptFrom: wp-aten

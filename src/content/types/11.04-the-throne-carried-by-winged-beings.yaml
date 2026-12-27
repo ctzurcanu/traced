@@ -23,14 +23,19 @@ hebrew: By the river Chebar in Babylonia Ezekiel sees the chariot of God’s glo
 greek: The same.
 variants:
 - text: assyrian-kings
-  where: palace reliefs and gate figures
+  where: inscriptions of Sargon II
   says: Winged bulls and lions with human heads; gods stand on animals.
   tie: shared
   sure: high
+  excerpt: … statues of lions, šēdu, and lamassu, whose features are very skillfully wrought and which are clothed with splendor
+  excerptFrom: oracc-corpus
   sources:
-  - id: wp-cherub
+  - id: sayce-hebrews
     backs: tie
-    says: The lamassu is a winged being with bull or lion body and king’s head; the Megiddo ivories show thrones carried by hybrid creatures.
+    says: Sayce holds that the cherubim came from Babylonia.
+  - id: pinches-ot
+    backs: tie
+    says: Pinches reports the view that Ezekiel drew on such figures, with a caution.
 origin: Ezekiel lived among such images. The older cherub throne of Jerusalem is Phoenician in style.
 sources: []
 literature: []

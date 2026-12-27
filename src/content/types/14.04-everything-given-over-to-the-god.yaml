@@ -24,9 +24,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-mesha
-    backs: telling
-    says: Mesha killed the people of Nebo and devoted them to Ashtar-Chemosh.
+  - id: yale-13
+    backs: tie
+    says: 'Mesha devotes the captives to destruction for his god: the ban is not unique to Israel.'
   excerpt: for I devoted them to Ashtar-Chemosh
   excerptBy: J. King (1878)
   excerptFrom: wp-mesha

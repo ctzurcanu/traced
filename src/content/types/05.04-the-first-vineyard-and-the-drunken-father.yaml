@@ -11,10 +11,16 @@ hebrew: Noah plants the first vineyard and lies uncovered. Ham sees him; Shem an
 greek: Follows the Hebrew closely.
 variants:
 - text: aqhat
-  where: KTU 1.17 i
+  where: KTU 1.17 I
   says: A good son takes his father’s hand when he is drunk and carries him home.
   tie: similar
   sure: medium
+  excerpt: to hold his arm when drunk, to steady him when filled with wine.
+  excerptFrom: ib-ktu
+  sources:
+  - id: ib-carr
+    backs: tie
+    says: 'Carr uses the good son of Aqhat to explain Noah’s sons: Ham fails his drunken father, his brothers do not.'
 origin: The Ugaritic list shows the duty that Ham fails in. An earlier story with this plot is not known.
 literature:
 - parker

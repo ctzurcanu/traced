@@ -21,7 +21,9 @@ variants:
   says: Name, father and years of rule are given for each king.
   tie: similar
   sure: high
+  excerpt: Belu-bani, son of Adasi, ruled for 10 years.
+  excerptFrom: livius-akl
   sources:
-  - id: wp-assyrian-king-list
+  - id: livius-akl
     backs: telling
-    says: The list gives father and length of reign.
+    says: The list in translation, with the kings who lived in tents and the kings who were ancestors.

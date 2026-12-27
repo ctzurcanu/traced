@@ -16,14 +16,17 @@ hebrew: Sun, moon, sea monsters, hail, cedars, kings and children.
 greek: The same.
 variants:
 - text: aten
-  where: lines on beasts, birds and fish
+  where: great hymn
   says: All creatures rise and praise the sun when it appears.
   tie: similar
   sure: low
+  excerpt: birds flying up from their nests, … and the fish on the river leap at the sight of you
+  excerptBy: the page names none
+  excerptFrom: ucl-aten
   sources:
-  - id: wp-aten
+  - id: koller-aten
     backs: telling
-    says: A hymn to the sun as sole maker, with creatures described one by one.
+    says: A hymn to the sun disk; Psalm 148 is counted among the psalms with related themes.
 origin: Lists of all things were a school exercise in Egypt and Mesopotamia. The hymn made of such a list is Israel’s own.
 sources: []
 literature: []

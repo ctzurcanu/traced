@@ -20,23 +20,25 @@ hebrew: Joseph explains the dreams of the cupbearer, the baker and Pharaoh, and 
 greek: The same story.
 variants:
 - text: sargon-urzababa
-  where: the dream
+  where: segment B, 12–24
   says: The cup-bearer Sargon dreams of the king’s end; the king is afraid.
   tie: similar
   sure: medium
+  excerpt: In the dream, holy Inana drowned Ur-Zababa in a river of blood.
+  excerptFrom: etcsl-214
   sources:
-  - id: wp-sargon
-    backs: tie
-    says: The dream interpretation is a parallel to the story of Joseph.
+  - id: etcsl-214
+    backs: telling
+    says: Sargon dreams of the king’s death and is sent off with a message on clay.
 - text: gudea
   where: cylinder A
   says: A ruler’s puzzling dream is read for him part by part by the goddess Nanshe.
   tie: similar
   sure: medium
   sources:
-  - id: wp-gudea
+  - id: fidler
     backs: telling
-    says: Nanshe interprets the figures of Gudea’s dream.
+    says: Gudea receives his god’s wishes in dreams in the temple and has them explained.
   excerpt: In the dream there was someone who was as enormous as the heaven, who was as enormous as the earth.
   excerptBy: ETCSL
   excerptFrom: etcsl-217

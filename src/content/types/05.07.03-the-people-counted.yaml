@@ -4,7 +4,14 @@ status: draft
 summary: A whole people is counted by families, for war, tax or service.
 variants:
 - text: mari
-  where: letters on the counting of the people
+  where: The Census of the Land
   says: The people are counted and written down by name for service.
   tie: similar
   sure: medium
+
+  excerpt: I’m taking a census of the whole country. We’re checking the count carefully.
+  excerptFrom: ib-arm
+  sources:
+  - id: speiser-census
+    backs: tie
+    says: Speiser reads the census at Mari and the payment in Exodus 30:12 as the same custom, and David’s census in 2 Samuel 24 as the case where the payment was left out.

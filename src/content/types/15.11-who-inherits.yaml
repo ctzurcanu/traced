@@ -10,12 +10,18 @@ variants:
   sure: medium
   excerpt: If a man has apportioned to his son, the first in his eyes, field, garden, and house, has written him a sealed deed, after the father has gone to his fate, when the brothers divide, the present his father gave him he shall take, and over and above he shall share equally in the goods of the father's house.
   excerptFrom: ed-hammurabi
+  sources:
+  - id: westbrook
+    backs: tie
+    says: The shares of the heirs are set beside Deuteronomy 21.
 - text: gortyn
   where: columns IV–IX
   says: Sons and daughters inherit; a daughter without brothers must marry within the family.
   tie: similar
   sure: high
+  excerpt: the sons, howsoever many there be, shall receive two parts each, and the daughters one part each. … The heiress shall marry the brother of the father, the eldest of those living
+  excerptFrom: gortyn-fordham
   sources:
-  - id: wp-gortyn
-    backs: telling
-    says: A large part of the code is about inheritance.
+  - id: westbrook
+    backs: tie
+    says: The rules of Gortyn are listed among ancient laws of inheritance.

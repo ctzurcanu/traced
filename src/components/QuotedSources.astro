@@ -1,0 +1,56 @@
+---
+/** Where the quoted lines of the older texts come from, by what allows the quotation (excerptFrom in src/content/types and src/data/motif-texts.json). */
+import { getCollection } from 'astro:content';
+import sources from '../data/sources.json';
+import motifTexts from '../data/motif-texts.json';
+
+type Page = { label: string; url: string };
+const pages = sources as Record<string, Page>;
+const editions = new Map((await getCollection('texts')).map((t) => [t.id, t.data.edition]));
+const quoted = new Map<string, Page>();
+const add = (v: { text: string; excerpt?: string; excerptFrom?: string }) => {
+	if (!v.excerpt) return;
+	const page = v.excerptFrom ? pages[v.excerptFrom] : editions.get(v.text)!;
+	quoted.set(page.url + page.label, page);
+};
+for (const t of await getCollection('types')) t.data.variants.forEach(add);
+for (const list of Object.values(motifTexts as Record<string, { text: string; excerpt?: string; excerptFrom?: string }[]>)) list.forEach(add);
+
+const isFree = (p: Page) => /GITenberg|gutenberg|public domain/i.test(p.url + p.label);
+const isOracc = (p: Page) => /ORACC|State Archives of Assyria online/.test(p.label);
+const isWikipedia = (p: Page) => p.url.includes('wikipedia.org');
+const isPerseus = (p: Page) => p.url.includes('PerseusDL');
+const all = [...quoted.values()].sort((a, b) => a.label.localeCompare(b.label));
+const free = all.filter(isFree);
+const groups = [
+	{ title: 'Old translations, public domain', list: free },
+	{ title: 'ORACC, the Open Richly Annotated Cuneiform Corpus', licence: ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'], list: all.filter((p) => !isFree(p) && isOracc(p)) },
+	{ title: 'Perseus Digital Library', licence: ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'], list: all.filter((p) => !isFree(p) && isPerseus(p)) },
+	{ title: 'Wikipedia', licence: ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'], list: all.filter(isWikipedia) },
+	{ title: 'Other pages: short quotations, whose rights stay with their translators and publishers', list: all.filter((p) => !isFree(p) && !isOracc(p) && !isPerseus(p) && !isWikipedia(p)) },
+].filter((g) => g.list.length);
+---
+
+<h2>Sources of the quoted older texts</h2>
+<p>
+	Each quotation names its page beside it. Cuts are marked with “…”; line breaks and editors’ signs may be left out. If you hold the rights to a quoted translation and want it changed or removed, open an issue in the <a href="https://github.com/ctzurcanu/traced">repository</a>.
+</p>
+{
+	groups.map((g) => (
+		<details>
+			<summary>
+				{g.title}
+				{g.licence && (
+					<>
+						{' '}(<a href={g.licence[1]}>{g.licence[0]}</a>)
+					</>
+				)}: {g.list.length}
+			</summary>
+			<ul>
+				{g.list.map((p) => (
+					<li><a href={p.url}>{p.label}</a></li>
+				))}
+			</ul>
+		</details>
+	))
+}

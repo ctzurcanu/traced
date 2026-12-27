@@ -19,15 +19,24 @@ variants:
   says: A temple tower whose name means “house, foundation of heaven and earth”.
   tie: shared
   sure: medium
+  excerpt: firmly secure its foundation on the surface of the netherworld … to have its summit rival the heavens
+  excerptFrom: ribo-nabopolassar
+  sources:
+  - id: ribo-nabopolassar
+    backs: telling
+    says: The king is told to found the tower on the netherworld and make its top rival the heavens.
+  - id: ed-jastrow
+    backs: tie
+    says: Jastrow compares a temple tower’s name with the ladder of Genesis 28:12, which joins heaven and earth.
 - text: gudea
   where: cylinder A
   says: A ruler sleeps, a god appears whose head reaches heaven, and a temple is founded.
   tie: similar
   sure: medium
   sources:
-  - id: wp-gudea
-    backs: telling
-    says: Gudea dreams of a giant winged man who orders him to build a temple.
+  - id: ed-jastrow
+    backs: tie
+    says: Jastrow compares a temple tower’s name with the ladder of Genesis 28:12, which joins heaven and earth.
   excerpt: The house is a great mountain reaching up to the skies.
   excerptBy: ETCSL
   excerptFrom: etcsl-217

@@ -34,10 +34,13 @@ variants:
   says: The youngest and sickly child is given to Ishtar, who makes him king over his nephew.
   tie: shared
   sure: medium
+  excerpt: And of all of them, I was the last (i.e. the youngest) child. … Ishtar, My Lady, took me by the hand
+  excerptBy: S. E. Kimball and J. Slocum
+  excerptFrom: hittite-online
   sources:
-  - id: wp-hattusili
+  - id: hittite-online
     backs: telling
-    says: He was the youngest of four children, and Ishtar saved him when he was sickly. The page does not mention David.
+    says: The opening of the text in Hittite, word by word, with a translation.
 origin: A way in which kings without a clear right to the throne explained it, from Anatolia to Assyria.
 sources: []
 literature: []

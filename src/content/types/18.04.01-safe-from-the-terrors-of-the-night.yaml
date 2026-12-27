@@ -26,9 +26,9 @@ variants:
   excerptBy: C. Häberl
   excerptFrom: wp-arslan-tash
   sources:
-  - id: wp-arslan-tash
+  - id: brown-arslan
     backs: telling
-    says: The spell is against demons of the night.
+    says: The spell against the night demons in translation.
 origin: The words for plague and destruction, deber and qeteb, are often read as the names of old powers, and later Jewish readers took them as demons. Amulets from Arslan Tash in Syria are often compared; no online source for that has been opened yet.
 sources:
 - id: wp-psalm91

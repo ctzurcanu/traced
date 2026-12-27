@@ -21,19 +21,23 @@ hebrew: The priest Amaziah reports Amos to the king and sends him away; “I was
 greek: The same.
 variants:
 - text: mari
-  where: letters to Zimri-Lim
+  where: ARM 26 233
   says: 'Officials write down what a prophet of Dagan or Adad said to the king: a promise, a demand, a warning.'
   tie: shared
   sure: high
+  excerpt: Send me your messengers and lay a full report of your actions before me.
+  excerptFrom: ib-arm
   sources:
   - id: nissinen
     backs: tie
     says: The oracles reached the king through others; the thousand years between Mari and the Bible make direct comparison difficult.
 - text: assyrian-prophecy
-  where: oracles of Ishtar of Arbela
+  where: oracle of Ishtar of Arbela
   says: '“Fear not, Esarhaddon”: the goddess speaks through named women and men.'
   tie: shared
   sure: high
+  excerpt: Have no fear, my king! I have spoken to you, I have not lied to you; I have given you faith, I will not let you come to shame. I will take you safely across the River.
+  excerptFrom: oracc-corpus
   sources:
   - id: nissinen
     backs: telling

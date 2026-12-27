@@ -11,23 +11,29 @@ hebrew: God sees human evil, regrets having made humans, and decides to end all 
 greek: 'God does not “regret”: he “considered” that he had made humankind.'
 variants:
 - text: atrahasis
-  where: Tablets I–II
+  where: I 359
   says: Human noise robs Enlil of sleep. He sends plague and famine, then the flood.
   tie: shared
   sure: high
+  excerpt: With their uproar they prevent my sleep.
+  excerptFrom: ib-atrahasis
   sources:
-  - id: wp-atrahasis
-    backs: telling
-    says: Human noise disturbs the gods; Enlil sends plague and then the flood.
+  - id: yale-4
+    backs: tie
+    says: In Atrahasis the reason for the flood is noise; in Genesis it is violence.
 - text: sumerian-flood
   where: column IV
   says: The flood is “the word of the assembly” of the gods, commanded by An and Enlil.
   tie: shared
   sure: high
+  excerpt: 'To destroy the seed of mankind (. . .)
+
+    Is the decision, the word of the assembly (of the gods).'
+  excerptFrom: ed-king
   sources:
-  - id: wp-eridu
-    backs: telling
-    says: Enlil, kept awake by human noise, decides on a flood.
+  - id: yale-4
+    backs: tie
+    says: 'The Sumerian story has the same order: a divine decision, an ark, a bird sent out, an altar and a blessing.'
 - text: gilgamesh-xi
   where: Tablet XI, 171–194
   says: Enlil caused the flood; the other gods reproach him for destroying the innocent with the guilty.

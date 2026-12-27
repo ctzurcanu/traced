@@ -20,10 +20,14 @@ hebrew: '“Remember the Sabbath day”: because God rested, and even slaves and
 greek: The same.
 variants:
 - text: atrahasis
-  where: I 206
+  where: I 206–207
   says: The gods purify themselves on the 1st, 7th and 15th day of the month.
   tie: similar
   sure: low
+  excerpt: 'On the first, seventh, and fifteenth days of the month,
+
+    I will establish a purification, a bath.'
+  excerptFrom: ib-atrahasis
   sources:
   - id: wp-shabbat
     backs: tie

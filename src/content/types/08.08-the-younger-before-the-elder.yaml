@@ -4,7 +4,14 @@ status: draft
 summary: The younger brother gets what belongs to the first-born.
 variants:
 - text: kirta
-  where: KTU 1.15 iii
+  where: KTU 1.15 III
   says: The god promises that the youngest child will be treated as the first-born.
   tie: shared
   sure: high
+
+  excerpt: To the youngest of them I will give the birthright.
+  excerptFrom: ib-ktu
+  sources:
+  - id: rendsburg-ancestral
+    backs: tie
+    says: Rendsburg compares the youngest named as first-born in Kirta with the younger sons of Genesis.

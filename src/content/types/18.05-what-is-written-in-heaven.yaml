@@ -26,9 +26,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-destinies
-    backs: telling
-    says: Whoever holds the tablet has power over the fates; Marduk seizes it from Kingu. The page makes no comparison with the Bible.
+  - id: ed-jastrow
+    backs: tie
+    says: Marduk’s decree of the fates at New Year is set beside the book in which God writes the fate of people.
   excerpt: Marduk took from him the TABLET OF DESTINIES, which should never have been his, He sealed it with a seal and fastened it on his breast
   excerptFrom: ed-enuma
 - text: book-dead
@@ -40,8 +40,8 @@ variants:
   - id: wp-book-dead
     backs: telling
     says: Describes the judgement in spell 125.
-  excerpt: My heart whereby I came into being. Let none stand up to oppose me at my judgment.
-  excerptFrom: ed-budge
+  excerpt: … the heart of Osiris hath been weighed, and his soul hath borne testimony concerning him; according to the Great Balance his case is truth
+  excerptFrom: ed-budge-dead
 origin: Babylon’s gods fixed the fates of the year in writing at the New Year. In the Bible the book holds names and deeds rather than fates.
 sources: []
 literature: []

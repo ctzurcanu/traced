@@ -24,6 +24,10 @@ variants:
   sure: high
   excerpt: … a dolphin supported on its back and brought him to shore at Tainaron
   excerptFrom: ed-herodotus
+  sources:
+  - id: hamel-jonah
+    backs: tie
+    says: 'Hamel compares Arion’s dolphin with Jonah’s fish, and stresses the difference: here the sailors are kind.'
 origin: The Greek tale of the monster was placed at Joppa itself, Jonah’s harbour. Which side told it first is not known.
 sources: []
 literature: []

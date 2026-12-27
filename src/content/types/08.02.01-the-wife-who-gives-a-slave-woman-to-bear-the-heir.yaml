@@ -21,6 +21,13 @@ variants:
   sure: high
   excerpt: If a man has espoused a votary, and she has given a maid to her husband and she has borne children, afterwards that maid has made herself equal with her mistress, because she has borne children her mistress shall not sell her for money, she shall put a mark upon her and count her among the maidservants.
   excerptFrom: ed-hammurabi
+  sources:
+  - id: jwa-hagar
+    backs: tie
+    says: Law 146, on a wife who gives a slave woman, is set beside Hagar.
+  - id: ed-barton
+    backs: tie
+    says: The law is set beside the biblical passage, with the differences.
 origin: The story turns on a family practice that Babylonian law regulates in very similar terms.
 sources: []
 literature: []

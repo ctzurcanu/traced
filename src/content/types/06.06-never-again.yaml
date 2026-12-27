@@ -11,10 +11,16 @@ hebrew: God promises never again to destroy all life and makes a covenant with e
 greek: Follows the Hebrew closely.
 variants:
 - text: atrahasis
-  where: Tablet III, end
+  where: III vi 48
   says: Enki and the birth goddess settle a new order that limits births instead of sending floods.
   tie: shared
   sure: medium
+  excerpt: establish death for the peoples.
+  excerptFrom: ib-atrahasis
+  sources:
+  - id: frymer-atrahasis
+    backs: tie
+    says: Frymer-Kensky sets the limits on birth in Atrahasis against “be fruitful” in Genesis 9.
 - text: gilgamesh-xi
   where: Tablet XI, 183–194
   says: Ea tells Enlil to punish by lion, wolf, famine or plague, never again by flood.
@@ -36,9 +42,9 @@ variants:
 
     Would that Urra (the Plague god) had risen up and [laid waste] the land.'
   sources:
-  - id: wp-gilgamesh-flood
-    backs: telling
-    says: Ishtar laments her words, and Ea rebukes Enlil.
+  - id: ed-barton
+    backs: tie
+    says: Both stories end with the sign that such a flood shall not come again.
 origin: The settlement after the flood is shared. A sworn covenant with humans and animals has no known earlier parallel.
 literature:
 - lambert-millard

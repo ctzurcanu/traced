@@ -22,10 +22,10 @@ variants:
   tie: shared
   sure: low
   sources:
-  - id: wp-westcar
-    backs: telling
-    says: Ubaoner shapes a crocodile of wax that comes to life in the water. The page does not mention the Bible.
-  excerpt: … he placed one part of the waters of the lake upon the other, and discovered the jewel lying upon a shard
+  - id: noegel-magicians
+    backs: tie
+    says: The lector-priests of the Egyptian tales stand behind the magicians of Exodus.
+  excerpt: And the steward cast in the wax crocodile after him into the water; and, behold! it became a great crocodile seven cubits in length
   excerptFrom: ed-petrie-1
 origin: 'Exodus knows the reputation of Egypt’s lector-priests: its word for the magicians is an Egyptian title.'
 sources: []

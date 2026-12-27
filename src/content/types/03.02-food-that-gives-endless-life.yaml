@@ -16,9 +16,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-adapa
+  - id: ib-genesis-guide
     backs: tie
-    says: Andreasen (1981) lists the test with food among the parallels; Heidel rejected the comparison.
+    says: Adapa gains wisdom but not life, and refuses the food on Ea’s advice, as in the story of the tree of life (D. Callender, R. Gordon).
   excerpt: Offer him food of life, that he may eat of it. They brought it to him, but he did not eat. Waters of life they brought him, but he did not drink.
   excerptFrom: ed-jastrow
 - text: gilgamesh-xi

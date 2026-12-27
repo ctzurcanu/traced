@@ -5,11 +5,13 @@ ref: Psalms 109:1-31
 summary: The one who prays asks that the enemy lose name, house and children.
 variants:
 - text: esarhaddon-treaty
-  where: sections 39–56
+  where: section 94
   says: The gods are called to take name, seed and house from the one who breaks the oath.
   tie: shared
   sure: high
+  excerpt: Just as oil enters your flesh, so may they cause this oath to enter into your flesh and the flesh of your sons.
+  excerptFrom: oracc-corpus
   sources:
-  - id: wp-esarhaddon
-    backs: telling
-    says: The treaty ends in curses by one god after another.
+  - id: yale-8
+    backs: tie
+    says: Some curses in Deuteronomy 28 are almost word for word those of Esarhaddon’s treaty.

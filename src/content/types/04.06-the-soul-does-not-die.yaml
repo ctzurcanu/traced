@@ -23,12 +23,9 @@ variants:
   tie: borrowed
   sure: high
   sources:
-  - id: wp-wisdom
+  - id: kohler-immortality
     backs: tie
-    says: Wisdom 9:15 draws on the language of Plato about the human condition.
-  - id: wp-4macc
-    backs: telling
-    says: 4 Maccabees believes in the immortality of the soul and never mentions resurrection.
+    says: Kohler traces the belief in Wisdom to Greek thought, chiefly Plato.
   excerpt: … the soul is in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable; and that the body is in the very likeness of the human, and mortal, and unintellectual, and multiform, and dissoluble, and changeable.
   excerptFrom: ed-phaedo
 origin: The Greek idea of the immortal soul enters the Bible here, in Alexandria. In Wisdom it is a gift to the righteous, not a property of every soul.

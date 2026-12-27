@@ -21,15 +21,21 @@ variants:
   says: A drought follows Aqhat’s murder; the text speaks of seven years.
   tie: shared
   sure: medium
+  excerpt: 'Seven years long may Baal fail you
+
+    eight years the Rider of the Clouds!'
+  excerptFrom: ib-ktu
   sources:
   - id: wp-aqhat
     backs: telling
     says: A drought of seven years is mentioned, in lines that are hard to read.
 - text: gilgamesh-xi
-  where: Tablet VI
+  where: Tablet VI, 104
   says: Ishtar’s bull would bring seven years of empty husks; grain must be stored first.
   tie: shared
   sure: high
+  excerpt: for seven years let the widow of Uruk gather chaff
+  excerptFrom: ib-gilgamesh
   sources:
   - id: wp-famine-stela
     backs: tie
@@ -40,9 +46,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-famine-stela
+  - id: ed-barton
     backs: tie
-    says: Early translators linked it to Genesis 41; later scholars see a common Near Eastern motif.
+    says: Barton prints the inscription as a parallel to the famine in the story of Joseph.
   excerpt: I am in misery on my throne. My heart is very sore because of the calamity which hath happened, for the Nile hath not come forth for seven years. There is no grain, there are no vegetables, there is no food
   excerptFrom: ed-legends
 origin: A fixed motif of the region. The Egyptian inscription is much later than its setting; it is not proven to be older or later than Genesis.

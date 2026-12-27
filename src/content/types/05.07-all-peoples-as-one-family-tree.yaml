@@ -11,10 +11,12 @@ hebrew: About seventy peoples descend from Shem, Ham and Japheth.
 greek: The Greek adds names, among them Elisa and Kainan.
 variants:
 - text: catalogue-women
-  where: whole poem
+  where: fragment 4
   says: Greek peoples descend from Hellen, son of the flood survivor Deucalion.
   tie: similar
   sure: medium
+  excerpt: And from Hellen the war-loving king sprang Dorus and Xuthus and Aeolus delighting in horses.
+  excerptFrom: ed-hesiod
   sources:
   - id: cambridge-nations
     backs: tie

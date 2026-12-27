@@ -9,6 +9,9 @@ variants:
   says: The city is stormed, its temple is broken into, and its people are carried off.
   tie: shared
   sure: medium
-  excerpt: He has abandoned his cow-pen and has let the breezes haunt his sheepfold.
-  excerptBy: ETCSL
-  excerptFrom: etcsl-222
+  excerpt: In its lofty city gates where walks had been taken, corpses were piled.
+  excerptFrom: ib-lamentations-over-the-destruction-of-ur
+  sources:
+  - id: samet-laments
+    backs: tie
+    says: Samet reports the parallels between the Sumerian city laments and Lamentations.

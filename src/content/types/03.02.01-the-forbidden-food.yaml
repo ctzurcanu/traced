@@ -15,10 +15,12 @@ variants:
   says: A god’s advice about food decides a human’s fate, but the advice is to refuse, and it is obeyed.
   tie: similar
   sure: low
+  excerpt: Food of death they will offer thee to eat; Thou shalt not eat. Water of death they will offer thee to drink; Thou shalt not drink.
+  excerptFrom: ed-barton
   sources:
-  - id: wp-adapa
+  - id: ib-genesis-guide
     backs: tie
-    says: 'Among the parallels listed: a test with food said to be deadly, and a summons before the god.'
+    says: Adapa gains wisdom but not life, and refuses the food on Ea’s advice, as in the story of the tree of life (D. Callender, R. Gordon).
 - text: enki-ninhursag
   where: middle
   says: Enki eats eight plants without leave and is cursed with sickness.
@@ -27,12 +29,23 @@ variants:
   excerpt: Until his dying day, I will never look upon him with life-giving eye.
   excerptBy: ETCSL
   excerptFrom: etcsl-111
+  sources:
+  - id: ib-genesis-guide
+    backs: tie
+    says: Dilmun’s purity and its plants resemble Eden; a resemblance, not a proven debt (J. Blenkinsopp, B. Batto).
 - text: works-days
   where: lines 90–105
   says: The first woman opens the jar, and troubles spread among people.
   tie: similar
   sure: low
   excerpt: For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men; for in misery men grow old quickly. But the woman took off the great lid of the jar with her hands and scattered all these and her thought caused sorrow and mischief to men.
+  sources:
+  - id: powell-bremmer
+    backs: tie
+    says: Bremmer treats Hesiod’s Pandora as a Greek Eve.
+  - id: wajdenbaum
+    backs: tie
+    says: Pandora and Prometheus are set beside Eve and the serpent.
 origin: No earlier text with this plot is known. The parallels share single elements only.
 literature:
 - mettinger

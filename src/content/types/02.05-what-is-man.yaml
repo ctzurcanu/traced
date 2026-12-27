@@ -5,10 +5,14 @@ ref: Psalms 8:1-9
 summary: Humans are a breath, and yet stand almost as high as the gods.
 variants:
 - text: gilgamesh-huwawa
-  where: Yale tablet
+  where: standard version, Tablet II, 234–235
   says: The days of mankind are numbered; whatever they do is only wind.
   tie: shared
   sure: medium
+  excerpt: 'As for man, his days are numbered,
+
+    everything he ever did is only wind.'
+  excerptFrom: ib-gilgamesh
 - text: herodotus
   where: '1.32'
   says: A human life is seventy years, and no day is like another.

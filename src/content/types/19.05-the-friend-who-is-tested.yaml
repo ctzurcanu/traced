@@ -17,10 +17,13 @@ parts:
 greek: “A faithful friend is a strong defense.”
 variants:
 - text: theognis
-  where: lines 73–128, 643–644, 697–698
+  where: section 115
   says: Few companions can be trusted; many are friends over the wine bowl, few in trouble.
   tie: shared
   sure: medium
+  excerpt: Many, for sure, are cup-and-trencher friends, but few a man’s comrades in a grave matter.
+  excerptBy: J. M. Edmonds
+  excerptFrom: topos-theognis
   sources:
   - id: corley
     backs: tie

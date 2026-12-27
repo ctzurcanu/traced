@@ -9,3 +9,7 @@ variants:
   says: The friend tells the sufferer that the godless are paid back in the end, and that he speaks against the gods.
   tie: shared
   sure: high
+  sources:
+  - id: bricker
+    backs: tie
+    says: The dialogue has much in common with Job, without a sign of borrowing.

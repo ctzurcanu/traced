@@ -26,15 +26,21 @@ variants:
   sure: high
   excerpt: If a man a debt has seized him, and he has given his wife, his son, his daughter for the money, or has handed over to work off the debt, for three years they shall work in the house of their buyer or exploiter, in the fourth year he shall fix their liberty.
   excerptFrom: ed-hammurabi
+  sources:
+  - id: wright-hammurabi
+    backs: tie
+    says: The law on a debtor’s son who dies (116) is held to lie behind Exodus 21:20–21.
 - text: ammisaduqa
   where: whole decree
   says: The king cancels debts and frees those enslaved for them.
   tie: shared
   sure: high
+  excerpt: he is released – his freedom is established
+  excerptFrom: westbrook
   sources:
-  - id: wp-jubilee
+  - id: kaplan-jubilee
     backs: tie
-    says: Babylonian kings, Ammi-saduqa among them, decreed “clean slates”; the biblical release is compared with them.
+    says: The edict cancels loans and frees citizens sold for debt; it is compared with Leviticus 25.
 origin: Babylonian kings gave such releases when they wished. The Bible makes them regular, tied to the count of seven years.
 sources: []
 literature: []

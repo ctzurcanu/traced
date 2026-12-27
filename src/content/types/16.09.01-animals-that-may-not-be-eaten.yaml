@@ -10,3 +10,7 @@ variants:
   sure: high
   excerpt: The pig is accounted by the Egyptians an abominable animal; and first, if any of them in passing by touch a pig, he goes into the river and dips himself forthwith in the water together with his garments
   excerptFrom: ed-herodotus
+  sources:
+  - id: frazer-bough
+    backs: tie
+    says: Frazer sets the Jewish and the Egyptian rule on the pig side by side.

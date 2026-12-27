@@ -18,11 +18,17 @@ variants:
   excerpt: Well tended is mankind - the cattle of the god
   excerptBy: W. van den Dungen
   excerptFrom: sofiatopia-merikare
+  sources:
+  - id: bosman-merikare
+    backs: tie
+    says: 'Bosman reads Merikare beside Genesis 1: people in the god’s likeness, with sky, plants, cattle and fish made for them.'
 - text: atrahasis
-  where: Tablet I and Tablet III
+  where: I 359
   says: 'The opposite: human increase disturbs the gods, who finally limit it.'
   tie: similar
   sure: medium
+  excerpt: With their uproar they prevent my sleep.
+  excerptFrom: ib-atrahasis
   sources:
   - id: yale-3
     backs: tie
@@ -32,6 +38,8 @@ variants:
   says: Plants exist for the animals, and the animals for people.
   tie: similar
   sure: medium
+  excerpt: … plants are created for the sake of animals, and animals for the sake of men
+  excerptFrom: ed-politics
 origin: “Be fruitful and multiply” is often read as a deliberate answer to Atrahasis, where human increase is the problem.
 literature:
 - moran

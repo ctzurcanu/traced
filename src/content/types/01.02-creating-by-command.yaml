@@ -15,6 +15,9 @@ variants:
   says: Ptah creates through the plan of his heart and the command of his tongue.
   tie: similar
   sure: medium
+  excerpt: For every word of the god came about through what the heart devised and the tongue commanded.
+  excerptBy: M. Lichtheim
+  excerptFrom: attalus-shabaka
   sources:
   - id: wp-genesis1
     backs: tie
@@ -28,9 +31,9 @@ variants:
   tie: similar
   sure: low
   sources:
-  - id: wp-enuma
-    backs: telling
-    says: Marduk’s spoken command can wreck and create.
+  - id: ib-genesis-guide
+    backs: tie
+    says: Both open with primeval waters and a division of the waters (D. M. Carr, J. Walton).
   excerpt: Speak but the word, and the cloak shall disappear, Speak a second time and the cloak shall return uninjured." Marduk spoke the word, the cloak disappeared, He spoke a second time, the cloak reappeared.
   excerptFrom: ed-enuma
 origin: The nearest match is Egyptian. No route from the Memphis text to Genesis has been shown, so this is marked as similar only.

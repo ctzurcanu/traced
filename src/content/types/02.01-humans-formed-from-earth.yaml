@@ -15,25 +15,25 @@ variants:
   says: Humans are made from clay taken from above the deep.
   tie: shared
   sure: high
+  excerpt: You should knead clay from the top of the abzu
+  excerptFrom: etcsl-112
   sources:
   - id: yale-3
     backs: tie
     says: “Gods fashioning humans from clay” is a common motif that Genesis takes up.
-  excerpt: the senior gods oversaw the work, while the minor gods were bearing the toil
-  excerptBy: ETCSL
-  excerptFrom: etcsl-112
 - text: atrahasis
-  where: Tablet I
+  where: I 225–226
   says: The birth goddess mixes clay with the flesh and blood of a slain god.
   tie: shared
   sure: high
+  excerpt: 'With his flesh and blood
+
+    Nintu mixed the clay.'
+  excerptFrom: ib-atrahasis
   sources:
-  - id: wp-genesis1
+  - id: ib-genesis-guide
     backs: tie
-    says: Genesis 2 has close parallels with Atra-Hasis, among them man made from earth and divine substance.
-  - id: wp-atrahasis
-    backs: telling
-    says: Enki mixes clay with the blood of a killed god.
+    says: In both, humans are made of earth or clay and something divine (D. M. Carr, M. S. Smith, J. Walton).
 - text: enuma-elish
   where: Tablet VI, 25–26
   says: Humans are made from a rebel god’s blood; clay is not mentioned.
@@ -43,21 +43,29 @@ variants:
 
     From his blood he (i.e., Ea) fashioned mankind for the service of the gods, and he set the gods free.'
   sources:
-  - id: wp-enuma
-    backs: telling
-    says: Man is made from the blood of Kingu.
+  - id: ib-genesis-guide
+    backs: tie
+    says: People are made to take over the work of the gods (D. M. Carr).
 - text: works-days
   where: lines 69–82
   says: Hephaistos forms the first woman from clay.
   tie: similar
   sure: medium
   excerpt: Forthwith the famous Lame God moulded clay in the likeness of a modest maid, as the son of Cronos purposed.
+  sources:
+  - id: darshan-woman
+    backs: tie
+    says: Darshan compares the first woman of the Bible with Pandora, and traces both to older stories of people made from clay.
 - text: berossus
   where: in Alexander Polyhistor
   says: A god’s blood is mixed with earth, so humans share in divine understanding.
   tie: shared
   sure: high
   excerpt: '… the deity above-mentioned took off his own head: upon which the other gods mixed the blood, as it gushed out, with the earth; and from whence were formed men. On this account it is that they are rational and partake of divine knowledge.'
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: R. Gmirkin holds that Genesis 1–11 was inspired by Berossus.
 - text: plato
   where: Protagoras 320d–321d
   says: The gods shape living things from earth and fire inside the earth.
@@ -65,6 +73,10 @@ variants:
   sure: medium
   excerpt: … the gods fashioned them out of earth and fire and various mixtures of both elements in the interior of the earth
   excerptFrom: ed-protagoras
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: L. Niesiołowski-Spanò finds the influence of Plato’s writings in Genesis 1–11.
 links:
 - from: atrahasis
   to: enuma-elish

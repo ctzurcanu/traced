@@ -8,3 +8,10 @@ variants:
   says: The terms are written down, sworn by all the people and kept before the god.
   tie: shared
   sure: high
+
+  excerpt: Seal of the god Aššur, king of the gods, lord of the lands — not to be altered; seal of the great ruler, father of the gods — not to be disputed.
+  excerptFrom: oracc-corpus
+  sources:
+  - id: yale-8
+    backs: tie
+    says: The covenant at Sinai follows the form of Hittite and Assyrian treaties.

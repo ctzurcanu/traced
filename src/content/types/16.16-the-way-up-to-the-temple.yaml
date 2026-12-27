@@ -11,3 +11,7 @@ variants:
   sure: medium
   excerpt: I have not committed murder. I have not ordered any man to commit murder for me. I have inflicted pain on no man. I have not robbed the temples of their offerings.
   excerptFrom: ed-budge
+  sources:
+  - id: ib-weinfeld
+    backs: tie
+    says: Weinfeld compares the rules for entering the temple in Psalms 15 and 24 with the Egyptian ones.

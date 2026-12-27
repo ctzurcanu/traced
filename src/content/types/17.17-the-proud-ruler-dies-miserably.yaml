@@ -11,3 +11,7 @@ variants:
   sure: high
   excerpt: … she died an evil death, having become suddenly full of worms while yet alive
   excerptFrom: ed-herodotus
+  sources:
+  - id: zeichmann-worms
+    backs: tie
+    says: 'Zeichmann puts Herodotus’ queen and Antiochus in 2 Maccabees 9 in one pattern: a god punishes with worms.'

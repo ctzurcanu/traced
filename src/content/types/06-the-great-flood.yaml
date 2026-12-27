@@ -15,14 +15,16 @@ hebrew: Two accounts appear to be woven together, with different numbers of anim
 greek: One continuous account; dates in the flood year differ slightly from the Hebrew.
 variants:
 - text: atrahasis
-  where: Tablet III
+  where: III i 20
   says: The oldest full flood story, though the tablet is damaged.
   tie: shared
   sure: high
+  excerpt: Reed fence, reed fence! Brick wall, brick wall!
+  excerptFrom: ib-atrahasis
   sources:
-  - id: wp-flood
+  - id: ib-genesis-guide
     backs: tie
-    says: The Mesopotamian flood myth probably began c. 1880–1595 BC; the Genesis account depends on the Mesopotamian epics.
+    says: The warning, the boat and the gods gathering at the sacrifice closely match Genesis (D. M. Carr, M. S. Smith, J. Blenkinsopp).
 - text: sumerian-flood
   where: columns III–VI
   says: King Ziusudra survives seven days and nights of storm in a great boat.
@@ -42,9 +44,9 @@ variants:
 
     The Sun-god came forth, shedding light over heaven and earth.'
   sources:
-  - id: wp-eridu
+  - id: yale-4
     backs: tie
-    says: “Striking parallels”; researchers have long assumed influence on the Hebrew Bible.
+    says: 'The Sumerian story has the same order: a divine decision, an ark, a bird sent out, an altar and a blessing.'
 - text: ugarit-flood
   where: whole tablet
   says: The survivor tells his own story, as in Gilgamesh.
@@ -53,6 +55,10 @@ variants:
   excerpt: Release a bird and it will find the shore for you!
   excerptBy: G. Darshan, after A. Cavigneaux
   excerptFrom: darshan-web
+  sources:
+  - id: darshan-web
+    backs: tie
+    says: Darshan compares the birds sent out in the Ugarit tablet and in Genesis 8.
 - text: gilgamesh-xi
   where: Tablet XI
   says: The fullest and best-preserved Mesopotamian account.
@@ -87,9 +93,9 @@ variants:
   sure: high
   excerpt: In his time happened a great Deluge; the history of which is thus described. The Deity, Cronus, appeared to him in a vision, and warned him that upon the 15th day of the month Daesius there would be a flood, by which mankind would be destroyed.
   sources:
-  - id: wp-berossus
-    backs: telling
-    says: His flood closely resembles that of Gilgamesh.
+  - id: gnuse-greek
+    backs: tie
+    says: R. Gmirkin holds that Genesis 1–11 was inspired by Berossus.
 links:
 - from: atrahasis
   to: gilgamesh-xi

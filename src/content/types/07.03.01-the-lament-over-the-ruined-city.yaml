@@ -28,9 +28,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ur-lament
+  - id: ib-filarski
     backs: tie
-    says: The Book of Lamentations is similar in style and theme; P. Alexander compares single lines.
+    says: Filarski finds shared images (silent music, broken pots, foxes in the ruins) but thinks direct borrowing unlikely.
   excerpt: “Let not my city be destroyed,” I implored them.
   excerptBy: ETCSL
   excerptFrom: etcsl-222

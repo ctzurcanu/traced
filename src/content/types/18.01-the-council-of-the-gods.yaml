@@ -23,14 +23,16 @@ hebrew: “God stands in the divine assembly; He judges among the gods” and te
 greek: “God stood in the assembly of gods.”
 variants:
 - text: baal-cycle
-  where: KTU 1.2 i
+  where: KTU 1.2 I
   says: The sons of El sit at their meal in council when Sea’s messengers arrive.
   tie: shared
   sure: high
+  excerpt: Now the gods were seated at a meal, the Holy One’s children were dining.
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-council
+  - id: smith-monotheism
     backs: tie
-    says: Ugaritic texts give a detailed picture of the council; Psalm 82, 1 Kings 22 and Job 1–2 are read as such scenes.
+    says: Psalm 82 is read against the council of El at Ugarit.
 - text: enuma-elish
   where: tablets III–IV
   says: The gods meet at a banquet and give Marduk supreme rule.

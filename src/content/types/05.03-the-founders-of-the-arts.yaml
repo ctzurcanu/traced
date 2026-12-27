@@ -16,18 +16,21 @@ variants:
   tie: similar
   sure: medium
   sources:
-  - id: wp-apkallu
+  - id: mdpi-watchers
     backs: telling
-    says: The seven sages and their figures in the ritual.
+    says: Arts and skills came from the sages before the flood.
 - text: berossus
   where: Book 1
   says: Oannes comes from the sea and teaches writing, building, law and farming.
   tie: similar
   sure: medium
+  excerpt: … he gave them an insight into letters and sciences, and arts of every kind. He taught them to construct houses, to found temples, to compile laws
+  excerptBy: I. P. Cory
+  excerptFrom: ed-smith
   sources:
-  - id: wp-apkallu
+  - id: mdpi-watchers
     backs: telling
-    says: Oannes gave people “letters and sciences, and every kind of art”.
+    says: Oannes comes out of the sea and teaches people the arts of civilised life.
 - text: plato
   where: Protagoras 321c–d
   says: Prometheus steals fire and the crafts of the gods and gives them to man.

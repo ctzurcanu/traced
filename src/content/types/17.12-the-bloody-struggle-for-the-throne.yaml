@@ -5,7 +5,10 @@ ref: 2 Samuel 15:1-12
 summary: Brothers, sons and generals kill each other for the crown.
 variants:
 - text: herodotus
-  where: 1.8–12; 3.61–79
+  where: '1.12'
   says: Kings are killed and replaced by guards, wives, brothers and pretenders.
   tie: similar
   sure: high
+
+  excerpt: … while Candaules was sleeping, Gyges came privily up to him and slew him, and he obtained both his wife and his kingdom
+  excerptFrom: ed-herodotus

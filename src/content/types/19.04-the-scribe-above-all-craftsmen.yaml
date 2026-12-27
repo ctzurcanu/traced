@@ -15,10 +15,16 @@ variants:
   says: The smith stinks, the potter is under the earth while alive; “there is no trade without a master, except the scribe’s”.
   tie: shared
   sure: high
+  excerpt: 'The small potter is under his earth
+
+    even when he is stood among the living. … Look, there is no profession free of directors,
+
+    except the scribe - he IS the director.'
+  excerptFrom: ucl-trades
   sources:
-  - id: wp-trades
-    backs: tie
-    says: Sirach 38:24–39:11 is said to refer to it.
+  - id: ucl-trades
+    backs: telling
+    says: The text in translation.
 origin: An Egyptian school classic. Ben Sira keeps the plan, but speaks of the craftsmen with respect.
 sources: []
 literature: []

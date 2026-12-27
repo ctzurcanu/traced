@@ -20,10 +20,16 @@ hebrew: Jael gives Sisera milk and drives a tent peg through his temple.
 greek: The same story.
 variants:
 - text: aqhat
-  where: KTU 1.19 iv
+  where: KTU 1.19 IV
   says: A sister goes disguised with a hidden blade to her brother’s killer and gives him wine; the tablet breaks off.
   tie: similar
   sure: high
+  excerpt: she slipped a dagger into its sheath, tucked a blade inside her scabbard, and over all of it she draped a woman’s dress.
+  excerptFrom: ib-ktu
+  sources:
+  - id: mcdonnell-aqhat
+    backs: tie
+    says: McDonnell compares the wine served to the killer with Jael and with Judith.
 origin: 'No earlier text with the whole pattern was found. Judith is a deliberate retelling: the song, the tent and the head are all there again.'
 sources: []
 literature: []

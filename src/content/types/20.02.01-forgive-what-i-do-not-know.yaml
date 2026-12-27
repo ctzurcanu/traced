@@ -25,10 +25,12 @@ hebrew: “Create in me a clean heart, O God.”
 greek: The same (Psalm 50 in the Greek count).
 variants:
 - text: mursili-prayers
-  where: second prayer
+  where: §2
   says: The king asks which sin has brought the plague and confesses what he finds.
   tie: similar
   sure: medium
+  excerpt: Let the reason Hatti is wasting away be established by an oracle
+  excerptFrom: ib-mursili
   sources:
   - id: collector-plague
     backs: telling

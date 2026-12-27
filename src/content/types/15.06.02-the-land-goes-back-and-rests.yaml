@@ -8,10 +8,12 @@ variants:
   says: A king cancels debts and frees those sold for them.
   tie: shared
   sure: high
+  excerpt: He shall not collect the barley or silver according to the tablet.
+  excerptFrom: westbrook
   sources:
-  - id: wp-jubilee
+  - id: kaplan-jubilee
     backs: tie
-    says: The page names such royal decrees as forerunners of the biblical years of release.
+    says: The edict cancels loans and frees citizens sold for debt; it is compared with Leviticus 25.
 - text: plato
   where: Laws 741b
   says: The lot that each family received is holy and must not be bought or sold.
@@ -19,3 +21,7 @@ variants:
   sure: high
   excerpt: … do not disparage the small and modest proportions of the inheritances which you received in the distribution, by buying and selling them to one another.
   excerptFrom: ed-laws
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: R. Gmirkin and P. Wajdenbaum connect biblical laws with Plato’s Laws.

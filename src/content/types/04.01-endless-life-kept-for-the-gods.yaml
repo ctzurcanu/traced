@@ -16,9 +16,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-gilgamesh
-    backs: telling
-    says: When the gods made humans, they gave them death and kept life in their own hands.
+  - id: yale-4
+    backs: tie
+    says: The search for endless life in Gilgamesh is turned aside in the story of Eden.
   excerpt: The life that thou seekest thou wilt not find. When the gods created man They fixed death for mankind. Life they took in their own hand.
   excerptFrom: ed-mackenzie
 - text: adapa
@@ -27,9 +27,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-adapa
+  - id: ib-genesis-guide
     backs: tie
-    says: Ea gave Adapa wisdom but not eternal life; early scholars saw a likeness to Adam, Heidel did not.
+    says: Adapa gains wisdom but not life, and refuses the food on Ea’s advice, as in the story of the tree of life (D. Callender, R. Gordon).
   excerpt: Offer him food of life, that he may eat of it. They brought it to him, but he did not eat. Waters of life they brought him, but he did not drink.
   excerptFrom: ed-jastrow
 origin: Wisdom gained and immortality missed is exactly the pairing in Adapa. This is one of the firmer thematic links in Genesis 2–3.

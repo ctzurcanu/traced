@@ -15,10 +15,13 @@ variants:
   says: The hungry gods smell the offering and gather like flies.
   tie: shared
   sure: high
+  excerpt: gathered like flies over the offering
+  excerptBy: S. Dalley
+  excerptFrom: gvsu-atrahasis
   sources:
-  - id: wp-atrahasis
-    backs: telling
-    says: The starving gods swarm around the offering like flies.
+  - id: ib-genesis-guide
+    backs: tie
+    says: The warning, the boat and the gods gathering at the sacrifice closely match Genesis (D. M. Carr, M. S. Smith, J. Blenkinsopp).
 - text: sumerian-flood
   where: column V
   says: Ziusudra offers an ox and a sheep to the sun god.
@@ -30,9 +33,9 @@ variants:
 
     The king sacrifices an ox, a sheep he slaughters(?).'
   sources:
-  - id: wp-eridu
-    backs: telling
-    says: Ziusudra sacrifices an ox and a sheep.
+  - id: yale-4
+    backs: tie
+    says: 'The Sumerian story has the same order: a divine decision, an ark, a bird sent out, an altar and a blessing.'
 - text: gilgamesh-xi
   where: Tablet XI, 156–162
   says: The gods smell the sweet savour and crowd around like flies.

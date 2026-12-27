@@ -17,6 +17,9 @@ variants:
   says: A commander sacrifices his daughter so that the war can go on.
   tie: similar
   sure: high
+  excerpt: In our perplexity, we asked Calchas, the seer, and he answered that we should sacrifice my own child Iphigenia to Artemis, whose home is in this land, and we would sail and sack the Phrygians’ capital if we sacrificed her, but if we did not, these things would not happen.
+  excerptBy: E. P. Coleridge
+  excerptFrom: ed-iph-aulis
   sources:
   - id: wp-iphigenia
     backs: tie

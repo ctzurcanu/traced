@@ -24,9 +24,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ur-lament
-    backs: telling
-    says: Patron deities abandon their temples; the bull of Eridug leaves his.
+  - id: yale-20
+    backs: tie
+    says: Ezekiel’s vision draws on Near Eastern traditions of gods who leave their cities.
   excerpt: He has abandoned his cow-pen and has let the breezes haunt his sheepfold.
   excerptBy: ETCSL
   excerptFrom: etcsl-222
@@ -36,9 +36,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-mesha
-    backs: telling
-    says: Chemosh was angry with his land.
+  - id: rollston-mad
+    backs: tie
+    says: Kemosh’s anger with his land is set beside the anger of Yahweh in 2 Kings.
   excerpt: Omri was king of Israel, and oppressed Moab during many days, and Chemosh was angry with his aggressions.
   excerptBy: J. King (1878)
   excerptFrom: wp-mesha

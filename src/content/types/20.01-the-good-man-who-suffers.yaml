@@ -26,12 +26,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-ludlul
+  - id: bricker
     backs: tie
-    says: Called the “Babylonian Book of Job”.
-  - id: wp-job
-    backs: tie
-    says: It is impossible to tell whether any of the parallel texts influenced the author.
+    says: The poem has been called the Babylonian Job, though the name does Job less than justice.
   excerpt: He who lives at evening is dead in the morning.
   excerptBy: H. Rawlinson, in G. A. Barton, Archaeology and the Bible
   excerptFrom: whe-ludlul
@@ -41,9 +38,9 @@ variants:
   tie: shared
   sure: high
   sources:
-  - id: wp-theodicy
+  - id: bricker
     backs: tie
-    says: Similar to Job in form and theme.
+    says: The poem has much in common with Job and with Psalms 37, 49 and 73, without a sign of borrowing.
   excerpt: behold my grief—help me, look on my distress; know it.
   excerptBy: W. G. Lambert
   excerptFrom: wp-theodicy

@@ -23,19 +23,26 @@ variants:
   says: Danel, who has no son, makes offerings for days; El blesses him and Aqhat is born.
   tie: shared
   sure: medium
+  excerpt: so he may have a son within his house
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-aqhat
-    backs: telling
-    says: Danel has no son; after six days of offerings Baal asks El for one, and Aqhat is born.
+  - id: smith-ugarit
+    backs: tie
+    says: The story of Danel and Aqhat is set beside Genesis 12–35.
+  - id: noegel-kirtu
+    backs: tie
+    says: Cites Kim, who finds one pattern in the stories of Aqhat, Kirta and Hannah.
 - text: kirta
   where: Kirta, tablets 1–2
   says: The king’s line has died out; El promises him children.
   tie: shared
   sure: medium
+  excerpt: will bear seven sons to you
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-kirta
+  - id: noegel-kirtu
     backs: tie
-    says: F. M. Cross compares Kirta with Abraham, who is blessed, promised a son and helped in war.
+    says: Cites Kim, who finds one pattern in the stories of Aqhat, Kirta and Hannah.
 origin: A set scene of Syria and Canaan, told in both Ugaritic epics about kings and in the Bible about ancestors and prophets.
 sources: []
 literature: []

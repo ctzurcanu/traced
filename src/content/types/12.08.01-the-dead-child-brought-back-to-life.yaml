@@ -9,15 +9,26 @@ variants:
   says: A dead woman is fought free from Death and given back to her family.
   tie: similar
   sure: medium
+  excerpt: 'But how ... how didst thou win her to the light?
+
+    I fought for life with Him I needs must fight.
+
+    With Death thou hast fought! But where?
+
+    Among his dead I lay, and sprang and gripped him as he fled.'
+  excerptBy: G. Murray
+  excerptFrom: ed-alcestis
   sources:
-  - id: wp-alcestis
+  - id: ed-alcestis
     backs: telling
-    says: Heracles brings Alcestis back from death.
+    says: Heracles fights Death and brings Alcestis back.
 - text: plato
   where: Republic 614b
   says: A man killed in battle comes back to life on his pyre.
   tie: similar
   sure: medium
+  excerpt: … on the twelfth day, as he was lying on the funeral pile, he returned to life and told them what he had seen in the other world.
+  excerptFrom: ed-republic
   sources:
   - id: wp-myth-er
     backs: telling

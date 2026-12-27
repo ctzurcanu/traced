@@ -11,14 +11,16 @@ hebrew: Noah, a righteous man, is told directly.
 greek: Follows the Hebrew closely.
 variants:
 - text: atrahasis
-  where: Tablet III
+  where: III i 20
   says: Enki speaks to the reed wall so as not to break his oath.
   tie: shared
   sure: high
+  excerpt: Reed fence, reed fence! Brick wall, brick wall!
+  excerptFrom: ib-atrahasis
   sources:
-  - id: wp-atrahasis
-    backs: telling
-    says: Enki speaks to the wall of the reed hut so as not to break his oath.
+  - id: ib-genesis-guide
+    backs: tie
+    says: Ea’s warning to one man closely matches the flood story of Genesis (D. M. Carr, M. S. Smith).
 - text: sumerian-flood
   where: columns III–IV
   says: Humble King Ziusudra hears a voice at a wall.
@@ -60,9 +62,9 @@ variants:
   sure: high
   excerpt: The Deity, Cronus, appeared to him in a vision, and warned him that upon the 15th day of the month Daesius there would be a flood, by which mankind would be destroyed.
   sources:
-  - id: wp-berossus
-    backs: telling
-    says: Xisouthros, the tenth king, is the hero of the flood.
+  - id: gnuse-greek
+    backs: tie
+    says: R. Gmirkin holds that Genesis 1–11 was inspired by Berossus.
 links:
 - from: atrahasis
   to: gilgamesh-xi

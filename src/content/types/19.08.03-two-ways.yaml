@@ -5,7 +5,14 @@ ref: Psalms 1:1-6
 summary: The just are like a tree by the water, the wicked like chaff.
 variants:
 - text: amenemope
-  where: chapter 4
+  where: '6.8'
   says: The hot-tempered man is a tree that ends as firewood; the silent man is a tree that bears fruit in a meadow.
   tie: shared
   sure: high
+
+  excerpt: like a large, leafy tree planted in fertile ground.
+  excerptFrom: ib-amenemope
+  sources:
+  - id: yale-21
+    backs: tie
+    says: The Egyptian teaching of Amenemope shows tremendous parallels with Proverbs.

@@ -11,23 +11,27 @@ hebrew: The sons of God take daughters of men; the Nephilim and the famous heroe
 greek: The “sons of God” become “angels of God” in 6:2 in this manuscript, and the Nephilim become giants.
 variants:
 - text: baal-cycle
-  where: throughout
+  where: KTU 1.17 VI
   says: “Sons of El” is the regular name for the gods as a group.
   tie: shared
   sure: high
+  excerpt: alongside El’s sons you will tally months.
+  excerptFrom: ib-ktu
   sources:
-  - id: wp-sons
-    backs: tie
-    says: “In Ugaritic, a cognate phrase is bn ’il.”
+  - id: smith-ugarit
+    backs: telling
+    says: The Ugaritic texts speak of the gods as a divine family.
 - text: gilgamesh-ob
-  where: prologue tradition
+  where: standard version, Tablet I, 48
   says: Gilgamesh, a goddess’s son, is more god than man.
   tie: similar
   sure: medium
+  excerpt: two-thirds of him god but a third of him human.
+  excerptFrom: ib-gilgamesh
   sources:
-  - id: wp-sons
+  - id: ed-king
     backs: tie
-    says: S. Parker links it with myths of women who bear heroes to minor gods, as in Gilgamesh.
+    says: King sets the hero, two-thirds god and one-third man, beside the Nephilim of Genesis 6.
 - text: works-days
   where: lines 156–173
   says: A generation of half-divine heroes comes before our own.
@@ -35,18 +39,18 @@ variants:
   sure: medium
   excerpt: … made yet another, the fourth, upon the fruitful earth, which was nobler and more righteous, a god-like race of hero-men who are called demi-gods, the race before our own, throughout the boundless earth.
   sources:
-  - id: wp-works-days
-    backs: telling
-    says: The heroes are demigods who fell at Thebes and Troy.
+  - id: powell-bremmer
+    backs: tie
+    says: Jewish stories of the fallen angels are said to reflect Hesiod and the lost war of the Titans.
 - text: catalogue-women
   where: fragment 204
   says: Zeus plans the war that ends the age of marriages between gods and mortals.
   tie: similar
   sure: medium
   sources:
-  - id: wp-sons
+  - id: gnuse-greek
     backs: tie
-    says: R. Hendel sees parallels with the Hesiodic traditions, where Zeus wipes out the demigods.
+    says: Some scholars trace the genealogies of Genesis 1–11 to the Catalogue of Women.
   excerpt: Zeus who thunders on high was meditating marvellous deeds, even to mingle storm and tempest over the boundless earth
   excerptFrom: ed-hesiod
 origin: The phrase “sons of God” is Canaanite. The story itself is closest to Greek tradition of about the same age; both may go back to an older Near Eastern one.

@@ -5,6 +5,7 @@
  */
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import ReferenceSources from '../../components/ReferenceSources.astro';
+import QuotedSources from '../../components/QuotedSources.astro';
 import ReferenceTotals from '../../components/ReferenceTotals.astro';
 import { partTotal, partTotals } from '../../lib/reference-totals';
 import { olderPassageCount } from '../../lib/types';
@@ -22,6 +23,7 @@ const { part } = Astro.props;
 	</p>
 	<ReferenceTotals books={partTotals(part)} unit="Book" />
 	<ReferenceSources books={partTotals(part)} />
+	<QuotedSources />
 	<h2>Sources of the texts, maps and dates</h2>
 	<ul>
 		<li><strong>English:</strong> Berean Standard Bible (BSB), public domain. Section headings from the same.</li>

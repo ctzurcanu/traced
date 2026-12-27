@@ -23,9 +23,9 @@ variants:
   tie: similar
   sure: high
   sources:
-  - id: wp-eden
-    backs: telling
-    says: 'Dilmun: “a paradisaical abode of the immortals, where sickness and death were unknown”.'
+  - id: ed-barton
+    backs: tie
+    says: Barton says that these lines recall Isaiah 11:6–9.
   excerpt: The lion did not slay, the wolf was not carrying off lambs
   excerptBy: ETCSL
   excerptFrom: etcsl-111

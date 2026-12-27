@@ -11,19 +11,27 @@ hebrew: Cherubim and a turning, flaming sword guard the way to the tree of life.
 greek: God settles the man opposite the garden, then posts the cherubim.
 variants:
 - text: assyrian-kings
-  where: palace gates
+  where: inscriptions of Sargon II
   says: Colossal winged bulls and lions with human heads stand at palace and temple gates.
   tie: shared
   sure: medium
+  excerpt: I set up in its entrances statues of lions, šēdu, and lamassu, whose features are very skillfully wrought and which are clothed with splendor, and I erected them there as objects of wonder for the people.
+  excerptFrom: oracc-corpus
   sources:
-  - id: wp-cherub
+  - id: sayce-hebrews
     backs: tie
-    says: The word cherub has been linked with Assyrian names for the winged guardians at temple and palace gates.
+    says: Sayce holds that the cherubim came from Babylonia.
 - text: gilgamesh-xi
   where: Tablet IX
   says: Scorpion-beings guard the mountain gate on the way to the jewelled garden.
   tie: similar
   sure: medium
+  excerpt: Scorpion-men guard its gate, Of terror-inspiring aspect, whose appearance is deadly, Of awful splendor, shattering mountains. At sunrise and sunset they keep guard over the sun.
+  excerptFrom: ed-jastrow
+  sources:
+  - id: ib-dyssel
+    backs: tie
+    says: 'Dyssel links the scorpion-beings with the cherubim: both guard a forbidden place.'
 origin: The word cherub is related to Akkadian names for protective spirits. The flaming sword has no exact parallel.
 literature:
 - day

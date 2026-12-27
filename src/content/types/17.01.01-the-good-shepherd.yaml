@@ -23,14 +23,16 @@ hebrew: “The Lord is my shepherd.”
 greek: “Your cup makes me drunk like the best wine.”
 variants:
 - text: hammurabi
-  where: prologue
+  where: epilogue
   says: “I am Hammurabi, the shepherd, called by Enlil.”
   tie: shared
   sure: high
+  excerpt: Marduk gave me to shepherd the black-headed race, whom Bêl had assigned me. I did not forget, I did not neglect, I found for them safe pastures
+  excerptFrom: ed-johns
   sources:
-  - id: wp-hammurabi
-    backs: telling
-    says: In the prologue the king calls himself a shepherd.
+  - id: yale-20
+    backs: tie
+    says: The ruler as shepherd, as in Ezekiel 34, is a very common Near Eastern image.
 - text: plato
   where: Statesman 271e
   says: A god was once the shepherd of mankind; the king is compared with a shepherd.
@@ -38,6 +40,10 @@ variants:
   sure: high
   excerpt: In those days God himself was their shepherd, and ruled over them, just as man, who is by comparison a divine being, still rules over the lower animals.
   excerptFrom: ed-statesman
+  sources:
+  - id: westenholz-shepherd
+    backs: tie
+    says: Westenholz treats Plato’s shepherd ruler, from the Republic, and the biblical shepherds in one study.
 - text: iliad
   where: passim
   says: Agamemnon and other kings are called shepherds of the people.
@@ -45,6 +51,10 @@ variants:
   sure: high
   excerpt: King Mercury gave it to Pelops, the mighty charioteer, and Pelops to Atreus, shepherd of his people
   excerptFrom: ed-iliad
+  sources:
+  - id: westenholz-shepherd
+    backs: tie
+    says: Westenholz follows the shepherd king from Mesopotamia to Homer and to the Bible, Psalm 23 included.
 origin: A title of gods and kings in Mesopotamia from the 3rd millennium BC on.
 sources: []
 literature: []

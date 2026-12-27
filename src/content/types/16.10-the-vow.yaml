@@ -4,7 +4,14 @@ status: draft
 summary: Someone promises the god a gift or a way of life, and must keep it.
 variants:
 - text: kirta
-  where: KTU 1.14 iv; 1.15 iii
+  where: KTU 1.14 IV
   says: A king vows gold to the goddess, forgets, and falls ill.
   tie: shared
   sure: high
+
+  excerpt: If Hurraya to my house I take, if I bring the girl into my court, twice her weight I will give in silver.
+  excerptFrom: ib-ktu
+  sources:
+  - id: sasson-jsb
+    backs: tie
+    says: Sasson names the king’s rash vow among the parallels to biblical stories.

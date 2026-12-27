@@ -10,3 +10,7 @@ variants:
   sure: high
   excerpt: If a man has stolen ox or sheep or ass, or pig, or ship, whether from the temple or the palace, he shall pay thirtyfold
   excerptFrom: ed-hammurabi
+  sources:
+  - id: westbrook
+    backs: tie
+    says: The laws on theft are set side by side.

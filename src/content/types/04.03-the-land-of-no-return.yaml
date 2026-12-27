@@ -29,10 +29,15 @@ variants:
   says: The house whose entrants cannot leave, the road without return; dust is their food; they see no light.
   tie: shared
   sure: high
+  excerpt: To the road from which there is no return, when once it has been trodden. To the house whose inhabitants are deprived of light. The place where dust is their nourishment, their food clay. They have no light, dwelling in dense darkness.
+  excerptFrom: ed-jastrow
   sources:
-  - id: wp-sheol
+  - id: ed-barton
     backs: tie
-    says: The Babylonian underworld is similar; the bolted gates are compared with Jonah 2:6.
+    says: Barton finds the poem closely parallel to Isaiah 14:9–11 and Ezekiel 32:21–31.
+  - id: ed-jastrow
+    backs: tie
+    says: Two chapters, in Isaiah and in Ezekiel, are said to show the same view of the dead.
 - text: odyssey
   where: '11'
   says: The dead are shadows without strength.

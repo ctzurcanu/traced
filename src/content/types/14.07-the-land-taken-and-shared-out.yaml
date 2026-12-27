@@ -11,8 +11,19 @@ variants:
   excerpt: And Chemosh said to me, Go take Nebo against Israel
   excerptBy: J. King (1878)
   excerptFrom: wp-mesha
+  sources:
+  - id: ed-barton
+    backs: telling
+    says: The whole inscription in translation.
 - text: plato
   where: Laws 745
   says: The land is divided by lot among the tribes, and each lot belongs to a god.
   tie: similar
   sure: high
+
+  excerpt: … they shall assign twelve lots to twelve Gods, and call them by their names, and dedicate to each God their several portions, and call the tribes after them
+  excerptFrom: ed-laws
+  sources:
+  - id: gnuse-greek
+    backs: tie
+    says: R. Gmirkin and P. Wajdenbaum connect biblical laws with Plato’s Laws.

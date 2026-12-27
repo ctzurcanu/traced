@@ -16,9 +16,9 @@ variants:
   tie: shared
   sure: medium
   sources:
-  - id: wp-king-list
-    backs: telling
-    says: Eight kings in five cities ruled 241,200 years before the flood.
+  - id: ib-genesis-guide
+    backs: tie
+    says: The line before the flood in Genesis runs parallel to a list of rulers before the flood; the exact source is unclear (J. Day, J. Hutzli).
   excerpt: In Eridug, Alulim became king; he ruled for 28800 years.
   excerptBy: ETCSL
   excerptFrom: etcsl-211

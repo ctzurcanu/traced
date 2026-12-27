@@ -20,16 +20,21 @@ variants:
   says: Animals talk and teach in many of his sayings.
   tie: shared
   sure: low
+  excerpt: A [leopard] does not greet a gazelle except to suck its blood.
+  excerptBy: J. M. Lindenberger
+  excerptFrom: posen-ahiqar
   sources:
-  - id: wp-ahiqar
-    backs: tie
-    says: Some of his sayings resemble Proverbs.
+  - id: posen-ahiqar
+    backs: telling
+    says: The Aramaic sayings from Elephantine in translation.
 - text: aristotle
-  where: History of Animals 9.38–40
+  where: History of Animals
   says: Ants and bees are the workers among the animals and have no master over them.
   tie: borrowed
   sure: low
   passage: Proverbs 6:6-11
+  excerpt: The most laborious of all insects, if compared with the rest, are the tribes of ants and bees, with the hornets, wasps, and their other congeners. Some of the spiders are more neat, graceful, and skilful than others in their mode of life. Every one may see the diligence of the ant
+  excerptFrom: ed-animals
   sources:
   - id: bltn-bee
     backs: tie

@@ -4,14 +4,17 @@ status: draft
 summary: One who killed without intent is safe in a holy place or an appointed town.
 variants:
 - text: draco
-  where: law on homicide
+  where: law on homicide, quoted in Demosthenes 23.53
   says: Killing with intent and without intent are judged differently.
   tie: shared
   sure: medium
+  excerpt: If a man kill another unintentionally in an athletic contest, or overcoming him in a fight on the highway, or unwittingly in battle … he shall not go into exile
+  excerptBy: J. H. Vince
+  excerptFrom: ed-dem-23
   sources:
-  - id: wp-draco
+  - id: ed-dem-23
     backs: telling
-    says: The law told intentional from unintentional homicide.
+    says: Demosthenes quotes the statutes and names Draco as their author.
 - text: oresteia
   where: Eumenides
   says: A killer holds on to the statue of a goddess until a court has judged him.
@@ -24,10 +27,12 @@ variants:
     backs: telling
     says: Orestes flees to Athens and is tried and acquitted there.
 - text: plato
-  where: Laws 865a–869e
+  where: Laws 869e
   says: One who kills without intent is purified and must stay away for a time.
   tie: similar
   sure: high
+  excerpt: … let the perpetrator of the deed undergo a purification and remain in exile for a year
+  excerptFrom: ed-laws
   sources:
   - id: vridar-homicide
     backs: tie

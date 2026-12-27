@@ -25,16 +25,28 @@ variants:
   says: Wisdom is precious to the gods; she is set in heaven, for the lord of the holy ones raised her up.
   tie: shared
   sure: medium
+  excerpt: 'Indeed, she is precious to the gods;
+
+    her kingdom is et[er]nal.'
+  excerptBy: J. M. Lindenberger
+  excerptFrom: posen-ahiqar
+  sources:
+  - id: posen-ahiqar
+    backs: telling
+    says: The Aramaic sayings from Elephantine in translation.
 - text: isis
   where: hymns in the first person
   passage: Wisdom 7:22-8:1
   says: 'Isis says of herself: I gave laws, I parted earth from heaven, I ordered the course of sun and moon.'
   tie: shared
   sure: medium
+  excerpt: I laid down laws for men and legislated what no one can alter. … I separated earth from sky. … I arranged the course of the sun and moon.
+  excerptBy: G. H. R. Horsley
+  excerptFrom: harland-isis
   sources:
-  - id: wp-wisdom
-    backs: tie
-    says: The author of Wisdom uses the imagery of Isis to portray Wisdom as a divine woman.
+  - id: harland-isis
+    backs: telling
+    says: The hymn from Kyme, which goes back to an older text at Memphis.
 origin: The Egyptian goddess of right order, Maat, is often named as the model of Proverbs 8. The hymns of Isis are later and bear on Sirach 24 and Wisdom.
 sources: []
 literature: []

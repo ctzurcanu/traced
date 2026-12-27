@@ -20,19 +20,21 @@ variants:
   says: Hammurabi stands before Shamash, god of justice; the gods called him to give justice to the land.
   tie: shared
   sure: medium
+  excerpt: That the great should not oppress the weak, to counsel the widow and orphan, in Babylon, the city of Anu and Bêl, I raised up its head
+  excerptFrom: ed-johns
   sources:
-  - id: wp-hammurabi
+  - id: yale-10
     backs: tie
-    says: The consensus is that the similarities with the laws of Moses come from shared traditions.
+    says: In Israel God is the author of the laws; elsewhere it is the king.
 - text: ur-nammu
   where: prologue
   says: The king sets justice in the land by the power of the gods.
   tie: shared
   sure: medium
   sources:
-  - id: wp-ur-nammu
-    backs: telling
-    says: The prologue tells how the king protected orphan and widow and fixed the weights.
+  - id: ib-hallo-law
+    backs: tie
+    says: 'Hallo: the oldest known collection of laws of its kind, with clauses strikingly close to those of the Bible; it also sets fair weights.'
   excerpt: establish equity in the land
   excerptBy: S. N. Kramer
   excerptFrom: wp-ur-nammu

@@ -34,10 +34,13 @@ variants:
   says: Omri oppressed Moab “because Chemosh was angry with his land”.
   tie: shared
   sure: high
+  excerpt: Omri was king of Israel, and oppressed Moab during many days, and Chemosh was angry with his aggressions.
+  excerptBy: J. King (1878)
+  excerptFrom: wp-mesha
   sources:
-  - id: wp-mesha
-    backs: telling
-    says: Mesha says Omri oppressed Moab because Chemosh was angry with his land.
+  - id: rollston-mad
+    backs: tie
+    says: Kemosh’s anger with his land is set beside the anger of Yahweh in 2 Kings.
 origin: Reading history as the work of an angry god is shared by Israel, Moab and Babylon. Judging a whole line of kings by one sanctuary is shared with Babylon.
 sources: []
 literature: []
