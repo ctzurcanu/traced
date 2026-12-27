@@ -3,7 +3,10 @@ tradition: Egyptian
 language: Egyptian
 start: -1990
 end: -1700
-when: composed late Twelfth Dynasty or later; copy c. 1250 BC
+when: late Twelfth Dynasty or later
+evidence:
+  kind: copy
+  source: wp-ipuwer
 disputed: true
 place:
   name: Memphis
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Ipuwer Papyrus”
   url: https://en.wikipedia.org/wiki/Ipuwer_Papyrus
   reproduced: false
+oldest:
+  when: the one papyrus, c. 1250 BC
+  place: Memphis

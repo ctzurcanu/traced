@@ -1,8 +1,8 @@
-number: '3.2.1'
+number: 3.2.1
 title: The forbidden food
 status: draft
 ref: Genesis 2:16-17; 3:1-13
-summary: A first couple may eat everything except one thing, and they eat it.
+summary: Someone is warned not to eat one thing, and life or death hangs on it.
 parts:
 - one prohibition
 - persuasion to break it
@@ -24,14 +24,15 @@ variants:
   says: Enki eats eight plants without leave and is cursed with sickness.
   tie: similar
   sure: low
-  sources: []
+  excerpt: Until his dying day, I will never look upon him with life-giving eye.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-111
 - text: works-days
   where: lines 90–105
   says: The first woman opens the jar, and troubles spread among people.
   tie: similar
   sure: low
   excerpt: For ere this the tribes of men lived on earth remote and free from ills and hard toil and heavy sickness which bring the Fates upon men; for in misery men grow old quickly. But the woman took off the great lid of the jar with her hands and scattered all these and her thought caused sorrow and mischief to men.
-  sources: []
 origin: No earlier text with this plot is known. The parallels share single elements only.
 literature:
 - mettinger

@@ -2,3 +2,20 @@ number: '17.7'
 title: The limits of the king
 status: draft
 summary: A king may not have too many horses, wives or treasures, and stands under the law.
+variants:
+- text: plato
+  where: Laws 715d
+  says: A state is safe where the law stands above the rulers.
+  tie: similar
+  sure: high
+  excerpt: … the state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation, and every blessing which the Gods can confer.
+  excerptFrom: ed-laws
+  sources:
+  - id: bibleinterp-gmirkin
+    backs: tie
+    says: Gmirkin compares the constitution in Deuteronomy with Plato’s; the reviewer finds dependence unproven.
+- text: aristotle
+  where: Politics 3.16, 1287a
+  says: It is better that the law rules than any one citizen.
+  tie: similar
+  sure: high

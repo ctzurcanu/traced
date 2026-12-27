@@ -1,0 +1,20 @@
+title: Inscriptions of Adad-nerari I
+tradition: Assyrian
+language: Akkadian
+start: -1295
+end: -1264
+when: c. 1295–1264 BC
+evidence:
+  kind: copy
+  source: oracc-corpus
+disputed: false
+place:
+  name: Assur
+  lat: 35.456
+  lon: 43.262
+  note: the king’s capital
+about: The king tells how he destroyed cities of Hanigalbat.
+edition:
+  label: Royal inscriptions of Assyria, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

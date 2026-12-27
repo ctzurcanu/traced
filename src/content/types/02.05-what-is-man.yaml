@@ -9,3 +9,19 @@ variants:
   says: The days of mankind are numbered; whatever they do is only wind.
   tie: shared
   sure: medium
+- text: herodotus
+  where: '1.32'
+  says: A human life is seventy years, and no day is like another.
+  tie: shared
+  sure: high
+  passage: Psalm 90:1-17
+  excerpt: The limit of life for a man I lay down at seventy years
+  excerptFrom: ed-herodotus
+- text: antigone
+  where: 332–375
+  says: Man rules earth, sea and beasts, but not death.
+  tie: similar
+  sure: medium
+  passage: Psalm 8:1-9
+  excerpt: Many wonders there be, but naught more wondrous than man; Over the surging sea, with a whitening south wind wan, Through the foam of the firth, man makes his perilous way
+  excerptFrom: ed-sophocles

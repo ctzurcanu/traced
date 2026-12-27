@@ -1,0 +1,20 @@
+title: Inscriptions of Ashurbanipal
+tradition: Assyrian
+language: Akkadian
+start: -668
+end: -631
+when: 668–631 BC
+evidence:
+  kind: copy
+  source: oracc-corpus
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: the king’s capital
+about: The king’s account of his wars in Elam, Arabia, Egypt and against his brother in Babylon.
+edition:
+  label: Royal Inscriptions of the Neo-Assyrian Period, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

@@ -1,4 +1,12 @@
-number: '16.9.1'
+number: 16.9.1
 title: Animals that may not be eaten
 status: draft
 summary: A list says which animals are food and which are not.
+variants:
+- text: herodotus
+  where: '2.47'
+  says: The Egyptians think the pig unclean and wash after touching one.
+  tie: similar
+  sure: high
+  excerpt: The pig is accounted by the Egyptians an abominable animal; and first, if any of them in passing by touch a pig, he goes into the river and dips himself forthwith in the water together with his garments
+  excerptFrom: ed-herodotus

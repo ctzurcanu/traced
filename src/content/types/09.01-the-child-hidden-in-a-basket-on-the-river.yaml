@@ -24,6 +24,19 @@ variants:
   - id: wp-sargon
     backs: telling
     says: 'Gives the legend: born in secret, set in the river, raised by Akki.'
+  excerpt: My mother was a vestal (priestess), my father an alien, whose brother inhabited the mountain.... When my mother had conceived me, she bare me in a hidden place. She laid me in a vessel of rushes, stopped the door thereof with pitch, and cast me adrift on the river
+  excerptFrom: ed-mackenzie
+- text: herodotus
+  where: 1.108–113
+  says: A king orders a child killed; a herdsman saves him, and he becomes king.
+  tie: shared
+  sure: high
+  excerpt: Take this and expose it, and let us rear the child of the daughter of Astyages as if it were our own.
+  excerptFrom: ed-herodotus
+  sources:
+  - id: bibleinterp-greek
+    backs: tie
+    says: The page lists proposals that compare Cyrus in Herodotus with Joseph, Moses and David.
 origin: The match in detail is close. The Sargon legend is known only from copies of the 7th century BC, so which way the motif travelled is open.
 sources: []
 literature: []

@@ -3,3 +3,21 @@ title: Everyone answers for his own deeds
 status: draft
 ref: Ezekiel 18:1-32
 summary: Children do not pay for their fathers, nor the just for the wicked.
+variants:
+- text: mursili-prayers
+  where: second prayer
+  says: The sin of the father comes on the son; the king asks to be released from it.
+  tie: similar
+  sure: high
+  excerpt: Nevertheless, it so happens that the father’s sin comes upon his son, and so the sins of my father come upon me, too.
+  excerptBy: the page names none
+  excerptFrom: collector-plague
+  sources:
+  - id: collector-plague
+    backs: telling
+    says: Mursili suffers for what his father did.
+- text: theognis
+  where: 731–752
+  says: The poet asks Zeus that children should not pay for the crimes of their father.
+  tie: shared
+  sure: high

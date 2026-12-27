@@ -3,3 +3,18 @@ title: Free to choose
 status: draft
 ref: Sirach 15:11-20
 summary: Good and evil lie before a person, who can take either.
+variants:
+- text: works-days
+  where: 287–292
+  says: The road to wickedness is short and smooth, the road to goodness long and steep.
+  tie: similar
+  sure: high
+  excerpt: 'Badness can be got easily and in shoals: the road to her is smooth, and she lives very near us. But between us and Goodness the gods have placed the sweat of our brows: long and steep is the path that leads to her'
+  excerptFrom: ed-hesiod
+- text: xenophon
+  where: Memorabilia 2.1.21–34
+  says: Young Heracles sits at a fork, and two women show him the two ways of life.
+  tie: similar
+  sure: high
+  excerpt: … sat debating with himself which of those two paths he should pursue
+  excerptFrom: ed-memorabilia

@@ -39,6 +39,9 @@ variants:
   - id: quick
     backs: tie
     says: Deuteronomy 28 joins the Aramaic “futility curse” (11 examples at Sefire) with curses from Assyrian treaties.
+  excerpt: As this wax is consumed by fire, thus Ma[tti’el] shall be consumed b[y fi]re.
+  excerptBy: the page names none
+  excerptFrom: wp-sefire
 origin: The match with the treaty of 672 BC in content and order of the curses is so close that many scholars think it was used directly. Others compare Hittite treaties, which are older.
 sources:
 - id: wp-covenant

@@ -1,0 +1,20 @@
+title: Plague prayers of Mursili II
+tradition: Hittite
+language: Hittite
+start: -1320
+end: -1300
+when: c. 1320–1300 BC
+evidence:
+  kind: copy
+  source: collector-plague
+disputed: false
+place:
+  name: Hattusa
+  lat: 40.02
+  lon: 34.62
+  note: the archives of the Hittite capital
+about: A king confesses his father’s sins and pleads for the end of a plague.
+edition:
+  label: Hittite Royal Prayers, TheCollector
+  url: https://www.thecollector.com/the-plague-prayers-hittites/
+  reproduced: false

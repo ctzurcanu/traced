@@ -1,0 +1,21 @@
+title: Xenophon
+tradition: Greek
+language: Greek
+start: -400
+end: -354
+when: before 354 BC
+evidence:
+  kind: mention
+  source: wp-xenophon
+  note: Xenophon died in 355 or 354 BC.
+disputed: false
+place:
+  name: Corinth
+  lat: 37.91
+  lon: 22.88
+  note: where he is said to have lived until his death; where he wrote each book is not known
+about: The Education of Cyrus and the memories of Socrates.
+edition:
+  label: Xenophon, Cyropaedia, translated by H. G. Dakyns (1914), Project Gutenberg
+  url: https://github.com/GITenberg/Cyropaedia--The-Education-of-Cyrus_2085
+  reproduced: true

@@ -3,3 +3,25 @@ title: A reign in a few lines
 status: draft
 ref: 1 Kings 15:1-24
 summary: 'Each king gets the same report: his age, his years, whether he did right, his burial.'
+variants:
+- text: babylonian-chronicle
+  where: year by year
+  says: Each year of the king is told in a few lines.
+  tie: similar
+  sure: high
+  excerpt: he conquered the city and took the king … prisoner
+  excerptBy: the page names none
+  excerptFrom: wp-nebuchadnezzar-chronicle
+  sources:
+  - id: wp-nebuchadnezzar-chronicle
+    backs: telling
+    says: The entry for the seventh year tells of the capture of the city of Judah in 597 BC.
+- text: assyrian-king-list
+  where: the later kings
+  says: Name, father and years of rule are given for each king.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-assyrian-king-list
+    backs: telling
+    says: The list gives father and length of reign.

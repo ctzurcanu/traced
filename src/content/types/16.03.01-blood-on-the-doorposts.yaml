@@ -1,4 +1,4 @@
-number: '16.3.1'
+number: 16.3.1
 title: Blood on the doorposts
 status: draft
 ref: Exodus 12:1-28
@@ -21,7 +21,28 @@ parts:
 - the household is spared
 hebrew: The Passover lamb; the Lord passes over the marked houses.
 greek: The feast is called pascha.
-variants: []
+variants:
+- text: hittite-blood
+  where: the rite at the gate
+  says: Blood is put on the doorway to keep evil from the house.
+  tie: similar
+  sure: medium
+  sources:
+  - id: thetorah-blood
+    backs: tie
+    says: The article compares blood on doorposts in Hittite and Mesopotamian rites with Exodus 12.
+- text: arslan-tash
+  where: first amulet
+  says: A spell at the doorpost tells the night demons to pass by.
+  tie: similar
+  sure: medium
+  excerpt: (The) house I enter, you shall not enter.
+  excerptBy: S. D. Sperling
+  excerptFrom: wp-arslan-tash
+  sources:
+  - id: wp-arslan-tash
+    backs: telling
+    says: The spell names the doorway and the doorpost.
 origin: Often explained as an older spring rite of shepherds against harmful powers, later joined to the exodus and the feast of unleavened bread. No text of such a rite before Exodus was found.
 sources:
 - id: wp-passover

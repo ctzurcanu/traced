@@ -1,0 +1,20 @@
+title: Petition of the Judeans of Elephantine
+tradition: Judean
+language: Aramaic
+start: -407
+end: -407
+when: 25 November 407 BC, dated in the letter
+evidence:
+  kind: copy
+  source: bibleca-elephantine
+disputed: false
+place:
+  name: Elephantine
+  lat: 24.085
+  lon: 32.886
+  note: the island fortress in the Nile
+about: The priests ask Bagohi, governor of Judah, for leave to rebuild their ruined temple. They name the high priest Johanan and the sons of Sanballat of Samaria.
+edition:
+  label: Several translations, bible.ca
+  url: https://www.bible.ca/manuscripts/bible-manuscripts-archeology-Elephantine-papyrus-Egypt-Aswan-Syene-Darius-persian-Jewish-colony-temple-burned-Bagohi-Sanballat-passover-wine-fortress-Ezek29-10-495-399BC.htm
+  reproduced: false

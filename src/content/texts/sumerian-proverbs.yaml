@@ -1,0 +1,20 @@
+title: Sumerian Proverb Collections
+tradition: Sumerian
+language: Sumerian
+start: -1900
+end: -1700
+when: school tablets of c. 1900–1700 BC; the sayings are older
+evidence:
+  kind: copy
+  source: ib-sumerian-proverbs
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.233
+  note: most of the school tablets were found there
+about: Short sayings that pupils copied at school.
+edition:
+  label: Sumerian Proverb Collections, intertextual.bible
+  url: https://intertextual.bible/read/sumerian-proverb-collections
+  reproduced: false

@@ -4,6 +4,9 @@ language: Aramaic
 start: -760
 end: -740
 when: 8th century BC
+evidence:
+  kind: copy
+  source: quick
 disputed: false
 place:
   name: Sefire

@@ -1,0 +1,20 @@
+title: Leiden Hymn to Amun
+tradition: Egyptian
+language: Egyptian
+start: -1279
+end: -1213
+when: papyrus of the reign of Ramesses II
+evidence:
+  kind: copy
+  source: ed-budge
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: the city of Amun
+about: Numbered chapters praise Amun as healer, helper and hidden god.
+edition:
+  label: E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

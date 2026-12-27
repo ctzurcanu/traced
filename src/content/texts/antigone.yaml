@@ -1,0 +1,20 @@
+title: Sophocles, Antigone
+tradition: Greek
+language: Greek
+start: -442
+end: -440
+when: c. 441 BC
+evidence:
+  kind: mention
+  source: wp-antigone
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was first performed
+about: A sister buries her brother against the order of the king.
+edition:
+  label: Sophocles, translated by F. Storr (1912), Project Gutenberg
+  url: https://github.com/GITenberg/Plays-of-Sophocles--Oedipus-the-King--Oedipus-at-Colonus--Antigone_31
+  reproduced: true

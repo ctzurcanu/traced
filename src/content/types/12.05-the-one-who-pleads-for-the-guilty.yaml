@@ -2,3 +2,16 @@ number: '12.5'
 title: The one who pleads for the guilty
 status: draft
 summary: A chosen man bargains with an angry god to spare the others.
+variants:
+- text: mursili-prayers
+  where: second prayer
+  says: The king stands before the gods for his dying people.
+  tie: similar
+  sure: high
+  excerpt: For twenty years now people have been dying in Hatti. Will the plague never be removed from Hatti?
+  excerptBy: the page names none
+  excerptFrom: collector-plague
+  sources:
+  - id: collector-plague
+    backs: telling
+    says: Mursili pleads with the gods to end the plague.

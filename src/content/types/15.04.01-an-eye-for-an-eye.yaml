@@ -1,4 +1,4 @@
-number: '15.4.1'
+number: 15.4.1
 title: An eye for an eye
 status: draft
 ref: Exodus 21:22-27
@@ -33,8 +33,17 @@ variants:
   - id: wp-covenant-code
     backs: tie
     says: The Covenant Code resembles older Near Eastern codes, Hammurabi’s among them.
+  excerpt: If a man has caused the loss of a gentleman's eye, his eye one shall cause to be lost.
+  excerptFrom: ed-hammurabi
+- text: aristotle
+  where: Nicomachean Ethics 5.5
+  says: “What he did, he should suffer” is the old rule of Rhadamanthus; Aristotle finds it too simple.
+  tie: similar
+  sure: high
+  excerpt: If a man should suffer what he hath done, then there would be straightforward justice
+  excerptFrom: ed-ethics
 origin: The same rule, cases and even order of topics as in Babylonian law. Whether Exodus used Hammurabi’s text or a shared legal tradition is debated.
 sources: []
 literature: []
 related:
-- '15.4.2'
+- 15.4.2

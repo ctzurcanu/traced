@@ -1,0 +1,20 @@
+title: Poem of Erra and Ishum
+tradition: Babylonian
+language: Akkadian
+start: -800
+end: -700
+when: 8th century BC
+evidence:
+  kind: copy
+  source: ib-the-poem-of-erra-and-ishum
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: the city whose ruin it tells; copies come from many cities
+about: The god of plague and war makes Marduk leave his seat, and good and bad people die together until his adviser calms him.
+edition:
+  label: intertextual.bible, after E. Jiménez (2023)
+  url: https://intertextual.bible/read/the-poem-of-erra-and-ishum
+  reproduced: false

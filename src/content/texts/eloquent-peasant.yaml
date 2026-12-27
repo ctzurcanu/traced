@@ -1,0 +1,20 @@
+title: The Eloquent Peasant
+tradition: Egyptian
+language: Egyptian
+start: -1850
+end: -1750
+when: papyri of the late 12th and 13th dynasties, c. 1850–1750 BC
+evidence:
+  kind: copy
+  source: ed-budge
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: the Berlin papyri were acquired there; the tale plays at Herakleopolis
+about: A robbed peasant pleads for justice so well that the officials keep him talking.
+edition:
+  label: E. A. W. Budge (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

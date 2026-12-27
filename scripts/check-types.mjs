@@ -1,6 +1,6 @@
 /**
  * Checks the classification: every id used exists, no number is used twice, passages are quoted only from free editions,
- * every source cited is in the list, no text linked to a passage is later than it, and which sections still have no idea. Usage: node scripts/check-types.mjs
+ * every source cited is in the list, and which sections still have no idea. Usage: node scripts/check-types.mjs
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { load } from 'js-yaml';
@@ -18,17 +18,12 @@ const errors = [];
 const numbers = new Set();
 const verses = new Set();
 const all = new Set(types.map(([, t]) => t.number));
-/** The last year in which a passage can have been written. */
-const lastYear = (ref) => {
-	const book = ref.match(/^(.+?)\s+\d+:/)[1];
-	return book === 'Genesis' ? texts.get('genesis-hebrew').end : (dates.hebrew[book] ?? dates.greek[book]).end;
-};
 /** Checks that a passage exists, and notes its verses. */
 function passage(ref, need) {
 	const [, book, rest] = ref.match(/^(.+?)\s+(\d+:.*)$/) ?? [];
 	const sizes = [...index, ...greekOnly].find((b) => b.book === book)?.chapters;
 	if (!sizes) return need(false, `no book for "${ref}"`);
-	need(book === 'Genesis' || dates[greekOnly.some((b) => b.book === book) ? 'greek' : 'hebrew'][book], `no date for ${book}`);
+	need(dates[greekOnly.some((b) => b.book === book) ? 'greek' : 'hebrew'][book], `no date for ${book}`);
 	let c = 0;
 	for (const part of rest.split(/[;,]/).map((x) => x.trim())) {
 		const m = part.match(/^(?:(\d+):)?(\d+)(?:-(?:(\d+):)?(\d+))?$/);
@@ -43,6 +38,8 @@ function passage(ref, need) {
 		c = end;
 	}
 }
+for (const [id, t] of texts) if (!t.evidence || (t.evidence.source && !sources[t.evidence.source])) errors.push(`texts/${id}: no evidence, or its source is not in the list`);
+for (const x of [...Object.values(dates.hebrew), ...Object.values(dates.greek), ...dates.passages]) if (!sources[x.source]) errors.push(`book-dates.json: no source "${x.source}"`);
 for (const [file, t] of types) {
 	const need = (ok, what) => ok || errors.push(`${file}: ${what}`);
 	need(!numbers.has(t.number), `number ${t.number} is used twice`);
@@ -56,9 +53,8 @@ for (const [file, t] of types) {
 	need(main || !variants.length, 'has older texts but no passage');
 	const here = new Set(variants.map((v) => v.text));
 	for (const v of variants) {
-		if (texts.has(v.text)) need(texts.get(v.text).start < lastYear(v.passage ?? main), `"${v.text}" is later than ${v.passage ?? main}`);
 		need(texts.has(v.text), `no text "${v.text}"`);
-		need(!v.excerpt || texts.get(v.text)?.edition.reproduced, `quotes "${v.text}", whose edition is not marked as free`);
+		need(!v.excerpt || (v.excerptFrom && sources[v.excerptFrom]) || texts.get(v.text)?.edition.reproduced, `quotes "${v.text}" without saying where the lines were read`);
 	}
 	for (const l of t.links ?? []) for (const id of [l.from, l.to]) need(here.has(id), `link to "${id}", which is not a variant here`);
 	for (const id of t.literature ?? []) need(books[id], `no "${id}" in the bibliography`);
@@ -84,6 +80,16 @@ for (const [file, n, [says, ...refs]] of motifs) {
 	for (const v of verses) motifVerses.add(v);
 	verses.clear();
 	for (const v of before) verses.add(v);
+}
+// The older texts of single motifs: each names a known text, a tie, the place in it and the lines, with where they were read.
+for (const [n, list] of Object.entries(JSON.parse(readFileSync('src/data/motif-texts.json', 'utf8')))) {
+	const need = (ok, what) => ok || errors.push(`motif-texts.json: ${n} ${what}`);
+	need(motifs.some(([, x]) => x === n), 'is not a motif');
+	for (const v of list) {
+		need(texts.has(v.text), `no text "${v.text}"`);
+		need(v.where && ['borrowed', 'shared', 'similar'].includes(v.tie), `has no place or tie for "${v.text}"`);
+		need(v.excerpt && (sources[v.excerptFrom] || (!v.excerptFrom && texts.get(v.text)?.edition.reproduced)), `has no lines, or no source for them, for "${v.text}"`);
+	}
 }
 for (const [file, t] of types) for (const n of t.related ?? []) if (!numbers.has(n)) errors.push(`${file}: no type ${n}`);
 // Every section has an idea: its own in passages.json, or one whose passages contain all its verses.

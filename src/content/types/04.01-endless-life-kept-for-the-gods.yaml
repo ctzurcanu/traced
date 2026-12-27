@@ -19,6 +19,8 @@ variants:
   - id: wp-gilgamesh
     backs: telling
     says: When the gods made humans, they gave them death and kept life in their own hands.
+  excerpt: The life that thou seekest thou wilt not find. When the gods created man They fixed death for mankind. Life they took in their own hand.
+  excerptFrom: ed-mackenzie
 - text: adapa
   where: Fragment B
   says: The sage has divine wisdom but not eternal life.
@@ -28,6 +30,8 @@ variants:
   - id: wp-adapa
     backs: tie
     says: Ea gave Adapa wisdom but not eternal life; early scholars saw a likeness to Adam, Heidel did not.
+  excerpt: Offer him food of life, that he may eat of it. They brought it to him, but he did not eat. Waters of life they brought him, but he did not drink.
+  excerptFrom: ed-jastrow
 origin: Wisdom gained and immortality missed is exactly the pairing in Adapa. This is one of the firmer thematic links in Genesis 2–3.
 literature:
 - izreel
@@ -36,5 +40,5 @@ literature:
 related:
 - '3.2'
 - '3.3'
-- '4.2.1'
+- 4.2.1
 motifs: []

@@ -1,9 +1,13 @@
 title: Greek pharmakos rites
 tradition: Greek
 language: Greek
-start: -600
-end: -400
-when: known from writers of the 6th century BC on
+start: -550
+end: -500
+when: told by the poet Hipponax, 6th century BC
+evidence:
+  kind: mention
+  source: wp-pharmakos
+  note: The earliest source is the poet Hipponax, whose verses survive as quotations in later writers.
 disputed: true
 place:
   name: Athens
@@ -15,3 +19,5 @@ edition:
   label: Wikipedia, “Scapegoat”
   url: https://en.wikipedia.org/wiki/Scapegoat
   reproduced: false
+oldest:
+  when: medieval manuscripts of the writers who quote him

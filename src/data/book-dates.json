@@ -1,12 +1,32 @@
 {
-	"source": "wp-dating",
-	"greekSource": "wp-septuagint",
+	"evidence": "The dates are those of the oldest proof that survives: a manuscript, or a mention in another text. \"estimate\": when scholars think the book was written; it is not shown.",
+	"proven": {
+		"start": -300,
+		"end": -100,
+		"when": "proven by the Septuagint, 3rd–2nd century BC"
+	},
+	"passages": [
+		{
+			"ref": "Numbers 6:24-26",
+			"title": "Priestly Blessing, silver scrolls",
+			"start": -600,
+			"end": -600,
+			"when": "c. 600 BC: the silver scrolls of Ketef Hinnom",
+			"source": "wp-ketef",
+			"place": {
+				"name": "Jerusalem",
+				"lat": 31.768,
+				"lon": 35.226,
+				"note": "found in a tomb at Ketef Hinnom"
+			}
+		}
+	],
 	"places": {
 		"hebrew": {
-			"name": "Jerusalem",
-			"lat": 31.777,
-			"lon": 35.235,
-			"note": "Judah, or the exile in Babylonia; debated for most books"
+			"name": "Qumran",
+			"lat": 31.741,
+			"lon": 35.459,
+			"note": "the caves where the oldest manuscript was found"
 		},
 		"greek": {
 			"name": "Alexandria",
@@ -16,530 +36,1255 @@
 		}
 	},
 	"hebrew": {
+		"Genesis": {
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q1, 4Q4 and others, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -900,
+				"end": -400,
+				"when": "most proposals fall between c. 900 and 400 BC"
+			}
+		},
 		"Exodus": {
-			"start": -900,
-			"end": -400,
-			"when": "drawn together from nearly all periods of Israel’s history"
+			"start": -250,
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q17, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -900,
+				"end": -400,
+				"when": "drawn together from nearly all periods of Israel’s history"
+			}
 		},
 		"Leviticus": {
-			"start": -600,
-			"end": -400,
-			"when": "exile or later"
+			"start": -250,
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q17, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -600,
+				"end": -400,
+				"when": "exile or later"
+			}
 		},
 		"Numbers": {
-			"start": -900,
-			"end": -400,
-			"when": "priestly reworking of an older source"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q23, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -900,
+				"end": -400,
+				"when": "priestly reworking of an older source"
+			}
 		},
 		"Deuteronomy": {
-			"start": -650,
-			"end": -450,
-			"when": "older law core, expanded early 6th century BC, revised after the exile"
+			"start": -250,
+			"end": -200,
+			"when": "oldest manuscript c. 250–200 BC: 4Q46, from Qumran",
+			"source": "wp-cave4",
+			"estimate": {
+				"start": -650,
+				"end": -450,
+				"when": "older law core, expanded early 6th century BC, revised after the exile"
+			}
 		},
 		"Joshua": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q47, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"Judges": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
-		},
-		"1 Samuel": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
-		},
-		"2 Samuel": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
-		},
-		"1 Kings": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
-		},
-		"2 Kings": {
-			"start": -620,
-			"end": -540,
-			"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
-		},
-		"Isaiah": {
-			"start": -740,
-			"end": -450,
-			"when": "chapters 1–39 from the late 8th century BC on, 40–55 mid-6th century, 56–66 after the exile"
-		},
-		"Jeremiah": {
-			"start": -627,
-			"end": -400,
-			"when": "the prophet: late 7th to early 6th century BC; the longer Hebrew version is later"
-		},
-		"Ezekiel": {
-			"start": -593,
-			"end": -540,
-			"when": "visions dated 593–571 BC"
-		},
-		"Hosea": {
-			"start": -750,
-			"end": -680,
-			"when": "8th to early 7th century BC"
-		},
-		"Joel": {
-			"start": -450,
-			"end": -350,
-			"when": "c. 450–350 BC"
-		},
-		"Amos": {
-			"start": -760,
-			"end": -680,
-			"when": "8th to early 7th century BC"
-		},
-		"Obadiah": {
-			"start": -586,
-			"end": -500,
-			"when": "core c. 586 BC"
-		},
-		"Jonah": {
-			"start": -500,
-			"end": -200,
-			"when": "Persian or Hellenistic period"
-		},
-		"Micah": {
-			"start": -750,
-			"end": -500,
-			"when": "core c. 750–700 BC"
-		},
-		"Nahum": {
-			"start": -660,
-			"end": -612,
-			"when": "before 612 BC"
-		},
-		"Habakkuk": {
-			"start": -640,
-			"end": -600,
-			"when": "c. 605 BC or shortly before"
-		},
-		"Zephaniah": {
-			"start": -640,
-			"end": -609,
-			"when": "reign of Josiah"
-		},
-		"Haggai": {
-			"start": -520,
-			"end": -500,
-			"when": "520 BC"
-		},
-		"Zechariah": {
-			"start": -520,
-			"end": -300,
-			"when": "chapters 1–8 c. 520 BC, 9–14 later"
-		},
-		"Malachi": {
-			"start": -500,
-			"end": -400,
-			"when": "5th century BC"
-		},
-		"Psalms": {
-			"start": -900,
-			"end": -200,
-			"when": "collected over centuries: much of the first two thirds before the exile, the last third after it"
-		},
-		"Job": {
-			"start": -550,
-			"end": -330,
-			"when": "6th to 4th century BC"
-		},
-		"Proverbs": {
-			"start": -900,
-			"end": -300,
-			"when": "cannot be dated: a collection that grew over centuries"
-		},
-		"Ecclesiastes": {
-			"start": -450,
-			"end": -180,
-			"when": "c. 450–180 BC"
-		},
-		"Song of Songs": {
-			"start": -500,
-			"end": -250,
-			"when": "after the 6th century BC"
-		},
-		"Ruth": {
-			"start": -540,
-			"end": -330,
-			"when": "Persian period"
-		},
-		"Lamentations": {
-			"start": -586,
-			"end": -520,
-			"when": "after 586 BC"
-		},
-		"Esther": {
-			"start": -400,
-			"end": -200,
-			"when": "4th or 3rd century BC"
-		},
-		"Daniel": {
-			"start": -167,
-			"end": -164,
-			"when": "final form c. 164 BC; the stories of chapters 1–6 are older"
-		},
-		"Ezra": {
-			"start": -300,
-			"end": -200,
-			"when": "final form c. 300–200 BC"
-		},
-		"Nehemiah": {
-			"start": -300,
-			"end": -200,
-			"when": "final form c. 300–200 BC"
-		},
-		"1 Chronicles": {
-			"start": -350,
-			"end": -300,
-			"when": "c. 350–300 BC"
-		},
-		"2 Chronicles": {
-			"start": -350,
-			"end": -300,
-			"when": "c. 350–300 BC"
-		}
-	},
-	"greek": {
-		"Exodus": {
-			"start": -285,
-			"end": -200,
-			"when": "translated in the 3rd century BC"
-		},
-		"Leviticus": {
-			"start": -285,
-			"end": -200,
-			"when": "translated in the 3rd century BC"
-		},
-		"Numbers": {
-			"start": -285,
-			"end": -200,
-			"when": "translated in the 3rd century BC"
-		},
-		"Deuteronomy": {
-			"start": -285,
-			"end": -200,
-			"when": "translated in the 3rd century BC"
-		},
-		"Joshua": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"Judges": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": 70,
+			"when": "oldest manuscript c. 150 BC–AD 70: 4Q49, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"1 Samuel": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q52, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"2 Samuel": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q53, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"1 Kings": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 5Q2, from Qumran",
+			"source": "wp-dss-list",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"2 Kings": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 6Q4, from Qumran",
+			"source": "wp-dss-list",
+			"estimate": {
+				"start": -620,
+				"end": -540,
+				"when": "Deuteronomistic history: first edition late 7th century BC, second during the exile"
+			}
 		},
 		"Isaiah": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -100,
+			"when": "oldest manuscript c. 125 BC: the Great Isaiah Scroll (1QIsaᵃ), from Qumran",
+			"source": "wp-dss-list",
+			"estimate": {
+				"start": -740,
+				"end": -450,
+				"when": "chapters 1–39 from the late 8th century BC on, 40–55 mid-6th century, 56–66 after the exile"
+			}
 		},
 		"Jeremiah": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q70, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -627,
+				"end": -400,
+				"when": "the prophet: late 7th to early 6th century BC; the longer Hebrew version is later"
+			}
 		},
 		"Ezekiel": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q73, 4Q75, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -593,
+				"end": -540,
+				"when": "visions dated 593–571 BC"
+			}
 		},
 		"Hosea": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q78, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -750,
+				"end": -680,
+				"when": "8th to early 7th century BC"
+			}
 		},
 		"Joel": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q78, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -450,
+				"end": -350,
+				"when": "c. 450–350 BC"
+			}
 		},
 		"Amos": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q78, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -760,
+				"end": -680,
+				"when": "8th to early 7th century BC"
+			}
 		},
 		"Obadiah": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q82, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -586,
+				"end": -500,
+				"when": "core c. 586 BC"
+			}
 		},
 		"Jonah": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -100,
+			"when": "oldest manuscript c. 250–100 BC: 4Q76, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -500,
+				"end": -200,
+				"when": "Persian or Hellenistic period"
+			}
 		},
 		"Micah": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q81, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -750,
+				"end": -500,
+				"when": "core c. 750–700 BC"
+			}
 		},
 		"Nahum": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q82, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -660,
+				"end": -612,
+				"when": "before 612 BC"
+			}
 		},
 		"Habakkuk": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q82, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -640,
+				"end": -600,
+				"when": "c. 605 BC or shortly before"
+			}
 		},
 		"Zephaniah": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -100,
+			"when": "oldest manuscript c. 250–100 BC: 4Q77, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -640,
+				"end": -609,
+				"when": "reign of Josiah"
+			}
 		},
 		"Haggai": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -100,
+			"when": "oldest manuscript c. 250–100 BC: 4Q77, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -520,
+				"end": -500,
+				"when": "520 BC"
+			}
 		},
 		"Zechariah": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -100,
+			"when": "oldest manuscript c. 250–100 BC: 4Q76, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -520,
+				"end": -300,
+				"when": "chapters 1–8 c. 520 BC, 9–14 later"
+			}
 		},
 		"Malachi": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -100,
+			"when": "oldest manuscript c. 250–100 BC: 4Q76, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -500,
+				"end": -400,
+				"when": "5th century BC"
+			}
 		},
 		"Psalms": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q83, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -900,
+				"end": -200,
+				"when": "collected over centuries: much of the first two thirds before the exile, the last third after it"
+			}
 		},
 		"Job": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q101, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -550,
+				"end": -330,
+				"when": "6th to 4th century BC"
+			}
 		},
 		"Proverbs": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q102, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -900,
+				"end": -300,
+				"when": "cannot be dated: a collection that grew over centuries"
+			}
 		},
 		"Ecclesiastes": {
 			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"end": -150,
+			"when": "oldest manuscript c. 250–150 BC: 4Q109, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -450,
+				"end": -180,
+				"when": "c. 450–180 BC"
+			}
 		},
 		"Song of Songs": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q106, 4Q107, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -500,
+				"end": -250,
+				"when": "after the 6th century BC"
+			}
 		},
 		"Ruth": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q104, 2Q17, from Qumran",
+			"source": "wp-hebrew-mss",
+			"estimate": {
+				"start": -540,
+				"end": -330,
+				"when": "Persian period"
+			}
 		},
 		"Lamentations": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q111, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -586,
+				"end": -520,
+				"when": "after 586 BC"
+			}
 		},
 		"Esther": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"Daniel": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"Ezra": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"Nehemiah": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"1 Chronicles": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"2 Chronicles": {
-			"start": -250,
-			"end": -50,
-			"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
-		},
-		"Tobit": {
-			"start": -225,
-			"end": -175,
-			"when": "c. 225–175 BC",
-			"place": {
-				"name": "Unknown (shown at Jerusalem)",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "no agreement: Mesopotamia, Judea and Egypt are all proposed"
-			}
-		},
-		"Judith": {
-			"start": -150,
+			"start": -300,
 			"end": -100,
-			"when": "c. 150–100 BC",
-			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
-			}
-		},
-		"Additions to Esther": {
-			"start": -150,
-			"end": -50,
-			"when": "late 2nd or 1st century BC"
-		},
-		"1 Esdras": {
-			"start": -200,
-			"end": -100,
-			"when": "2nd century BC"
-		},
-		"Wisdom": {
-			"start": -60,
-			"end": 30,
-			"when": "1st century BC, or early 1st century AD",
+			"when": "no Dead Sea Scroll has it; proven by the Greek translation",
+			"source": "wp-dss",
 			"place": {
 				"name": "Alexandria",
 				"lat": 31.2,
 				"lon": 29.919,
-				"note": "written in Greek by a Jewish author of the city"
+				"note": "the traditional place of the Greek translation"
+			},
+			"estimate": {
+				"start": -400,
+				"end": -200,
+				"when": "4th or 3rd century BC"
+			}
+		},
+		"Daniel": {
+			"start": -230,
+			"end": -160,
+			"when": "oldest manuscript c. 230–160 BC, by radiocarbon: 4Q114, from Qumran",
+			"source": "wp-dss",
+			"estimate": {
+				"start": -167,
+				"end": -164,
+				"when": "final form c. 164 BC; the stories of chapters 1–6 are older"
+			}
+		},
+		"Ezra": {
+			"start": -150,
+			"end": -30,
+			"when": "oldest manuscript c. 150–30 BC: 4Q117, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -300,
+				"end": -200,
+				"when": "final form c. 300–200 BC"
+			}
+		},
+		"Nehemiah": {
+			"start": -300,
+			"end": -100,
+			"when": "no fragment of its own in the lists read; the scroll of Ezra (4Q117) counts for both; proven by the Greek translation",
+			"source": "wp-cave4",
+			"place": {
+				"name": "Alexandria",
+				"lat": 31.2,
+				"lon": 29.919,
+				"note": "the traditional place of the Greek translation"
+			},
+			"estimate": {
+				"start": -300,
+				"end": -200,
+				"when": "final form c. 300–200 BC"
+			}
+		},
+		"1 Chronicles": {
+			"start": -300,
+			"end": -100,
+			"when": "the one scroll of Chronicles (4Q118) has only a passage of 2 Chronicles; proven by the Greek translation",
+			"source": "wp-cave4",
+			"place": {
+				"name": "Alexandria",
+				"lat": 31.2,
+				"lon": 29.919,
+				"note": "the traditional place of the Greek translation"
+			},
+			"estimate": {
+				"start": -350,
+				"end": -300,
+				"when": "c. 350–300 BC"
+			}
+		},
+		"2 Chronicles": {
+			"start": -30,
+			"end": 70,
+			"when": "oldest manuscript c. 30 BC–AD 70: 4Q118, from Qumran",
+			"source": "de-cave4",
+			"estimate": {
+				"start": -350,
+				"end": -300,
+				"when": "c. 350–300 BC"
+			}
+		}
+	},
+	"greek": {
+		"Genesis": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: Papyrus Fouad 266, 2nd or 1st century BC",
+			"source": "wp-lxx-mss"
+		},
+		"Exodus": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 7Q1, 1st century BC",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -285,
+				"end": -200,
+				"when": "translated in the 3rd century BC"
+			}
+		},
+		"Leviticus": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 4Q119 and 4Q120, 1st century BC",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -285,
+				"end": -200,
+				"when": "translated in the 3rd century BC"
+			}
+		},
+		"Numbers": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 4Q121, 1st century BC",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -285,
+				"end": -200,
+				"when": "translated in the 3rd century BC"
+			}
+		},
+		"Deuteronomy": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: Papyrus Rylands 458, 2nd century BC",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -285,
+				"end": -200,
+				"when": "translated in the 3rd century BC"
+			}
+		},
+		"Joshua": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: Schøyen 2648, 2nd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Judges": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"1 Samuel": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"2 Samuel": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"1 Kings": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"2 Kings": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Isaiah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Jeremiah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 2nd or 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Ezekiel": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: Papyrus 967, c. AD 200",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Hosea": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Joel": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Amos": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Obadiah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Jonah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century, for the Twelve Prophets",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Micah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century, for the Twelve Prophets",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Nahum": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century, for the Twelve Prophets",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Habakkuk": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century, for the Twelve Prophets",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Zephaniah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century, for the Twelve Prophets",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Haggai": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Zechariah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: scroll from Nahal Hever, 1st century",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Malachi": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Psalms": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Job": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: P. Oxy. 3522, 1st century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Proverbs": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Ecclesiastes": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Song of Songs": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Ruth": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Lamentations": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Esther": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: P. Oxy. 4443, 1st or 2nd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Daniel": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: Papyrus 967, c. AD 200",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Ezra": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Nehemiah": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"1 Chronicles": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest manuscripts 4th century AD",
+			"source": "wp-septuagint",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"2 Chronicles": {
+			"start": -300,
+			"end": -100,
+			"when": "Septuagint, 3rd–2nd century BC; oldest fragment listed: 2nd or 3rd century AD",
+			"source": "wp-lxx-mss",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "translated probably in the 2nd century BC; the date of each book is uncertain"
+			}
+		},
+		"Tobit": {
+			"start": -150,
+			"end": -30,
+			"when": "oldest copies c. 150–30 BC: 4Q196, 4Q198 and 4Q199, Aramaic, from Qumran",
+			"source": "de-cave4",
+			"place": {
+				"name": "Qumran",
+				"lat": 31.741,
+				"lon": 35.459,
+				"note": "the caves where the oldest manuscript was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -225,
+				"end": -175,
+				"when": "c. 225–175 BC",
+				"place": {
+					"name": "Unknown (shown at Jerusalem)",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "no agreement: Mesopotamia, Judea and Egypt are all proposed"
+				}
+			}
+		},
+		"Judith": {
+			"start": 200,
+			"end": 300,
+			"when": "oldest fragment 3rd century AD, on a potsherd",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Egypt",
+				"lat": 29.3,
+				"lon": 30.8,
+				"note": "where the papyrus was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -150,
+				"end": -100,
+				"when": "c. 150–100 BC",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
+			}
+		},
+		"Additions to Esther": {
+			"start": 50,
+			"end": 200,
+			"when": "oldest papyrus 1st or 2nd century AD: P. Oxy. 4443",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Oxyrhynchus",
+				"lat": 28.54,
+				"lon": 30.66,
+				"note": "find-spot of the papyrus"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -150,
+				"end": -50,
+				"when": "late 2nd or 1st century BC"
+			}
+		},
+		"1 Esdras": {
+			"start": 300,
+			"end": 400,
+			"when": "oldest manuscript 4th century AD: Codex Vaticanus",
+			"source": "wp-septuagint",
+			"place": {
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -200,
+				"end": -100,
+				"when": "2nd century BC"
+			}
+		},
+		"Wisdom": {
+			"start": 200,
+			"end": 300,
+			"when": "oldest papyrus 3rd century AD",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Egypt",
+				"lat": 29.3,
+				"lon": 30.8,
+				"note": "where the papyrus was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -60,
+				"end": 30,
+				"when": "1st century BC, or early 1st century AD",
+				"place": {
+					"name": "Alexandria",
+					"lat": 31.2,
+					"lon": 29.919,
+					"note": "written in Greek by a Jewish author of the city"
+				}
 			}
 		},
 		"Prologue to Sirach": {
-			"start": -132,
-			"end": -100,
-			"when": "after 132 BC, by the author’s grandson in Egypt"
+			"start": 300,
+			"end": 400,
+			"when": "oldest manuscripts 4th century AD; by its own words written after 132 BC",
+			"source": "wp-biblical-mss",
+			"place": {
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -132,
+				"end": -100,
+				"when": "after 132 BC, by the author’s grandson in Egypt"
+			}
 		},
 		"Sirach": {
-			"start": -196,
-			"end": -175,
-			"when": "Hebrew original c. 196–175 BC; Greek by the author’s grandson after 132 BC",
+			"start": -150,
+			"end": -30,
+			"when": "oldest copy c. 150–30 BC: Hebrew scroll from Masada",
+			"source": "wp-dss-list",
 			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
+				"name": "Masada",
+				"lat": 31.316,
+				"lon": 35.354,
+				"note": "find-spot of the scroll"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -196,
+				"end": -175,
+				"when": "Hebrew original c. 196–175 BC; Greek by the author’s grandson after 132 BC",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
 			}
 		},
 		"Psalm 151": {
-			"start": -250,
-			"end": -50,
-			"when": "Hellenistic period; Hebrew copy found at Qumran",
+			"start": -30,
+			"end": 70,
+			"when": "oldest copy 1st century: Great Psalms Scroll, Hebrew, from Qumran",
+			"source": "wp-psalm151",
 			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
+				"name": "Qumran",
+				"lat": 31.741,
+				"lon": 35.459,
+				"note": "the caves where the oldest manuscript was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -250,
+				"end": -50,
+				"when": "Hellenistic period; Hebrew copy found at Qumran",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
 			}
 		},
 		"Prayer of Manasseh": {
-			"start": -200,
-			"end": 100,
-			"when": "2nd century BC to 1st century AD"
+			"start": 400,
+			"end": 500,
+			"when": "oldest Greek copy 5th century AD: Codex Alexandrinus",
+			"source": "wp-manasseh",
+			"place": {
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -200,
+				"end": 100,
+				"when": "2nd century BC to 1st century AD"
+			}
 		},
 		"Baruch": {
-			"start": -200,
-			"end": -100,
-			"when": "2nd century BC",
+			"start": 177,
+			"end": 177,
+			"when": "quoted by Athenagoras in AD 177; oldest manuscript 4th century AD",
+			"source": "wp-baruch",
 			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
+				"name": "Athens",
+				"lat": 37.98,
+				"lon": 23.73,
+				"note": "home of Athenagoras, who quotes it"
+			},
+			"kind": "mention",
+			"estimate": {
+				"start": -200,
+				"end": -100,
+				"when": "2nd century BC",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
 			}
 		},
 		"Letter of Jeremiah": {
-			"start": -300,
-			"end": -100,
-			"when": "c. 300–100 BC",
+			"start": -150,
+			"end": -30,
+			"when": "oldest copy 1st century BC: 7Q2, Greek, from Qumran",
+			"source": "wp-lxx-mss",
 			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
+				"name": "Qumran",
+				"lat": 31.741,
+				"lon": 35.459,
+				"note": "the caves where the oldest manuscript was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -300,
+				"end": -100,
+				"when": "c. 300–100 BC",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
 			}
 		},
 		"Prayer of Azariah": {
-			"start": -200,
-			"end": -100,
-			"when": "debated: usually 2nd century BC"
-		},
-		"Bel and the Dragon": {
-			"start": -200,
-			"end": -100,
-			"when": "debated: usually 2nd century BC"
+			"start": 190,
+			"end": 210,
+			"when": "oldest papyrus c. AD 200: Papyrus 967",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Egypt",
+				"lat": 29.3,
+				"lon": 30.8,
+				"note": "where the papyrus was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -200,
+				"end": -100,
+				"when": "debated: usually 2nd century BC"
+			}
 		},
 		"Susanna": {
-			"start": -150,
-			"end": -80,
-			"when": "debated: c. 95–80 BC, or somewhat earlier"
+			"start": 190,
+			"end": 210,
+			"when": "oldest papyrus c. AD 200: Papyrus 967",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Egypt",
+				"lat": 29.3,
+				"lon": 30.8,
+				"note": "where the papyrus was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -150,
+				"end": -80,
+				"when": "debated: c. 95–80 BC, or somewhat earlier"
+			}
+		},
+		"Bel and the Dragon": {
+			"start": 190,
+			"end": 210,
+			"when": "oldest papyrus c. AD 200: Papyrus 967",
+			"source": "wp-lxx-mss",
+			"place": {
+				"name": "Egypt",
+				"lat": 29.3,
+				"lon": 30.8,
+				"note": "where the papyrus was found"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -200,
+				"end": -100,
+				"when": "debated: usually 2nd century BC"
+			}
 		},
 		"1 Maccabees": {
-			"start": -130,
-			"end": -100,
-			"when": "c. 100 BC",
+			"start": 70,
+			"end": 100,
+			"when": "used by Josephus in the 1st century AD; oldest manuscript 4th century AD: Codex Sinaiticus",
+			"source": "wp-1macc",
 			"place": {
-				"name": "Jerusalem",
-				"lat": 31.777,
-				"lon": 35.235,
-				"note": "debated: Judea is the usual proposal"
+				"name": "Rome",
+				"lat": 41.9,
+				"lon": 12.5,
+				"note": "where Josephus wrote"
+			},
+			"kind": "mention",
+			"estimate": {
+				"start": -130,
+				"end": -100,
+				"when": "c. 100 BC",
+				"place": {
+					"name": "Jerusalem",
+					"lat": 31.777,
+					"lon": 35.235,
+					"note": "debated: Judea is the usual proposal"
+				}
 			}
 		},
 		"2 Maccabees": {
-			"start": -134,
-			"end": -60,
-			"when": "c. 100 BC"
+			"start": 400,
+			"end": 500,
+			"when": "oldest manuscript 5th century AD: Codex Alexandrinus",
+			"source": "wp-2macc",
+			"place": {
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -134,
+				"end": -60,
+				"when": "c. 100 BC"
+			}
 		},
 		"3 Maccabees": {
-			"start": -100,
-			"end": -50,
-			"when": "c. 100–75 BC"
+			"start": 400,
+			"end": 500,
+			"when": "oldest manuscript 5th century AD: Codex Alexandrinus",
+			"source": "wp-3macc",
+			"place": {
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": -100,
+				"end": -50,
+				"when": "c. 100–75 BC"
+			}
 		},
 		"4 Maccabees": {
-			"start": 20,
-			"end": 100,
-			"when": "1st century AD",
+			"start": 300,
+			"end": 400,
+			"when": "oldest manuscript 4th century AD: Codex Sinaiticus",
+			"source": "wp-4macc",
 			"place": {
-				"name": "Antioch",
-				"lat": 36.2,
-				"lon": 36.16,
-				"note": "debated: Antioch and Alexandria are proposed"
+				"name": "Eastern Mediterranean",
+				"lat": 34.5,
+				"lon": 31.0,
+				"note": "where the great Greek codices were written is not known"
+			},
+			"kind": "copy",
+			"estimate": {
+				"start": 20,
+				"end": 100,
+				"when": "1st century AD",
+				"place": {
+					"name": "Antioch",
+					"lat": 36.2,
+					"lon": 36.16,
+					"note": "debated: Antioch and Alexandria are proposed"
+				}
 			}
 		}
 	}

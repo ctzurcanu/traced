@@ -15,13 +15,23 @@ variants:
   says: The ship is held for seven days by Mount Nisir, now read Nimush.
   tie: shared
   sure: high
-  excerpt: |-
-    The ship took its course to the land of Nisir.
-    The mountain of Nisir held the ship, it let it not move.
+  excerpt: 'The ship took its course to the land of Nisir.
+
+    The mountain of Nisir held the ship, it let it not move.'
   sources:
   - id: livius-flood
     backs: tie
     says: Mount Nimush beside Ararat.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: The vessel strands in Armenia.
+  tie: shared
+  sure: high
+  excerpt: … upon looking out found that it was stranded upon the side of some mountain.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: The boat lands on a mountain here as well.
 origin: The mountain is shared; its name changes with each telling. Genesis looks north, to Armenia (Ararat).
 literature:
 - george

@@ -1,0 +1,20 @@
+title: Law of Draco
+tradition: Greek
+language: Greek
+start: -621
+end: -620
+when: c. 620 BC
+evidence:
+  kind: mention
+  source: wp-draco
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was law
+about: The first written laws of Athens, on homicide among other things.
+edition:
+  label: Wikipedia, “Draconian constitution”
+  url: https://en.wikipedia.org/wiki/Draconian_constitution
+  reproduced: false

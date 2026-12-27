@@ -1,0 +1,20 @@
+title: Harper’s Song from the tomb of King Intef
+tradition: Egyptian
+language: Egyptian
+start: -1300
+end: -1200
+when: copy in Papyrus Harris 500, 13th century BC
+evidence:
+  kind: copy
+  source: ib-papyrus-harris-500
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: where the papyrus is said to have been found
+about: Nobody comes back from the dead, so follow your desire while you live.
+edition:
+  label: Papyrus Harris 500, intertextual.bible
+  url: https://intertextual.bible/read/papyrus-harris-500
+  reproduced: false

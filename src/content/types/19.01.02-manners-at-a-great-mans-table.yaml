@@ -1,4 +1,4 @@
-number: '19.1.2'
+number: 19.1.2
 title: Manners at a great man’s table
 status: draft
 ref: Proverbs 23:1-8
@@ -20,7 +20,8 @@ variants:
   says: Take what is set before you, look down, speak when spoken to.
   tie: shared
   sure: high
-  sources: []
+  excerpt: If thou be among the guests of a man that is greater than thou, accept that which he giveth thee, putting it to thy lips. If thou look at him that is before thee (thine host), pierce him not with many glances.
+  excerptFrom: ed-ptahhotep
 - text: amenemope
   where: chapter 23
   says: Do not eat before a noble; look at the bowl in front of you.
@@ -30,8 +31,11 @@ variants:
   - id: wp-amenemope
     backs: tie
     says: Chapter 23 is set beside Proverbs 23:1.
+  excerpt: Eat not bread in the presence of a ruler, And lunge not forward(?) with thy mouth before a governor(?).
+  excerptBy: Glanville and Oesterley, The Legacy of Egypt (1942)
+  excerptFrom: wp-amenemope
 origin: Training for young officials, from Egypt to Jerusalem.
 sources: []
 literature: []
 related:
-- '19.1.1'
+- 19.1.1

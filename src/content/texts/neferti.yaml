@@ -4,6 +4,9 @@ language: Egyptian
 start: -1980
 end: -1900
 when: early Twelfth Dynasty
+evidence:
+  kind: copy
+  source: wp-neferti
 disputed: false
 place:
   name: Lisht
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Prophecy of Neferti”
   url: https://en.wikipedia.org/wiki/Prophecy_of_Neferti
   reproduced: false
+oldest:
+  when: writing tablets of the 18th Dynasty
+  place: Lisht

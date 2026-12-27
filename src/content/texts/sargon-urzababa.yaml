@@ -4,6 +4,9 @@ language: Sumerian
 start: -2000
 end: -1700
 when: Old Babylonian copies
+evidence:
+  kind: copy
+  source: wp-sargon
 disputed: true
 place:
   name: Nippur

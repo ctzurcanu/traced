@@ -19,6 +19,9 @@ variants:
   - id: yale-3
     backs: tie
     says: “Gods fashioning humans from clay” is a common motif that Genesis takes up.
+  excerpt: the senior gods oversaw the work, while the minor gods were bearing the toil
+  excerptBy: ETCSL
+  excerptFrom: etcsl-112
 - text: atrahasis
   where: Tablet I
   says: The birth goddess mixes clay with the flesh and blood of a slain god.
@@ -36,9 +39,9 @@ variants:
   says: Humans are made from a rebel god’s blood; clay is not mentioned.
   tie: shared
   sure: medium
-  excerpt: |-
-    They bound him in fetters [they brought] him before Ea, they inflicted punishment on him, they let his blood,
-    From his blood he (i.e., Ea) fashioned mankind for the service of the gods, and he set the gods free.
+  excerpt: 'They bound him in fetters [they brought] him before Ea, they inflicted punishment on him, they let his blood,
+
+    From his blood he (i.e., Ea) fashioned mankind for the service of the gods, and he set the gods free.'
   sources:
   - id: wp-enuma
     backs: telling
@@ -49,7 +52,19 @@ variants:
   tie: similar
   sure: medium
   excerpt: Forthwith the famous Lame God moulded clay in the likeness of a modest maid, as the son of Cronos purposed.
-  sources: []
+- text: berossus
+  where: in Alexander Polyhistor
+  says: A god’s blood is mixed with earth, so humans share in divine understanding.
+  tie: shared
+  sure: high
+  excerpt: '… the deity above-mentioned took off his own head: upon which the other gods mixed the blood, as it gushed out, with the earth; and from whence were formed men. On this account it is that they are rational and partake of divine knowledge.'
+- text: plato
+  where: Protagoras 320d–321d
+  says: The gods shape living things from earth and fire inside the earth.
+  tie: similar
+  sure: medium
+  excerpt: … the gods fashioned them out of earth and fire and various mixtures of both elements in the interior of the earth
+  excerptFrom: ed-protagoras
 links:
 - from: atrahasis
   to: enuma-elish

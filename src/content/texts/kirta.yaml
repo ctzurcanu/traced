@@ -4,6 +4,9 @@ language: Ugaritic
 start: -1400
 end: -1200
 when: tablets of the 14th or 13th century BC
+evidence:
+  kind: copy
+  source: wp-kirta
 disputed: false
 place:
   name: Ugarit

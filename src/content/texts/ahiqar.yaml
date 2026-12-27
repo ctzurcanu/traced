@@ -1,9 +1,12 @@
 title: Story and sayings of Ahiqar
 tradition: Aramaic
 language: Aramaic
-start: -650
-end: -400
-when: composed 7th or 6th century BC; papyrus 5th century BC
+start: -700
+end: -500
+when: 7th or 6th century BC
+evidence:
+  kind: copy
+  source: wp-ahiqar
 disputed: false
 place:
   name: Elephantine
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Story of Ahikar”
   url: https://en.wikipedia.org/wiki/Story_of_Ahikar
   reproduced: false
+oldest:
+  when: papyrus from Elephantine, 5th century BC
+  place: Elephantine

@@ -33,11 +33,13 @@ variants:
   says: Enlil caused the flood; the other gods reproach him for destroying the innocent with the guilty.
   tie: shared
   sure: high
-  excerpt: |-
-    How couldst thou, not accepting counsel, make a cyclone?
+  excerpt: 'How couldst thou, not accepting counsel, make a cyclone?
+
     He who is sinful, on him lay his sin,
+
     He who transgresseth, on him lay his transgression.
-    But be merciful that [everything] be not destroyed; be long-suffering that [man be not blotted out].
+
+    But be merciful that [everything] be not destroyed; be long-suffering that [man be not blotted out].'
   sources:
   - id: livius-flood
     backs: tie

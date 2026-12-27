@@ -1,4 +1,4 @@
-number: '18.5.1'
+number: 18.5.1
 title: The heart on the scales
 status: draft
 ref: Proverbs 24:10-12
@@ -30,8 +30,17 @@ variants:
   - id: wp-book-dead
     backs: telling
     says: The heart is weighed against the feather of Maat.
+- text: plato
+  where: Republic 614c–d
+  says: The dead are judged, and the just are sent up to the right.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-myth-er
+    backs: telling
+    says: The just go up to heaven, the unjust down below the earth.
 origin: In Egypt it is a scene after death; in Proverbs a saying about life. The picture is most likely Egyptian.
 sources: []
 literature: []
 related:
-- '15.3.1'
+- 15.3.1

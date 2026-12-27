@@ -29,6 +29,8 @@ variants:
   - id: wp-bellerophon
     backs: telling
     says: He is sent off with a sealed tablet asking that the bearer be removed from the world.
+  excerpt: … sent him to Lycia with lying letters of introduction, written on a folded tablet, and containing much ill against the bearer
+  excerptFrom: ed-iliad
 origin: One folktale motif in three literatures; the Sumerian version is the oldest. In the other two the bearer survives; Uriah does not.
 sources: []
 literature: []

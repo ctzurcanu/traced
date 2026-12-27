@@ -4,6 +4,8 @@ language: Sumerian
 start: -2100
 end: -1700
 when: c. 2100–1700 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Nippur
@@ -15,3 +17,6 @@ edition:
   label: Wikipedia, “Song of Songs”
   url: https://en.wikipedia.org/wiki/Song_of_Songs
   reproduced: false
+oldest:
+  when: Old Babylonian copies
+  place: Nippur

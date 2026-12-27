@@ -19,17 +19,23 @@ variants:
   - id: wp-king-list
     backs: telling
     says: Kingship came down from heaven, first to Eridu.
+  excerpt: After the kingship descended from heaven, the kingship was in Eridug.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-211
 - text: sumerian-flood
   where: column II
   says: A god founds five cities, beginning with Eridu.
   tie: similar
   sure: medium
-  excerpt: |-
-    The . . . of these cities, Eridu, he gave to the leader, Nudimmud,
+  excerpt: 'The . . . of these cities, Eridu, he gave to the leader, Nudimmud,
+
     Secondly, to Nugira(?) he gave Bad-. . .,
+
     Thirdly, Larak he gave to Pabilkharsag,
+
     Fourthly, Sippar he gave to the hero, the Sun-god,
-    Fifthly, Shuruppak he gave to "the God of Shuruppak".
+
+    Fifthly, Shuruppak he gave to "the God of Shuruppak".'
   sources:
   - id: wp-eridu
     backs: telling

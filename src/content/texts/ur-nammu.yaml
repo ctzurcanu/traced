@@ -3,7 +3,10 @@ tradition: Sumerian
 language: Sumerian
 start: -2110
 end: -2045
-when: c. 2100–2050 BC; surviving copies are later
+when: c. 2100–2050 BC
+evidence:
+  kind: copy
+  source: wp-ur-nammu
 disputed: false
 place:
   name: Ur
@@ -15,3 +18,6 @@ edition:
   label: M. T. Roth, Law Collections from Mesopotamia and Asia Minor (2nd ed. 1997)
   url: https://en.wikipedia.org/wiki/Code_of_Ur-Nammu
   reproduced: false
+oldest:
+  when: clay cylinder of the Third Dynasty of Ur (2112–2004 BC); other copies c. 1900–1600 BC
+  place: Ur

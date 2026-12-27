@@ -4,6 +4,9 @@ language: Akkadian
 start: -1400
 end: -1330
 when: tablet from the 14th century BC; a Sumerian version is several centuries older
+evidence:
+  kind: copy
+  source: wp-adapa
 disputed: false
 place:
   name: Tell el-Amarna

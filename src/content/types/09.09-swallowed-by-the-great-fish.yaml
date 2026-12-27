@@ -16,7 +16,14 @@ parts:
 - back on land
 hebrew: Jonah flees from Joppa and is three days in the “great fish”.
 greek: The fish is a ketos, the Greek word for a sea monster.
-variants: []
+variants:
+- text: herodotus
+  where: 1.23–24
+  says: A singer jumps from a ship and is carried alive to land by a dolphin.
+  tie: similar
+  sure: high
+  excerpt: … a dolphin supported on its back and brought him to shore at Tainaron
+  excerptFrom: ed-herodotus
 origin: The Greek tale of the monster was placed at Joppa itself, Jonah’s harbour. Which side told it first is not known.
 sources: []
 literature: []

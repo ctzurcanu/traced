@@ -1,9 +1,12 @@
 title: Gilgamesh and the forest guardian
 tradition: Sumerian and Babylonian
 language: Sumerian and Akkadian
-start: -2100
-end: -1100
-when: Sumerian poem, later the standard epic
+start: -1800
+end: -1700
+when: Old Babylonian tablets, 18th century BC
+evidence:
+  kind: copy
+  source: wp-gilgamesh
 disputed: false
 place:
   name: Uruk

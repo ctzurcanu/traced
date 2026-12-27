@@ -1,0 +1,20 @@
+title: Execration texts
+tradition: Egyptian
+language: Egyptian
+start: -2000
+end: -1750
+when: 20th–18th century BC
+evidence:
+  kind: copy
+  source: wp-execration
+disputed: false
+place:
+  name: Saqqara
+  lat: 29.87
+  lon: 31.22
+  note: one of many places where they were buried
+about: Names of enemy cities and peoples written on pots that were then broken.
+edition:
+  label: Wikipedia, “Execration texts”
+  url: https://en.wikipedia.org/wiki/Execration_texts
+  reproduced: false

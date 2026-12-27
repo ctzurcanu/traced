@@ -15,7 +15,9 @@ variants:
   says: Human beings are images of the god, who came from his body.
   tie: similar
   sure: medium
-  sources: []
+  excerpt: Well tended is mankind - the cattle of the god
+  excerptBy: W. van den Dungen
+  excerptFrom: sofiatopia-merikare
 - text: fekheriye
   where: Aramaic text
   says: 'A statue that stands for the ruler before the god is his “likeness” and “image”: the same word pair as Genesis 1:26.'
@@ -25,6 +27,17 @@ variants:
   - id: wp-image
     backs: tie
     says: The inscription uses the Aramaic words for “image” and “likeness” for a king’s statue.
+- text: plato
+  where: Timaeus 29e
+  says: The maker is good and wants everything to be like himself.
+  tie: similar
+  sure: medium
+  excerpt: … he desired that all things should be as like himself as they could be.
+  excerptFrom: ed-timaeus
+  sources:
+  - id: banner-gmirkin
+    backs: tie
+    says: Gmirkin compares the image in Genesis 1 with Timaeus 29a and 92c.
 origin: In Egypt and Assyria it is usually the king who is the image of a god. A common view is that Genesis gives this royal title to everyone. The exact source is debated.
 literature:
 - middleton

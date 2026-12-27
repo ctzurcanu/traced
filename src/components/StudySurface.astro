@@ -181,8 +181,13 @@ function layoutTime(items: TimeItem[], scale: 'calendar' | 'relative' = 'calenda
 			let lane = laneEnds.findIndex((e) => e <= x.s);
 			if (lane === -1) lane = laneEnds.length;
 			laneEnds[lane] = Math.max(x.e, x.s + room);
-			return { ...x, lane, top: pct(x.s), height: pct(x.e) - pct(x.s) };
+			return { ...x, lane, top: pct(x.s), height: pct(x.e) - pct(x.s), free: 1000 };
 		});
+	// A label ends where the next bar of its lane begins.
+	bars.forEach((b, i) => {
+		const next = bars.slice(i + 1).find((x) => x.lane === b.lane);
+		if (next) b.free = next.top - b.top;
+	});
 	return {
 		bars,
 		heightRem,
@@ -585,7 +590,7 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 												data-node={b.id}
 												data-crumb={`${tl.title ? `${tl.title} › ` : ''}${b.label} · ${b.when}`}
 												tabindex="0"
-												style={`--a:${b.top.toFixed(4)};--len:${b.height.toFixed(4)};--lane:${b.lane}`}
+												style={`--a:${b.top.toFixed(4)};--len:${b.height.toFixed(4)};--lane:${b.lane};--free:${b.free.toFixed(4)}`}
 												title={`${b.label} (${b.when})`}
 											>
 												<div class="label">
@@ -978,11 +983,23 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 		const CLOSED = '["original","septuagint"]';
 		const ORDER_KEY = 'rfr:column-order';
 		const HORIZ_KEY = 'rfr:timeline-horizontal';
+		/** The timeline runs across the bottom until the reader turns it into a column. */
+		const timeFlat = () => localStorage.getItem(HORIZ_KEY) !== '0';
+		const ZOOM_KEY = 'traced:timeline-zoom';
+		/** How far the timeline is zoomed in, across the bottom and as a column; the reader's own zoom is remembered. */
+		const ZOOM = { flat: 2, column: 1 };
+		const readZoom = (): typeof ZOOM => {
+			try {
+				return { ...ZOOM, ...JSON.parse(localStorage.getItem(ZOOM_KEY) ?? '{}') };
+			} catch {
+				return ZOOM;
+			}
+		};
 		/** Columns laid out sideways (the horizontal timeline): they follow the text by scrolling left/right. */
 		const sideways = new Set<number>();
 		root.addEventListener('click', (e) => {
 			if (!(e.target as HTMLElement).closest('[data-flip]')) return;
-			localStorage.setItem(HORIZ_KEY, localStorage.getItem(HORIZ_KEY) === '1' ? '0' : '1');
+			localStorage.setItem(HORIZ_KEY, timeFlat() ? '0' : '1');
 			window.dispatchEvent(new Event('rfr:columns-changed'));
 		});
 		const readClosed = (): Set<string> => {
@@ -1027,11 +1044,12 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 			const visual = [...colEls].sort((a, b) => rank(a) - rank(b) || Number(a.dataset.col) - Number(b.dataset.col));
 			visual.forEach((el, i) => (el.style.order = String(i)));
 			// The timeline can run across the bottom of the page instead of being a column.
-			const flat = localStorage.getItem(HORIZ_KEY) === '1';
+			const flat = timeFlat();
 			sideways.clear();
 			for (const el of colEls) {
 				const on = flat && el.dataset.kind === 'time';
 				el.classList.toggle('horizontal', on);
+				if (el.dataset.kind === 'time') el.querySelector<HTMLElement>('.col-body')?.style.setProperty('--zoom', String(readZoom()[on ? 'flat' : 'column']));
 				if (on) sideways.add(Number(el.dataset.col));
 			}
 			const bottom = colEls.find((el) => el.classList.contains('horizontal'));
@@ -1822,13 +1840,15 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 			const id = decodeURIComponent(location.hash.slice(1));
 			const target =
 				(id ? root.querySelector<HTMLElement>(`[data-anchor="${CSS.escape(id)}"]`) : null) ??
-				(/^\d+(:\d+)?$/.test(id) ? root.querySelector<HTMLElement>(`[data-anchor^="${id.split(':')[0]}:"]`) : null);
+				(/^\d+(:\d+)?$/.test(id) ? root.querySelector<HTMLElement>(`[data-anchor^="${id.split(':')[0]}:"]`) : null) ??
+				// A card, such as an older text on the page of an idea, or an entry inside one, such as a single motif.
+				(id ? root.querySelector<HTMLElement>(`[data-node="${CSS.escape(id)}"], [id="${CSS.escape(id)}"]`) : null);
 			const body = target?.closest<HTMLElement>('.col-body');
 			if (!target || !body) return;
 			body.scrollTop += target.getBoundingClientRect().top - body.getBoundingClientRect().top - 16;
 			root.querySelectorAll('.target').forEach((e) => e.classList.remove('target'));
 			target.classList.add('target');
-			nameVerse(target);
+			if (target.dataset.vx) nameVerse(target);
 		};
 		setTimeout(() => {
 			jump();
@@ -2059,6 +2079,7 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 			const flat = isFlat(body);
 			const anchorFrac = flat ? (body.scrollLeft + at) / body.scrollWidth : (body.scrollTop + at) / body.scrollHeight;
 			body.style.setProperty('--zoom', String(next));
+			localStorage.setItem(ZOOM_KEY, JSON.stringify({ ...readZoom(), [flat ? 'flat' : 'column']: next }));
 			if (flat) body.scrollLeft = anchorFrac * body.scrollWidth - at;
 			else body.scrollTop = anchorFrac * body.scrollHeight - at;
 			invalidateCrumbs();
@@ -2444,7 +2465,8 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 		margin: 0 0 0.25rem;
 	}
 	.column.horizontal .timeline {
-		width: calc(clamp(14rem, var(--h), 40rem) * var(--zoom, 1));
+		--tl: calc(clamp(14rem, var(--h), 40rem) * var(--zoom, 1));
+		width: var(--tl);
 		min-width: 6rem;
 		height: calc(var(--lanes) * 1.45rem + 0.4rem);
 		margin: 1.4rem 0 0;
@@ -2474,7 +2496,7 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 		top: auto;
 		left: 0.3rem;
 		width: auto;
-		max-width: max(calc(100% - 0.6rem), 9rem);
+		max-width: min(max(calc(100% - 0.6rem), 9rem), calc(var(--tl) * var(--free) / 100 - 0.4rem));
 		max-height: none;
 	}
 	.tl-flip {
@@ -3344,7 +3366,8 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 	}
 	.timeline {
 		position: relative;
-		height: calc(var(--hv, var(--h)) * var(--zoom, 1));
+		--tl: calc(var(--hv, var(--h)) * var(--zoom, 1));
+		height: var(--tl);
 		margin: 0.5rem 0 0 4.75rem;
 		border-left: 2px solid var(--sl-color-gray-5);
 	}
@@ -3386,7 +3409,7 @@ const width = ({ kind, span, wide }: { kind: string; span?: number; wide?: numbe
 		display: block;
 		margin-top: 0.2rem;
 		width: 1.1rem;
-		max-height: max(calc(100% - 0.4rem), 6.8rem);
+		max-height: min(max(calc(100% - 0.4rem), 6.8rem), calc(var(--tl) * var(--free) / 100 - 0.3rem));
 		writing-mode: vertical-rl;
 		white-space: nowrap;
 		overflow: hidden;

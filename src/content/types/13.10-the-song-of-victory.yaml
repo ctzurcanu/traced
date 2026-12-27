@@ -2,3 +2,13 @@ number: '13.10'
 title: The song of victory
 status: draft
 summary: After the rescue the people sing what the god has done.
+variants:
+- text: kadesh
+  where: the Poem
+  says: A king has his victory sung on temple walls and gives the glory to his god.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-kadesh
+    backs: telling
+    says: The Poem is written on the walls of five temples.

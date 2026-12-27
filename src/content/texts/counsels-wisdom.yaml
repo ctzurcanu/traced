@@ -1,0 +1,20 @@
+title: Counsels of Wisdom
+tradition: Babylonian
+language: Akkadian
+start: -1600
+end: -1150
+when: 2nd millennium BC, Old Babylonian or (W. G. Lambert) Kassite period
+evidence:
+  kind: copy
+  source: wp-counsels
+disputed: true
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: the place of writing is not known
+about: A Babylonian sage gives his son advice on speech, quarrels, marriage and enemies.
+edition:
+  label: after G. A. Barton (1920), Internet Ancient History Sourcebook
+  url: https://sourcebooks.web.fordham.edu/ancient/2000akkadprecepts.asp
+  reproduced: false

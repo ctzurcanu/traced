@@ -1,9 +1,13 @@
 title: Plato
 tradition: Greek
 language: Greek
-start: -385
-end: -350
-when: 4th century BC
+start: -399
+end: -347
+when: c. 399–347 BC
+evidence:
+  kind: copy
+  source: laches-papyrus
+  note: Plato died about 348 BC. The oldest surviving copy is a papyrus of the Laches, of 300–250 BC.
 disputed: false
 place:
   name: Athens
@@ -12,6 +16,9 @@ place:
   note: his school was there
 about: The dialogues, among them Phaedo and Republic.
 edition:
-  label: Wikipedia, “Book of Wisdom”
-  url: https://en.wikipedia.org/wiki/Book_of_Wisdom
-  reproduced: false
+  label: Plato, Republic, translated by B. Jowett, Project Gutenberg
+  url: https://github.com/GITenberg/The-Republic-of-Plato_55201
+  reproduced: true
+oldest:
+  when: papyrus of the Laches, 300–250 BC
+  place: Egypt

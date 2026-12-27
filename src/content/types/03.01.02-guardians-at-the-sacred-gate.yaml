@@ -1,4 +1,4 @@
-number: '3.1.2'
+number: 3.1.2
 title: Guardians at the sacred gate
 status: draft
 ref: Genesis 3:24
@@ -24,7 +24,6 @@ variants:
   says: Scorpion-beings guard the mountain gate on the way to the jewelled garden.
   tie: similar
   sure: medium
-  sources: []
 origin: The word cherub is related to Akkadian names for protective spirits. The flaming sword has no exact parallel.
 literature:
 - day

@@ -4,6 +4,9 @@ language: Akkadian
 start: -1930
 end: -1770
 when: c. 1930–1770 BC
+evidence:
+  kind: copy
+  source: wp-eshnunna
 disputed: true
 place:
   name: Eshnunna

@@ -38,6 +38,9 @@ variants:
   - id: wp-gudea
     backs: telling
     says: A god orders the ruler to build his house.
+  excerpt: His arm was bent, holding a lapis lazuli tablet in his hand, and he was setting down the plan of the house.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-217
 origin: Temple and dynasty belong together in royal texts. The refusal of the temple is the unusual part.
 sources:
 - id: wp-covenant

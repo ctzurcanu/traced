@@ -31,12 +31,14 @@ variants:
   - id: quick
     backs: tie
     says: The Sefire treaties have curses in which what is done to an object will happen to the partner; Jeremiah 34 likens covenant-breakers to a calf cut in two.
+  excerpt: As this bow and these arrows are broken, thus Inurta and Hadad shall break [the bow of Matti’el] and the bows of his nobles.
+  excerptBy: the page names none
+  excerptFrom: wp-sefire
 - text: esarhaddon-treaty
   where: lines 547–554
   says: As young sheep are cut open, so may the entrails of the oath-breaker’s children roll at their feet.
   tie: shared
   sure: medium
-  sources: []
 origin: A real legal custom of Syria and Mesopotamia. In Genesis it is God, not the weaker party, who takes the oath upon himself.
 sources: []
 literature: []

@@ -24,6 +24,16 @@ variants:
   - id: wp-ahiqar
     backs: tie
     says: Some of his sayings resemble Proverbs.
+- text: aristotle
+  where: History of Animals 9.38–40
+  says: Ants and bees are the workers among the animals and have no master over them.
+  tie: borrowed
+  sure: low
+  passage: Proverbs 6:6-11
+  sources:
+  - id: bltn-bee
+    backs: tie
+    says: The Greek of Proverbs 6:8 adds a bee to the ant, and its wording may come from Aristotle; commenters there disagree.
 origin: Greek fables tell of the ant and the idle cicada or beetle; they were written down later. Which way they travelled is not known.
 sources: []
 literature: []

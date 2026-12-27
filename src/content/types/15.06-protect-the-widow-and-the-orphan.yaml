@@ -30,6 +30,9 @@ variants:
   - id: wp-ur-nammu
     backs: telling
     says: Quotes this claim from the prologue.
+  excerpt: The orphan was not delivered up to the rich man; the widow was not delivered up to the mighty man
+  excerptBy: S. N. Kramer
+  excerptFrom: wp-ur-nammu
 - text: hammurabi
   where: prologue and epilogue
   says: That the strong may not oppress the weak, and to give justice to orphan and widow.
@@ -44,7 +47,6 @@ variants:
   says: A son accuses the sick king of failing the widow and the orphan.
   tie: shared
   sure: medium
-  sources: []
 origin: A fixed duty of the just king across the region. The Bible lays it on everyone, and adds the foreigner.
 sources: []
 literature: []

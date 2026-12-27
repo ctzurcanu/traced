@@ -4,6 +4,9 @@ language: Egyptian
 start: -1300
 end: -1100
 when: New Kingdom, c. 1300–1100 BC
+evidence:
+  kind: copy
+  source: wp-song
 disputed: false
 place:
   name: Thebes

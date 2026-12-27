@@ -4,6 +4,9 @@ language: a building, not a text
 start: -1000
 end: -740
 when: Iron Age
+evidence:
+  kind: copy
+  source: wp-solomon-temple
 disputed: true
 place:
   name: Ain Dara

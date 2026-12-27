@@ -1,0 +1,20 @@
+title: Prayer to Any God
+tradition: Mesopotamian
+language: Sumerian and Akkadian
+start: -668
+end: -627
+when: copy from the library of Ashurbanipal, 668–627 BC
+evidence:
+  kind: copy
+  source: ib-prayer-to-any-god
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: the royal library
+about: Someone who does not know which god is angry, or why, asks to be forgiven.
+edition:
+  label: intertextual.bible, after S. Langdon (1927)
+  url: https://intertextual.bible/read/prayer-to-any-god
+  reproduced: false

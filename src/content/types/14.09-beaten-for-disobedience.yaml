@@ -2,3 +2,16 @@ number: '14.9'
 title: Beaten for disobedience
 status: draft
 summary: An army that goes out against the god’s will is beaten.
+variants:
+- text: cuthean
+  where: whole text
+  says: A king goes to war against the omens, and three armies are destroyed.
+  tie: shared
+  sure: high
+  excerpt: I will cast aside that (oracle) of the gods; I will be in control of myself.
+  excerptBy: B. R. Foster
+  excerptFrom: wp-cuthean
+  sources:
+  - id: wp-cuthean
+    backs: telling
+    says: Three armies are annihilated in three years.

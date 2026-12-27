@@ -29,6 +29,8 @@ variants:
   - id: wp-destinies
     backs: telling
     says: Whoever holds the tablet has power over the fates; Marduk seizes it from Kingu. The page makes no comparison with the Bible.
+  excerpt: Marduk took from him the TABLET OF DESTINIES, which should never have been his, He sealed it with a seal and fastened it on his breast
+  excerptFrom: ed-enuma
 - text: book-dead
   where: spell 125
   says: Thoth writes down the result of the weighing.
@@ -38,6 +40,8 @@ variants:
   - id: wp-book-dead
     backs: telling
     says: Describes the judgement in spell 125.
+  excerpt: My heart whereby I came into being. Let none stand up to oppose me at my judgment.
+  excerptFrom: ed-budge
 origin: Babylon’s gods fixed the fates of the year in writing at the New Year. In the Bible the book holds names and deeds rather than fates.
 sources: []
 literature: []

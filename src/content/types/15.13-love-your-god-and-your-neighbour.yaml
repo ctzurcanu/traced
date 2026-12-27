@@ -3,3 +3,16 @@ title: Love your god and your neighbour
 status: draft
 ref: Deuteronomy 6:1-19
 summary: The whole law is summed up in love and in the memory of having been a stranger.
+variants:
+- text: esarhaddon-treaty
+  where: section 24
+  says: Subjects must love the king’s heir.
+  tie: shared
+  sure: high
+  excerpt: You shall love Assurbanipal, the great crown prince designate
+  excerptBy: the page names none
+  excerptFrom: intertextual-love
+  sources:
+  - id: intertextual-love
+    backs: tie
+    says: The page derives the command to love God from such loyalty oaths; the study it quotes is more cautious.

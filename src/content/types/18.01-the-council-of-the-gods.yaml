@@ -40,6 +40,8 @@ variants:
   - id: wp-council
     backs: tie
     says: The Mesopotamian assembly under Anu is described beside the biblical ones.
+  excerpt: All the great gods, who issue decrees. They entered in, they filled [the court] before Anshar. Brother [god] kissed brother [god] in the [divine] assembly, They held a meeting, they sat down to a feast
+  excerptFrom: ed-enuma
 origin: The heavenly court is shared by the whole region. The psalm uses it to depose the other gods.
 sources:
 - id: chavel

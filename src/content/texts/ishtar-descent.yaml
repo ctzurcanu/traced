@@ -4,6 +4,8 @@ language: Akkadian
 start: -1200
 end: -650
 when: copies from the late 2nd millennium BC on
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Nineveh

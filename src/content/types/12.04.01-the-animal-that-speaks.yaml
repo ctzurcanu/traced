@@ -1,4 +1,4 @@
-number: '12.4.1'
+number: 12.4.1
 title: The animal that speaks
 status: draft
 ref: Numbers 22:21-35
@@ -18,7 +18,8 @@ variants:
   says: The horse Xanthus is given speech by Hera and tells Achilles of his death.
   tie: similar
   sure: medium
-  sources: []
+  excerpt: Then fleet Xanthus answered under the yoke–for white-armed Juno had endowed him with human speech–and he bowed his head till his mane touched the ground as it hung down from under the yoke-band. "Dread Achilles," said he, "we will indeed save you now, but the day of your death is near
+  excerptFrom: ed-iliad
 origin: Speaking animals are common in tales. The two scenes share the mount that warns its rider, but no connection is shown.
 sources: []
 literature: []

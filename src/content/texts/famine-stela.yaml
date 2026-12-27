@@ -1,0 +1,20 @@
+title: Famine Stela
+tradition: Egyptian
+language: Egyptian
+start: -205
+end: -180
+when: 2nd century BC, telling of c. 2650 BC
+evidence:
+  kind: copy
+  source: wp-famine-stela
+disputed: true
+place:
+  name: Sehel Island
+  lat: 24.06
+  lon: 32.87
+  note: carved on the rock there
+about: Seven years without the Nile’s flood end after a god speaks in a dream.
+edition:
+  label: E. A. W. Budge, Legends of the Gods (1912), Project Gutenberg
+  url: https://github.com/GITenberg/Legends-of-the-Gods-The-Egyptian-Texts-edited-with-Translations_9411
+  reproduced: true

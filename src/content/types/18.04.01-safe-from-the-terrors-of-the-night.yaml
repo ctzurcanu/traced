@@ -1,4 +1,4 @@
-number: '18.4.1'
+number: 18.4.1
 title: Safe from the terrors of the night
 status: draft
 ref: Psalms 91:1-16
@@ -16,7 +16,19 @@ parts:
 - wings and messengers that guard
 hebrew: “You will not fear the terror of the night.”
 greek: In verse 6 “the demon of noonday”.
-variants: []
+variants:
+- text: arslan-tash
+  where: first amulet
+  says: A spell shuts the house against the demons of the night.
+  tie: similar
+  sure: medium
+  excerpt: pass by immediately this night!
+  excerptBy: C. Häberl
+  excerptFrom: wp-arslan-tash
+  sources:
+  - id: wp-arslan-tash
+    backs: telling
+    says: The spell is against demons of the night.
 origin: The words for plague and destruction, deber and qeteb, are often read as the names of old powers, and later Jewish readers took them as demons. Amulets from Arslan Tash in Syria are often compared; no online source for that has been opened yet.
 sources:
 - id: wp-psalm91

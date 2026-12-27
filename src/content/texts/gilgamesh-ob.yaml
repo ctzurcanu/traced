@@ -4,6 +4,8 @@ language: Akkadian
 start: -1800
 end: -1650
 when: c. 1800–1650 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Larsa

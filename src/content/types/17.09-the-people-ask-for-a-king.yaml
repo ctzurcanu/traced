@@ -3,3 +3,11 @@ title: The people ask for a king
 status: draft
 ref: 1 Samuel 8:1-9
 summary: A people without a king wants one, and is told what it will cost.
+variants:
+- text: herodotus
+  where: 1.97–98
+  says: The Medes, tired of lawlessness, decide to have a king and build him a palace and a guard.
+  tie: similar
+  sure: high
+  excerpt: … let us set up a king from among ourselves, and thus the land will be well governed and we ourselves shall turn to labour, and shall not be ruined by lawlessness.
+  excerptFrom: ed-herodotus

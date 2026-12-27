@@ -27,6 +27,9 @@ variants:
   - id: wp-ur-lament
     backs: telling
     says: Patron deities abandon their temples; the bull of Eridug leaves his.
+  excerpt: He has abandoned his cow-pen and has let the breezes haunt his sheepfold.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-222
 - text: mesha
   where: lines 5–9
   says: Chemosh, angry, lets his land be oppressed, then returns.
@@ -36,6 +39,9 @@ variants:
   - id: wp-mesha
     backs: telling
     says: Chemosh was angry with his land.
+  excerpt: Omri was king of Israel, and oppressed Moab during many days, and Chemosh was angry with his aggressions.
+  excerptBy: J. King (1878)
+  excerptFrom: wp-mesha
 origin: 'An old answer to the question how a holy city can fall: not the god’s weakness, but his decision.'
 sources: []
 literature: []

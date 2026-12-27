@@ -1,0 +1,20 @@
+title: Aristophanes, The Birds
+tradition: Greek
+language: Greek
+start: -414
+end: -414
+when: 414 BC
+evidence:
+  kind: mention
+  source: ed-birds
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was performed
+about: A comedy in which the birds tell how the world began.
+edition:
+  label: Aristophanes, The Birds, Project Gutenberg
+  url: https://github.com/GITenberg/The-Birds_3013
+  reproduced: true

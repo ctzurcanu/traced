@@ -1,4 +1,4 @@
-number: '5.7.1'
+number: 5.7.1
 title: The mighty hunter king
 status: draft
 ref: Genesis 10:8-12
@@ -24,7 +24,6 @@ variants:
   says: Gilgamesh of Uruk (Erech) is hero, hunter and city king.
   tie: similar
   sure: low
-  sources: []
 origin: Nimrod has been matched with the god Ninurta, with Sargon of Akkad, with Assyrian kings and with Gilgamesh. None is generally accepted.
 literature:
 - levin

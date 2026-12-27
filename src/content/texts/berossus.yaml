@@ -1,0 +1,22 @@
+title: Berossus, Babyloniaca
+tradition: Babylonian
+language: Greek
+start: -290
+end: -278
+when: lost; said to have been written c. 290–278 BC
+evidence:
+  kind: mention
+  lost: true
+  source: wp-berossus
+  note: A priest of Bel in Babylon wrote three books in Greek for King Antiochus I; Tatian (2nd century AD) gives the third year of his reign. No copy survives. Vitruvius, Seneca, Pliny, Josephus and others name him. His stories of the creation and the flood come through Alexander Polyhistor (c. 65 BC, also lost), in the Chronicle of Eusebius (c. AD 260–340).
+disputed: true
+place:
+  name: Babylon
+  lat: 32.536
+  lon: 44.421
+  note: where Berossus was a priest of Bel
+about: A Babylonian priest retells his people’s traditions in Greek.
+edition:
+  label: I. P. Cory, Ancient Fragments (1832), as reprinted by Budge and G. Smith, public domain
+  url: https://github.com/GITenberg/The-Chaldean-Account-of-Genesis-Containing-the-description-of-the-creation-the-fall-of-man-th__60559
+  reproduced: true

@@ -7,7 +7,6 @@ import { allBooks } from '../../lib/bible-index';
 import { bookPath, bookTitle } from '../../lib/scripture';
 import { getCollection } from 'astro:content';
 import { withIdeas } from '../../lib/types';
-import { partTotal } from '../../lib/reference-totals';
 
 export function getStaticPaths() {
 	const all = allBooks();
@@ -25,7 +24,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const data = withIdeas(book, bookSurface(book, chapters, sections), await getCollection('types'), new Map((await getCollection('texts')).map((x) => [x.id, x.data])), base);
 const nav = {
 	prev: prev ? { href: base + bookPath(prev, 1), label: prev } : undefined,
-	next: next ? { href: base + bookPath(next, 1), label: next } : { href: `${base}h-bible/references`, label: `References: ${partTotal('hebrew')}` },
+	next: next ? { href: base + bookPath(next, 1), label: next } : { href: `${base}h-bible/references`, label: 'References and sources' },
 };
 ---
 

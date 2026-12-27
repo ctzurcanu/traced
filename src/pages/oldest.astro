@@ -1,0 +1,69 @@
+---
+/** All ideas in one list, sorted by the oldest text each is found in. */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getCollection } from 'astro:content';
+import { byNumber, nice, typePath, witnesses } from '../lib/types';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const texts = new Map((await getCollection('texts')).map((x) => [x.id, x.data]));
+const rows = byNumber(await getCollection('types'))
+	.map(({ data }) => {
+		const all = witnesses(data, texts);
+		return { data, first: all[0], bible: all.find((x) => !x.id) };
+	})
+	.filter((x) => x.first)
+	.sort((a, b) => a.first.start + a.first.end - b.first.start - b.first.end);
+/** A heading for each stretch of time in which an oldest text was written. */
+const ERAS: [number, string][] = [
+	[-2000, 'Before 2000 BC'],
+	[-1500, '2000–1500 BC'],
+	[-1000, '1500–1000 BC'],
+	[-500, '1000–500 BC'],
+	[-300, '500–300 BC'],
+	[Infinity, 'From 300 BC'],
+];
+const eras = ERAS.map(([to, title], i) => ({ id: `e${i}`, title, rows: rows.filter(({ first }) => (first.start + first.end) / 2 < to && (i === 0 || (first.start + first.end) / 2 >= ERAS[i - 1][0])) })).filter((x) => x.rows.length);
+---
+
+<StarlightPage frontmatter={{ title: 'Ideas by oldest text', description: 'All ideas, sorted by the oldest text each is found in.', tableOfContents: false, prev: false, next: false }}>
+	<p>
+		The same {rows.length} ideas as in the <a href={base}>index</a>, sorted by the oldest text traced so far for each. Ideas in the last part have no older text yet and start with the Bible or the Septuagint, unless an older text is named.
+	</p>
+	<p>{eras.map((x, i) => <Fragment>{i > 0 && ' · '}<a href={`#${x.id}`}>{x.title}</a> ({x.rows.length})</Fragment>)}</p>
+	{
+		eras.map((era) => (
+			<Fragment>
+				<h2 id={era.id}>{era.title}</h2>
+				<table class="idea-index by-age">
+					<thead>
+						<tr>
+							<th>Written</th>
+							<th>Idea</th>
+							<th>Oldest text</th>
+							<th>In the Bible</th>
+						</tr>
+					</thead>
+					<tbody>
+						{era.rows.map(({ data, first, bible }) => (
+							<tr>
+								<td>{first.when}</td>
+								<td>
+									<a href={base + typePath(data.number)}>
+										{data.number} {data.title}
+									</a>
+								</td>
+								<td>
+									{first.id ? <a href={`${base}texts#${first.id}`}>{first.title}</a> : first.title}
+									{first.unsure && <span class="tie" title="Not certain which is older"> ?</span>}
+									{first.similar && <span class="tie"> similar only</span>}
+									<div class="at">{first.id ? `${first.where}, ` : ''}{first.place}</div>
+								</td>
+								<td>{data.ref ? nice(data.ref) : bible?.refs[0] ? nice(bible.refs[0].ref) : ''}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</Fragment>
+		))
+	}
+</StarlightPage>

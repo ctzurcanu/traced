@@ -2,3 +2,13 @@ number: '14.8'
 title: Scouts sent ahead
 status: draft
 summary: Spies look at the land, and their report decides what the people will do.
+variants:
+- text: kadesh
+  where: the Bulletin
+  says: Two captured men give a false report, and the army walks into a trap.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-kadesh
+    backs: telling
+    says: Two Shasu mislead the king about where the enemy is.

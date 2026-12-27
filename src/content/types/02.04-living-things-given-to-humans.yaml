@@ -15,7 +15,9 @@ variants:
   says: The god made plants, cattle, birds and fish to feed human beings.
   tie: similar
   sure: medium
-  sources: []
+  excerpt: Well tended is mankind - the cattle of the god
+  excerptBy: W. van den Dungen
+  excerptFrom: sofiatopia-merikare
 - text: atrahasis
   where: Tablet I and Tablet III
   says: 'The opposite: human increase disturbs the gods, who finally limit it.'
@@ -25,6 +27,11 @@ variants:
   - id: yale-3
     backs: tie
     says: 'Genesis 1 turns round the view that humans exist to serve the gods: “almost like a polemical inversion”.'
+- text: aristotle
+  where: Politics 1.8, 1256b
+  says: Plants exist for the animals, and the animals for people.
+  tie: similar
+  sure: medium
 origin: “Be fruitful and multiply” is often read as a deliberate answer to Atrahasis, where human increase is the problem.
 literature:
 - moran

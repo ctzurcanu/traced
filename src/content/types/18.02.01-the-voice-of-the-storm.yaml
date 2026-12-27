@@ -1,4 +1,4 @@
-number: '18.2.1'
+number: 18.2.1
 title: The voice of the storm
 status: draft
 ref: Psalms 29:1-11
@@ -25,6 +25,11 @@ variants:
   - id: wp-psalm29
     backs: tie
     says: 'F. M. Cross: scholars have long seen dependence on Canaanite myth, the Baal Cycle above all.'
+  excerpt: 'I shall surely put a window in the house,
+
+    A casement in the midst of the palace!'
+  excerptBy: A. Leitch, online text
+  excerptFrom: hanover-baal
 origin: It has been called a Baal hymn with the name changed. At least it is written in the language of such hymns.
 sources: []
 literature: []

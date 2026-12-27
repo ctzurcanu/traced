@@ -1,6 +1,6 @@
 /**
- * Builds a study surface for one Bible book: English (BSB) by section, the original and the cross-references.
- * The ideas, and the map and timeline of where and when the texts were written, are added by withIdeas (types.ts).
+ * Builds a study surface for one Bible book: English (BSB) by section, and the original.
+ * The ideas, the older texts, and the map and timeline of where and when the texts were written, are added by withIdeas (types.ts).
  */
 import { bookData } from './bible';
 import { SIGN, signOf } from './scripture';
@@ -33,7 +33,5 @@ export function bookSurface(book: string, chapterSizes: number[], sections: Sect
 			items: [],
 		},
 	];
-	// No cross-references are collected for the books that are only in the Septuagint.
-	if (signOf(book) !== SIGN.greek) columns.push({ kind: 'xref', id: 'xref', title: { en: 'Cross-References', ro: 'Trimiteri' }, source: 'en', items: [] });
 	return { title: book, columns, marks: [], links: [] };
 }

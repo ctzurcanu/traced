@@ -4,6 +4,9 @@ language: Akkadian
 start: -1755
 end: -1750
 when: c. 1750 BC
+evidence:
+  kind: copy
+  source: wp-hammurabi
 disputed: false
 place:
   name: Babylon
@@ -12,6 +15,6 @@ place:
   note: the king’s capital; the main stele was carried off to Susa
 about: The best preserved of the Babylonian law collections, framed by a prologue and an epilogue.
 edition:
-  label: Wikipedia, “Code of Hammurabi”
-  url: https://en.wikipedia.org/wiki/Code_of_Hammurabi
-  reproduced: false
+  label: The Oldest Code of Laws in the World, translated by C. H. W. Johns (1903), Project Gutenberg
+  url: https://github.com/GITenberg/The-Oldest-Code-of-Laws-in-the-WorldB.C.-2285-2242_17150
+  reproduced: true

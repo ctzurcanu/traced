@@ -212,8 +212,8 @@ export const collections = {
 			/** How the main passage tells it in Hebrew (none for the books that are only in the Septuagint) and in Greek. */
 			hebrew: z.string().optional(),
 			greek: z.string().optional(),
-			/** The same idea in older texts (ids in src/content/texts/). A text that is later than the passage by every dating is not listed. passage: the passage it is linked to, when that is not the main one. tie, sure: how it is related to the main passage, and how certain that is. */
-			variants: z.array(z.object({ text: z.string(), where: z.string(), passage: z.string().optional(), says: z.string(), tie, sure, excerpt: z.string().optional(), sources: z.array(cited).default([]) })).default([]),
+			/** The same idea in older texts (ids in src/content/texts/). A text whose oldest proof is later than that of the passage may stand here, but it is not linked. passage: the passage it is linked to, when that is not the main one. tie, sure: how it is related to the main passage, and how certain that is. excerpt: the lines themselves; excerptBy, excerptFrom: their translator and the page they were read on (id in src/data/sources.json), when that is not the edition of the text. */
+			variants: z.array(z.object({ text: z.string(), where: z.string(), passage: z.string().optional(), says: z.string(), tie, sure, excerpt: z.string().optional(), excerptBy: z.string().optional(), excerptFrom: z.string().optional(), sources: z.array(cited).default([]) })).default([]),
 			/** Ties between the other texts themselves. */
 			links: z.array(z.object({ from: z.string(), to: z.string(), tie, sure, note: z.string() })).default([]),
 			origin: z.string().optional(),
@@ -234,10 +234,25 @@ export const collections = {
 			title: z.string(),
 			tradition: z.string(),
 			language: z.string(),
-			/** Years, negative before our era. */
+			/** When it is known to have been written; when that is not known, its oldest proof. Years, negative before our era. */
 			start: z.number(),
 			end: z.number(),
 			when: z.string(),
+			/** What proves it: a surviving copy, or a mention of the text itself by someone else. source: in src/data/sources.json; without it, no page that dates the copy has been read. */
+			evidence: z.object({
+				kind: z.enum(['copy', 'mention']),
+				source: z.string().optional(),
+				/** What is known, in a sentence or two. */
+				note: z.string().optional(),
+				/** It could be older than the passages it is linked to, for the reason in the note, but that is not proven: linked with a question mark. */
+				unsure: z.boolean().default(false),
+				/** Nothing of the text itself survives: it is named on the pages of its ideas, and not linked. */
+				lost: z.boolean().default(false),
+			}),
+			/** When scholars think it was composed. Not shown on the maps and timelines, and not used for the links. */
+			estimate: z.object({ start: z.number(), end: z.number(), when: z.string() }).optional(),
+			/** The oldest surviving copy, where the text is older than that. */
+			oldest: z.object({ when: z.string(), place: z.string().optional() }).optional(),
 			disputed: z.boolean(),
 			place: z.object({ name: z.string(), lat: z.number(), lon: z.number(), note: z.string() }),
 			about: z.string(),

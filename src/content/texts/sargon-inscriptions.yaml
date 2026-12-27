@@ -1,0 +1,20 @@
+title: Inscriptions of Sargon II
+tradition: Assyrian
+language: Akkadian
+start: -721
+end: -705
+when: 721–705 BC
+evidence:
+  kind: copy
+  source: oracc-corpus
+disputed: false
+place:
+  name: Dur-Sharrukin (Khorsabad)
+  lat: 36.51
+  lon: 43.23
+  note: the city the king built
+about: The king’s wars, among them the march against Urartu told in a letter to the god Ashur.
+edition:
+  label: Royal Inscriptions of the Neo-Assyrian Period, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

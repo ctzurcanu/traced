@@ -19,13 +19,29 @@ variants:
   - id: wp-apkallu
     backs: telling
     says: The seven sages and their figures in the ritual.
+- text: berossus
+  where: Book 1
+  says: Oannes comes from the sea and teaches writing, building, law and farming.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-apkallu
+    backs: telling
+    says: Oannes gave people “letters and sciences, and every kind of art”.
+- text: plato
+  where: Protagoras 321c–d
+  says: Prometheus steals fire and the crafts of the gods and gives them to man.
+  tie: similar
+  sure: medium
+  excerpt: … stole the mechanical arts of Hephaestus and Athene, and fire with them (they could neither have been acquired nor used without fire), and gave them to man.
+  excerptFrom: ed-protagoras
 origin: The idea that civilisation began before the flood is shared. Genesis makes the founders ordinary humans.
 literature:
 - kvanvig
 - westermann
 related:
 - '5.2'
-- '4.2.1'
+- 4.2.1
 motifs:
 - id: A1400
   name: Acquisition of human culture

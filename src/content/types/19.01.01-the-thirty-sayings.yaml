@@ -1,4 +1,4 @@
-number: '19.1.1'
+number: 19.1.1
 title: The thirty sayings
 status: draft
 ref: Proverbs 22:17-23:11
@@ -25,9 +25,12 @@ variants:
   - id: wp-proverbs
     backs: tie
     says: A large part of 22:17–24:22 recasts it.
+  excerpt: Look to these thirty chapters; they inform, they educate.
+  excerptBy: the page names none
+  excerptFrom: wp-amenemope
 origin: 'The clearest case in the Bible of a text taken over from another literature. It was reworked freely: the order differs and the God of Israel stands in place of the Egyptian gods.'
 sources: []
 literature: []
 related:
 - '15.7'
-- '19.1.2'
+- 19.1.2

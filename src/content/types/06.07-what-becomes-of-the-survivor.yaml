@@ -15,9 +15,9 @@ variants:
   says: Ziusudra is given life like a god and settled in Dilmun.
   tie: similar
   sure: high
-  excerpt: |-
-    Life like (that of) a god he gives to him,
-    An eternal soul like (that of) a god he creates for him.
+  excerpt: 'Life like (that of) a god he gives to him,
+
+    An eternal soul like (that of) a god he creates for him.'
   sources:
   - id: wp-eridu
     backs: telling
@@ -27,14 +27,25 @@ variants:
   says: Uta-napishti and his wife become like gods, far away at the mouth of the rivers.
   tie: similar
   sure: high
-  excerpt: |-
-    Formerly Uta-Napishtim was a man merely,
+  excerpt: 'Formerly Uta-Napishtim was a man merely,
+
     But now let Uta-Napishtim and his wife be like unto the gods, ourselves.
-    Uta-Napishtim shall dwell afar off, at the mouth of the rivers.
+
+    Uta-Napishtim shall dwell afar off, at the mouth of the rivers.'
   sources:
   - id: cambridge-nations
     backs: tie
     says: The flood heroes “win eternal life and are removed from the human sphere”, and no peoples descend from them.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: Xisuthros disappears to live with the gods.
+  tie: similar
+  sure: high
+  excerpt: … it was upon account of his piety that he was translated to live with the gods.
+  sources:
+  - id: livius-flood
+    backs: telling
+    says: He went to the dwelling place of the gods.
 links:
 - from: sumerian-flood
   to: gilgamesh-xi
@@ -47,5 +58,5 @@ literature:
 - day
 related:
 - '4.1'
-- '4.2.1'
+- 4.2.1
 motifs: []

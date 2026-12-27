@@ -30,9 +30,28 @@ variants:
   - id: wp-mis-pi
     backs: telling
     says: The washing removes human contamination; the opening of the mouth brings the statue to life.
+- text: herodotus
+  where: '1.131'
+  says: The Persians have no images, temples or altars and laugh at those who do.
+  tie: similar
+  sure: high
+  excerpt: Images and temples and altars they do not account it lawful to erect, nay they even charge with folly those who do these things; and this, as it seems to me, because they do not account the gods to be in the likeness of men
+  excerptFrom: ed-herodotus
+- text: xenophanes
+  where: fragment 23
+  says: God is unlike mortals in body and in thought.
+  tie: similar
+  sure: high
+  excerpt: One god, the greatest among gods and men, neither in form like unto mortals nor in thought
+  excerptBy: the page names none
+  excerptFrom: wp-xenophanes
+  sources:
+  - id: wp-xenophanes
+    backs: telling
+    says: Xenophanes rejects gods in human form.
 origin: The mockery answers a real belief. In Babylon the statue was no longer man’s work after the ritual; the prophets insist that it is.
 sources: []
 literature: []
 related:
 - '16.2'
-- '4.3.1'
+- 4.3.1

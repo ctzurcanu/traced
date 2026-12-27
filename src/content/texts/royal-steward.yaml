@@ -1,0 +1,20 @@
+title: Tomb inscription of a royal steward, Silwan
+tradition: Judahite
+language: Hebrew
+start: -700
+end: -601
+when: 7th century BC, by the shape of the letters
+evidence:
+  kind: copy
+  source: wp-steward
+disputed: false
+place:
+  name: Silwan
+  lat: 31.77
+  lon: 35.24
+  note: above the door of a rock tomb facing Jerusalem; now in the British Museum
+about: An official “over the house” writes that no silver or gold lies in his tomb. The name is broken; that he is the Shebna of Isaiah 22 is a proposal, not proven.
+edition:
+  label: BiblicalHebrew.com
+  url: https://biblicalhebrew.com/the-royal-steward-inscription-and-the-biblical-reference-%D7%90%D7%A9%D7%A8-%D7%A2%D7%9C-%D7%94%D7%91%D7%99%D7%AA-one-who-is-over-the-house-clone
+  reproduced: true

@@ -33,9 +33,23 @@ variants:
   - id: wp-ur-nammu
     backs: telling
     says: The prologue tells how the king protected orphan and widow and fixed the weights.
+  excerpt: establish equity in the land
+  excerptBy: S. N. Kramer
+  excerptFrom: wp-ur-nammu
+- text: plato
+  where: Laws 624a–b
+  says: The laws of Crete come from Zeus, whom Minos went to meet.
+  tie: similar
+  sure: high
+  excerpt: … every ninth year Minos went to converse with his Olympian sire, and was inspired by him to make laws for your cities
+  excerptFrom: ed-laws
+  sources:
+  - id: bibleinterp-gmirkin
+    backs: tie
+    says: R. Gmirkin holds that the laws of the Bible draw on Plato’s Laws; the reviewer finds this unproven.
 origin: In Mesopotamia the king gives the laws and the god gives him the wisdom. In Exodus the god gives the laws himself, and there is no king.
 sources: []
 literature: []
 related:
 - '15.2'
-- '15.4.1'
+- 15.4.1

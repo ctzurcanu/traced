@@ -3,3 +3,17 @@ title: The city and temple to come
 status: draft
 ref: Ezekiel 40:1-4
 summary: The ruined city will be rebuilt more splendid than before; its plan is shown in a vision.
+variants:
+- text: gudea
+  where: cylinder A
+  says: In a dream a ruler is shown the plan of the temple he must build.
+  tie: similar
+  sure: high
+  passage: Ezekiel 40:1-49
+  excerpt: His arm was bent, holding a lapis lazuli tablet in his hand, and he was setting down the plan of the house.
+  excerptBy: ETCSL
+  excerptFrom: wp-gudea
+  sources:
+  - id: wp-gudea
+    backs: telling
+    says: Gudea receives the plan of the temple in a dream.

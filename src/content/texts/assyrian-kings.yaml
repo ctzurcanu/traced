@@ -4,6 +4,8 @@ language: Akkadian
 start: -883
 end: -859
 when: 883–859 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Kalhu (Nimrud)

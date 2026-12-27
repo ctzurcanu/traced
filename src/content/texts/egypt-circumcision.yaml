@@ -1,0 +1,20 @@
+title: Uha’s account of his circumcision
+tradition: Egyptian
+language: Egyptian
+start: -2300
+end: -2200
+when: 23rd century BC
+evidence:
+  kind: copy
+  source: wp-circumcision
+disputed: false
+place:
+  name: Saqqara
+  lat: 29.87
+  lon: 31.22
+  note: the tombs with the oldest pictures of the rite
+about: A man tells that he was circumcised together with many others.
+edition:
+  label: Wikipedia, “History of circumcision”
+  url: https://en.wikipedia.org/wiki/History_of_circumcision
+  reproduced: false

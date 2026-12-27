@@ -1,0 +1,20 @@
+title: Tel Dan stele
+tradition: Aramean
+language: Aramaic
+start: -870
+end: -750
+when: 870–750 BC, generally 9th century
+evidence:
+  kind: copy
+  source: wp-tel-dan
+disputed: false
+place:
+  name: Dan
+  lat: 33.249
+  lon: 35.652
+  note: where the broken stele was found
+about: A king of Aram claims to have killed a king of Israel and a king of the House of David.
+edition:
+  label: Wikipedia, “Tel Dan stele”
+  url: https://en.wikipedia.org/wiki/Tel_Dan_stele
+  reproduced: false

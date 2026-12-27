@@ -2,3 +2,9 @@ number: '8.8'
 title: The younger before the elder
 status: draft
 summary: The younger brother gets what belongs to the first-born.
+variants:
+- text: kirta
+  where: KTU 1.15 iii
+  says: The god promises that the youngest child will be treated as the first-born.
+  tie: shared
+  sure: high

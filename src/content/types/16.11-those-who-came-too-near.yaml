@@ -2,3 +2,13 @@ number: '16.11'
 title: Those who came too near
 status: draft
 summary: Whoever takes a holy office or touches a holy thing without right is struck dead.
+variants:
+- text: hittite-temple
+  where: the rules for priests
+  says: Whoever comes near the gods unclean or takes their food dies with his family.
+  tie: shared
+  sure: high
+  sources:
+  - id: intertextual-hittite
+    backs: tie
+    says: The page compares the rules with the death of Nadab and Abihu; J. Milgrom (1991) compared them with the penalty in Malachi.

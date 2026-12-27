@@ -15,16 +15,23 @@ variants:
   says: Neither heaven nor earth has a name; only the mixed waters exist.
   tie: shared
   sure: high
-  excerpt: |-
-    When the heavens above were yet unnamed,
+  excerpt: 'When the heavens above were yet unnamed,
+
     And the name of the earth beneath had not been recorded,
+
     Apsu, the oldest of beings, their progenitor,
+
     Mummu Tiâmat, who bare each and all of them--
+
     Their waters were merged into a single mass.
+
     A field had not been measured, a marsh had not been searched out,
+
     When of the gods none was shining,
+
     A name had not been recorded, a fate had not been fixed,
-    The gods came into being in the midst of them.
+
+    The gods came into being in the midst of them.'
   sources:
   - id: yale-3
     backs: tie
@@ -37,22 +44,53 @@ variants:
   says: 'A long list of what was missing: no brick, no house, no city.'
   tie: shared
   sure: medium
-  excerpt: |-
-    No brick had been laid, no structure of brick had been erected.
+  excerpt: 'No brick had been laid, no structure of brick had been erected.
+
     No house had been made, no city had been built.
+
     No city had been made, no creature had been constituted.
-    Enlil's city, (i.e., Nippur) had not been made, E-kur had not been built,
+
+    Enlil''s city, (i.e., Nippur) had not been made, E-kur had not been built,
+
     Erech had not been made, E-Aena had not been built,
+
     The Deep (or Abyss) had not been made, Eridu had not been built.
+
     Of the holy house, the house of the gods, the dwelling-place had not been made.
-    All the lands were sea
-  sources: []
+
+    All the lands were sea'
 - text: atrahasis
   where: Tablet I, opening
   says: 'Opens with a time clause: when the gods still did the work of men.'
   tie: shared
   sure: medium
-  sources: []
+  excerpt: 'When the gods were man
+
+    they did forced labor, they bore drudgery'
+  excerptBy: after B. R. Foster
+  excerptFrom: livius-atrahasis
+- text: theogony
+  where: 116–125
+  says: First comes Chaos, then earth and love; night and day are born from it.
+  tie: similar
+  sure: high
+  excerpt: Verily at the first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundations of all the deathless ones who hold the peaks of snowy Olympus
+  excerptFrom: ed-hesiod
+  sources:
+  - id: wp-theogony
+    backs: telling
+    says: Chaos is the first state of the universe; the page compares it with the watery chaos of Enuma Elish.
+- text: plato
+  where: Timaeus 30a
+  says: The maker finds everything in disordered motion and brings it to order.
+  tie: similar
+  sure: medium
+  excerpt: … finding the whole visible sphere not at rest, but moving in an irregular and disorderly fashion, out of disorder he brought order, considering that this was in every way better than the other.
+  excerptFrom: ed-timaeus
+  sources:
+  - id: banner-gmirkin
+    backs: tie
+    says: R. Gmirkin holds that Genesis 1 draws on the Timaeus; the reviewer finds this interesting but not persuasive.
 origin: Opening a creation story with “when… not yet” is a Mesopotamian habit that Genesis shares. A shared form does not show that one text copied another.
 literature:
 - heidel-genesis

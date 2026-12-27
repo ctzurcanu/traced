@@ -1,5 +1,5 @@
 number: '20.2'
-title: How long, O Lord?
+title: How long, my god?
 status: draft
 ref: Psalms 13:1-6
 elsewhere:
@@ -29,6 +29,9 @@ variants:
   - id: wp-ludlul
     backs: telling
     says: He loses property, friends and health, and the poem ends in praise.
+  excerpt: What in one’s heart is contemptible, to one’s god is good!
+  excerptBy: H. Rawlinson, in G. A. Barton, Archaeology and the Bible
+  excerptFrom: whe-ludlul
 origin: Babylonian prayers to Ishtar and other gods have the same parts in the same order, and the very question “how long, my lady?”. A source for these is still to be opened.
 sources: []
 literature: []

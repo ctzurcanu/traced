@@ -1,4 +1,4 @@
-number: '1.1.1'
+number: 1.1.1
 title: The waters before the world
 status: draft
 ref: Genesis 1:2
@@ -15,10 +15,11 @@ variants:
   says: The first beings are two waters, Apsu and Tiamat, mingled together.
   tie: shared
   sure: medium
-  excerpt: |-
-    Apsu, the oldest of beings, their progenitor,
+  excerpt: 'Apsu, the oldest of beings, their progenitor,
+
     Mummu Tiâmat, who bare each and all of them--
-    Their waters were merged into a single mass.
+
+    Their waters were merged into a single mass.'
   sources:
   - id: yale-3
     backs: tie
@@ -32,7 +33,6 @@ variants:
   tie: shared
   sure: medium
   excerpt: All the lands were sea
-  sources: []
 - text: baal-cycle
   where: KTU 1.2
   says: Baal defeats Prince Sea. Other biblical poems remember such a fight; Genesis 1 does not.
@@ -42,6 +42,9 @@ variants:
   - id: wp-baal
     backs: telling
     says: Baal defeats Yam, the sea.
+  excerpt: It strikes the shoulders of Prince Yam … Yam sinks … Falls to the earth.
+  excerptBy: A. Leitch, online text
+  excerptFrom: hanover-baal
 origin: The picture is shared. The words tehom and Tiamat are related, but most scholars now derive both from an older common word rather than one from the other.
 literature:
 - tsumura

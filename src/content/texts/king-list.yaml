@@ -4,6 +4,8 @@ language: Sumerian
 start: -1900
 end: -1750
 when: this version (Weld-Blundell prism) c. 1800 BC; an older version without the kings before the flood is from the Ur III period
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Larsa

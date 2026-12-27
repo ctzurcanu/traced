@@ -32,6 +32,9 @@ variants:
   - id: wp-job
     backs: tie
     says: It is impossible to tell whether any of the parallel texts influenced the author.
+  excerpt: He who lives at evening is dead in the morning.
+  excerptBy: H. Rawlinson, in G. A. Barton, Archaeology and the Bible
+  excerptFrom: whe-ludlul
 - text: theodicy
   where: 27 stanzas
   says: A sufferer and his friend argue in turn, politely, like Job and his.
@@ -41,6 +44,16 @@ variants:
   - id: wp-theodicy
     backs: tie
     says: Similar to Job in form and theme.
+  excerpt: behold my grief—help me, look on my distress; know it.
+  excerptBy: W. G. Lambert
+  excerptFrom: wp-theodicy
+- text: works-days
+  where: 270–273
+  says: If the unjust win, it is bad to be just; yet Zeus will not let it be so.
+  tie: similar
+  sure: medium
+  excerpt: … neither I myself be righteous among men, nor my son–for then it is a bad thing to be righteous–if indeed the unrighteous shall have the greater right. But I think that all-wise Zeus will not yet bring that to pass.
+  excerptFrom: ed-hesiod
 origin: The question was old in Babylonia. Only Job brings God to court and is told he spoke rightly.
 sources: []
 literature: []

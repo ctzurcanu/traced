@@ -19,7 +19,18 @@ parts:
 - an animal instead
 hebrew: God tests Abraham; an angel stops him, and a ram is offered instead of Isaac.
 greek: “Your only son” becomes “your beloved son”.
-variants: []
+variants:
+- text: euripides
+  where: Iphigenia in Aulis; Iphigenia in Tauris 26–30
+  says: A father must sacrifice his daughter; the goddess puts a deer in her place.
+  tie: similar
+  sure: high
+  excerpt: Artemis rapt me, leaving in my place A deer to bleed
+  excerptFrom: ed-iphigenia
+  sources:
+  - id: wp-iphigenia
+    backs: telling
+    says: In Euripides and older poems a deer is put in the place of the girl.
 origin: Child sacrifice was known to the writers and condemned by them. Greek tales of Iphigenia and Phrixus have the substituted animal too, but no connection is shown.
 sources: []
 literature: []

@@ -1,0 +1,21 @@
+title: Instruction of Ankhsheshonq
+tradition: Egyptian
+language: Demotic Egyptian
+start: -300
+end: -100
+when: written between 300 and 100 BC
+evidence:
+  kind: copy
+  source: ib-the-instruction-of-ankhsheshonq
+  unsure: true
+disputed: true
+place:
+  name: Akhmim
+  lat: 26.565
+  lon: 31.75
+  note: said to be the find-spot of the papyrus
+about: Short sayings a priest writes for his son from prison. It may be older or younger than the Septuagint.
+edition:
+  label: intertextual.bible, after S. R. K. Glanville (1955)
+  url: https://intertextual.bible/read/the-instruction-of-ankhsheshonq
+  reproduced: false

@@ -1,0 +1,20 @@
+title: Journey of Wenamun
+tradition: Egyptian
+language: Egyptian
+start: -1100
+end: -900
+when: papyrus of about the 11th or 10th century BC
+evidence:
+  kind: copy
+  source: ed-budge
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: home of the envoy; the papyrus was found further north
+about: An Egyptian envoy goes to Byblos to buy cedar for the god’s barge.
+edition:
+  label: E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

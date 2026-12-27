@@ -4,6 +4,9 @@ language: Hebrew or Phoenician
 start: -1000
 end: -900
 when: 10th century BC
+evidence:
+  kind: copy
+  source: wp-gezer
 disputed: true
 place:
   name: Gezer

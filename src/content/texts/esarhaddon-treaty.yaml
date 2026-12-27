@@ -4,6 +4,9 @@ language: Akkadian
 start: -672
 end: -672
 when: 672 BC
+evidence:
+  kind: copy
+  source: wp-esarhaddon
 disputed: false
 place:
   name: Nimrud

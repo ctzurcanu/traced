@@ -4,6 +4,9 @@ language: objects and reliefs
 start: -1500
 end: -1100
 when: New Kingdom
+evidence:
+  kind: copy
+  source: wp-ark
 disputed: false
 place:
   name: Thebes

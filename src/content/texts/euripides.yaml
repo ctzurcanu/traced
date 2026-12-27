@@ -1,0 +1,20 @@
+title: Euripides
+tradition: Greek
+language: Greek
+start: -438
+end: -400
+when: 438 BC and later in the 5th century BC
+evidence:
+  kind: mention
+  source: wp-alcestis
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where the plays were performed
+about: 'Tragedies: Alcestis, Iphigenia in Aulis, Iphigenia in Tauris.'
+edition:
+  label: Euripides, Iphigenia in Tauris, translated by G. Murray (1910), Project Gutenberg
+  url: https://github.com/GITenberg/The-Iphigenia-in-Tauris-of-Euripides_5063
+  reproduced: true

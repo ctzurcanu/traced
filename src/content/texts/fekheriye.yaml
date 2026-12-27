@@ -4,6 +4,8 @@ language: Aramaic and Akkadian
 start: -850
 end: -800
 when: mid or late 9th century BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Tell Fekheriye

@@ -4,6 +4,9 @@ language: Akkadian
 start: -1307
 end: -1282
 when: c. 1307–1282 BC
+evidence:
+  kind: copy
+  source: wp-ludlul
 disputed: false
 place:
   name: Babylon
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Ludlul bēl nēmeqi”
   url: https://en.wikipedia.org/wiki/Ludlul_b%C4%93l_n%C4%93meqi
   reproduced: false
+oldest:
+  when: most of the 58 copies are Neo-Assyrian and Neo-Babylonian
+  place: Babylon

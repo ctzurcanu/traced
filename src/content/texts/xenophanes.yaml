@@ -1,0 +1,21 @@
+title: Xenophanes
+tradition: Greek
+language: Greek
+start: -570
+end: -478
+when: c. 570–478 BC
+evidence:
+  kind: mention
+  source: wp-xenophanes
+  note: Only quotations in later authors survive.
+disputed: false
+place:
+  name: Colophon
+  lat: 38.11
+  lon: 27.14
+  note: his birthplace
+about: A poet and thinker who mocked gods in human shape.
+edition:
+  label: Wikipedia, “Xenophanes”
+  url: https://en.wikipedia.org/wiki/Xenophanes
+  reproduced: false

@@ -19,6 +19,9 @@ variants:
   - id: wp-ur-nammu
     backs: telling
     says: A man who commits murder must be put to death.
+  excerpt: If a man commits a murder, that man must be killed.
+  excerptBy: S. N. Kramer
+  excerptFrom: wp-ur-nammu
 origin: The rule is common in ancient law. The reason, that humans are God’s image, is known only from Genesis.
 literature:
 - roth

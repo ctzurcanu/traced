@@ -4,6 +4,9 @@ language: Akkadian
 start: -1775
 end: -1760
 when: c. 1775–1760 BC
+evidence:
+  kind: copy
+  source: nissinen
 disputed: false
 place:
   name: Mari

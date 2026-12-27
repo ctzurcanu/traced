@@ -4,6 +4,9 @@ language: Greek
 start: -600
 end: -530
 when: probably 6th century BC
+evidence:
+  kind: copy
+  source: wp-catalogue
 disputed: true
 place:
   name: Athens
@@ -15,3 +18,6 @@ edition:
   label: M. L. West, The Hesiodic Catalogue of Women (1985)
   url: https://en.wikipedia.org/wiki/Catalogue_of_Women
   reproduced: false
+oldest:
+  when: papyri from the Hellenistic period on
+  place: Egypt

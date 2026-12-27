@@ -4,6 +4,8 @@ language: Egyptian
 start: -722
 end: -700
 when: stone c. 710 BC; the text is not older than c. 1300 BC
+evidence:
+  kind: copy
 disputed: true
 place:
   name: Memphis

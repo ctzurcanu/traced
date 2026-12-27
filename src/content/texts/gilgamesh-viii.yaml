@@ -4,6 +4,9 @@ language: Akkadian
 start: -1300
 end: -1000
 when: standard version
+evidence:
+  kind: copy
+  source: wp-gilgamesh
 disputed: false
 place:
   name: Uruk
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Epic of Gilgamesh”
   url: https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
   reproduced: false
+oldest:
+  when: tablets from the library of Ashurbanipal, 7th century BC
+  place: Nineveh

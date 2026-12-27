@@ -4,6 +4,9 @@ language: a dialect close to Aramaic and Ammonite
 start: -880
 end: -770
 when: c. 880–770 BC
+evidence:
+  kind: copy
+  source: wp-deir-alla
 disputed: false
 place:
   name: Deir Alla

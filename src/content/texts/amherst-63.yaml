@@ -1,0 +1,20 @@
+title: Psalm to Yaho in Papyrus Amherst 63
+tradition: Aramean
+language: Aramaic
+start: -700
+end: -300
+when: papyrus of the 4th or 3rd century BC; the poems in it are put in the 8th to 6th century BC
+evidence:
+  kind: copy
+  source: wp-amherst
+disputed: true
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: the papyrus was found there
+about: An Aramaic poem in Egyptian script asks Yaho, called Horus as well, for help in trouble. It runs close to Psalm 20.
+edition:
+  label: Wikipedia, “Papyrus Amherst 63”
+  url: https://en.wikipedia.org/wiki/Papyrus_Amherst_63
+  reproduced: false

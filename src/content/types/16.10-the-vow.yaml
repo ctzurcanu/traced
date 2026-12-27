@@ -2,3 +2,9 @@ number: '16.10'
 title: The vow
 status: draft
 summary: Someone promises the god a gift or a way of life, and must keep it.
+variants:
+- text: kirta
+  where: KTU 1.14 iv; 1.15 iii
+  says: A king vows gold to the goddess, forgets, and falls ill.
+  tie: shared
+  sure: high

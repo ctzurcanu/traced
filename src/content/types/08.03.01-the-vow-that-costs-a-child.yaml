@@ -1,4 +1,4 @@
-number: '8.3.1'
+number: 8.3.1
 title: The vow that costs a child
 status: draft
 ref: Judges 11:29-40
@@ -11,7 +11,19 @@ parts:
 - grief, and the vow is kept or not
 hebrew: Jephthah’s only daughter meets him with drums.
 greek: She is his “only-begotten”.
-variants: []
+variants:
+- text: euripides
+  where: Iphigenia in Aulis
+  says: A commander sacrifices his daughter so that the war can go on.
+  tie: similar
+  sure: high
+  sources:
+  - id: wp-iphigenia
+    backs: tie
+    says: The page calls the story of Jephthah’s daughter a similar one.
+  - id: bibleinterp-greek
+    backs: tie
+    says: R. Gnuse holds that Euripides may have inspired Judges 11; this is a proposal.
 origin: The same folktale (the type also survives in later collections). The Greek version is known only from late writers, so its age is uncertain.
 sources: []
 literature: []

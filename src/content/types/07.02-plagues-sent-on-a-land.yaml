@@ -40,6 +40,13 @@ variants:
   - id: wp-atrahasis
     backs: telling
     says: Enlil first sends plague, then decides on the flood.
+- text: iliad
+  where: 1.43–67
+  says: A god angry with a king shoots plague into the camp until the wrong is undone.
+  tie: similar
+  sure: high
+  excerpt: For nine whole days he shot his arrows among the people
+  excerptFrom: ed-iliad
 origin: Lists of blows by a god are common in curses and epics. The Ipuwer papyrus is not a report of the Exodus.
 sources: []
 literature: []

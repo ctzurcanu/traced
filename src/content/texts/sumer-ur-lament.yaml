@@ -1,0 +1,20 @@
+title: Lamentation over the Destruction of Sumer and Ur
+tradition: Sumerian
+language: Sumerian
+start: -2000
+end: -1900
+when: written c. 2000–1900 BC
+evidence:
+  kind: copy
+  source: ib-lamentation-over-the-destruction-of-sumer-and-ur
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: where most of the tablets were found
+about: The gods decide that Ur must fall; the land starves and the king is led away.
+edition:
+  label: intertextual.bible, after ETCSL
+  url: https://intertextual.bible/read/lamentation-over-the-destruction-of-sumer-and-ur
+  reproduced: false

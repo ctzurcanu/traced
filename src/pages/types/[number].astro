@@ -7,7 +7,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { getCollection } from 'astro:content';
 import IdeaTree from '../../components/IdeaTree.astro';
 import StudySurface from '../../components/StudySurface.astro';
-import { byNumber, mainRef, motifList, parentOf, typePath, typeSlug, typeSurface } from '../../lib/types';
+import { byNumber, linkedTexts, mainRef, motifList, parentOf, typePath, typeSlug, typeSurface } from '../../lib/types';
 
 export async function getStaticPaths() {
 	const all = byNumber(await getCollection('types'));
@@ -19,7 +19,7 @@ const texts = new Map((await getCollection('texts')).map((x) => [x.id, x.data]))
 const link = (x?: typeof type) => x && { href: base + typePath(x.number), label: `${x.number} ${x.title}` };
 const up = link(all.find((x) => x.data.number === parentOf(type.number))?.data);
 const below = all.filter((x) => x.data.number.startsWith(`${type.number}.`));
-const older = [...new Set(below.flatMap((x) => x.data.variants.map((v) => v.text)))].map((id) => ({ id, ...texts.get(id)! })).sort((a, b) => a.start + a.end - b.start - b.end);
+const older = [...new Set(below.flatMap((x) => (x.data.variants.length ? linkedTexts(x.data, texts) : []).map((v) => v.text)))].map((id) => ({ id, ...texts.get(id)! })).sort((a, b) => a.start + a.end - b.start - b.end);
 ---
 
 <StarlightPage frontmatter={{ title: `${type.number} ${type.title}`, description: type.summary, tableOfContents: false, pagefind: true, prev: false, next: false }}>
@@ -31,14 +31,15 @@ const older = [...new Set(below.flatMap((x) => x.data.variants.map((v) => v.text
 				<h1>{type.number} {type.title}</h1>
 				<p>{type.summary}</p>
 				{up && <p>Part of <a href={up.href}>{up.label}</a></p>}
-				<IdeaTree from={type.number} types={all} />
-				<Fragment set:html={motifList(type.number, base)} />
-				{older.length > 0 && <h2>Older texts</h2>}
+				{older.length > 0 && <h2>Older texts with this idea, oldest first</h2>}
 				<ul>
 					{older.map((x) => (
-						<li><a href={`${base}texts#${x.id}`}>{x.title}</a>, {x.when}</li>
+						<li><a href={`${base}texts#${x.id}`}>{x.title}</a>, {x.when}, {x.place.name}</li>
 					))}
 				</ul>
+				<h2>Its parts</h2>
+				<IdeaTree from={type.number} types={all} />
+				<Fragment set:html={motifList(type.number, texts, base, undefined, true)} />
 			</div>
 		)
 	}

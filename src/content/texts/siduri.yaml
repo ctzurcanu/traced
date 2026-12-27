@@ -4,6 +4,9 @@ language: Akkadian
 start: -1800
 end: -1600
 when: Old Babylonian
+evidence:
+  kind: copy
+  source: wp-gilgamesh
 disputed: false
 place:
   name: Sippar

@@ -1,0 +1,20 @@
+title: Aeschylus, Persians
+tradition: Greek
+language: Greek
+start: -472
+end: -472
+when: 472 BC
+evidence:
+  kind: mention
+  source: ed-aeschylus-4
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was performed
+about: At the Persian court the queen mother waits for news of her son’s war.
+edition:
+  label: Aeschylus, Suppliant Maidens and Other Plays, translated by E. D. A. Morshead, Project Gutenberg
+  url: https://github.com/GITenberg/Suppliant-Maidens-and-Other-Plays_8714
+  reproduced: true

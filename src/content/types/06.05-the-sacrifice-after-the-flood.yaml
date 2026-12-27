@@ -24,10 +24,11 @@ variants:
   says: Ziusudra offers an ox and a sheep to the sun god.
   tie: shared
   sure: high
-  excerpt: |-
-    Ziusudu, the king,
+  excerpt: 'Ziusudu, the king,
+
     Bows himself down before the Sun-god;
-    The king sacrifices an ox, a sheep he slaughters(?).
+
+    The king sacrifices an ox, a sheep he slaughters(?).'
   sources:
   - id: wp-eridu
     backs: telling
@@ -37,18 +38,33 @@ variants:
   says: The gods smell the sweet savour and crowd around like flies.
   tie: shared
   sure: high
-  excerpt: |-
-    Then I brought out everything to the four winds and offered up a sacrifice;
+  excerpt: 'Then I brought out everything to the four winds and offered up a sacrifice;
+
     I poured out a libation on the peak of the mountain.
+
     Seven by seven I set out the vessels,
+
     Under them I piled reeds, cedarwood and myrtle (?).
+
     The gods smelt the savour,
+
     The gods smelt the sweet savour.
-    The gods gathered together like flies over him that sacrificed.
+
+    The gods gathered together like flies over him that sacrificed.'
   sources:
   - id: livius-flood
     backs: tie
     says: The gods smelled the savour; YHWH smelled the odour.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: Xisuthros builds an altar and sacrifices to the gods.
+  tie: shared
+  sure: high
+  excerpt: Xisuthrus then paid his adoration to the earth, and, having constructed an altar, offered sacrifices to the gods.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: An altar and a sacrifice to the gods.
 links:
 - from: atrahasis
   to: gilgamesh-xi
@@ -61,6 +77,6 @@ literature:
 - george
 - westermann
 related:
-- '6.4.1'
+- 6.4.1
 - '6.6'
 motifs: []

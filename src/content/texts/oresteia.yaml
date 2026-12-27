@@ -1,0 +1,20 @@
+title: Aeschylus, Oresteia
+tradition: Greek
+language: Greek
+start: -458
+end: -458
+when: 458 BC
+evidence:
+  kind: mention
+  source: wp-oresteia
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was first performed
+about: Three tragedies on murder, vengeance and trial.
+edition:
+  label: Aeschylus, The House of Atreus, translated by E. D. A. Morshead (1881), Project Gutenberg
+  url: https://github.com/GITenberg/The-House-of-Atreus-Being-the-Agamemnon-the-Libation-bearers-and-the-Furies_8604
+  reproduced: true

@@ -2,3 +2,20 @@ number: '12.6'
 title: The prophet put to the test
 status: draft
 summary: How to tell whom the god has really sent.
+variants:
+- text: mari
+  where: ARM 26 203 and others
+  says: A prophet’s hair and hem are sent to the king so that the message can be checked.
+  tie: similar
+  sure: high
+  sources:
+  - id: mdpi-mari
+    backs: telling
+    says: The court asked for hair and hem to verify a message; the article does not connect this with Deuteronomy.
+- text: herodotus
+  where: 1.46–49
+  says: A king tests all oracles with a question that no one can guess.
+  tie: similar
+  sure: high
+  excerpt: … cutting up a tortoise and a lamb he boiled them together himself in a caldron of bronze, laying a cover of bronze over them.
+  excerptFrom: ed-herodotus

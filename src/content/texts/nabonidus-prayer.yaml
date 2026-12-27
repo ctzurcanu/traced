@@ -1,9 +1,14 @@
 title: Prayer of Nabonidus
 tradition: Aramaic Jewish
 language: Aramaic
-start: -300
-end: -25
-when: composed perhaps 4th or 3rd century BC; copy c. 50–25 BC
+start: -100
+end: -30
+when: late Hasmonean copy from Qumran
+evidence:
+  kind: copy
+  unsure: true
+  source: de-cave4
+  note: 'It could be older than Daniel: some scholars date the text itself to the 5th, 4th or early 3rd century BC, others later. The one copy is of c. 50–25 BC.'
 disputed: true
 place:
   name: Qumran
@@ -15,3 +20,7 @@ edition:
   label: Wikipedia, “Prayer of Nabonidus”
   url: https://en.wikipedia.org/wiki/Prayer_of_Nabonidus
   reproduced: false
+estimate:
+  start: -300
+  end: -25
+  when: composed perhaps 4th or 3rd century BC; copy c. 50–25 BC

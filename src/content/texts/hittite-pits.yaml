@@ -4,6 +4,9 @@ language: Hittite
 start: -1400
 end: -1200
 when: 14th or 13th century BC
+evidence:
+  kind: copy
+  source: wp-endor
 disputed: false
 place:
   name: Hattusa

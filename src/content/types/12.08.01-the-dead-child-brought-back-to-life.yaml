@@ -1,5 +1,24 @@
-number: '12.8.1'
+number: 12.8.1
 title: The dead child brought back to life
 status: draft
 ref: 1 Kings 17:17-24
 summary: A holy man stretches himself over a dead child, and it breathes again.
+variants:
+- text: euripides
+  where: Alcestis
+  says: A dead woman is fought free from Death and given back to her family.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-alcestis
+    backs: telling
+    says: Heracles brings Alcestis back from death.
+- text: plato
+  where: Republic 614b
+  says: A man killed in battle comes back to life on his pyre.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-myth-er
+    backs: telling
+    says: Er revives on the funeral pyre.

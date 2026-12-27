@@ -4,6 +4,10 @@ language: Greek
 start: -280
 end: -250
 when: first half of the 3rd century BC
+evidence:
+  kind: copy
+  source: wp-theocritus
+  note: Two of the poems praise Ptolemy II and his queen, and so were written about 275–270 BC, in the years when the translation of the Bible began.
 disputed: false
 place:
   name: Alexandria
@@ -12,6 +16,9 @@ place:
   note: he worked there and in Sicily
 about: Poems of shepherds and love.
 edition:
-  label: Wikipedia, “Song of Songs”
-  url: https://en.wikipedia.org/wiki/Song_of_Songs
-  reproduced: false
+  label: Theocritus, translated by A. Lang (1880), Project Gutenberg
+  url: https://github.com/GITenberg/Theocritus-Bion-and-Moschus-Rendered-into-English-Prose_4775
+  reproduced: true
+oldest:
+  when: papyri of the Roman period
+  place: Alexandria

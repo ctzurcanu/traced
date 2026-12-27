@@ -1,15 +1,18 @@
 title: Isis in Hellenistic Egypt
 tradition: Greek and Egyptian
 language: Greek
-start: -200
-end: 100
-when: 2nd century BC on
+start: -150
+end: -50
+when: hymn on stone from Maroneia, c. 100 BC
+evidence:
+  kind: copy
+  source: harland-isis
 disputed: true
 place:
-  name: Alexandria
-  lat: 31.2
-  lon: 29.919
-  note: a centre of her cult
+  name: Maroneia
+  lat: 40.88
+  lon: 25.52
+  note: find-spot of the hymn
 about: A goddess who made the world’s order and saves those who call on her.
 edition:
   label: Wikipedia, “Book of Wisdom”

@@ -2,3 +2,9 @@ number: '14.6'
 title: The rules of war
 status: draft
 summary: What an army may take, whom it must spare, and who may go home.
+variants:
+- text: plato
+  where: Republic 469b–471c
+  says: Greeks at war should not strip the dead, burn houses or enslave each other.
+  tie: similar
+  sure: medium

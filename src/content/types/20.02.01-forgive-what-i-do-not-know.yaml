@@ -1,4 +1,4 @@
-number: '20.2.1'
+number: 20.2.1
 title: Forgive what I do not know
 status: draft
 ref: Psalms 51:1-19
@@ -23,7 +23,16 @@ parts:
 - a changed heart
 hebrew: “Create in me a clean heart, O God.”
 greek: The same (Psalm 50 in the Greek count).
-variants: []
+variants:
+- text: mursili-prayers
+  where: second prayer
+  says: The king asks which sin has brought the plague and confesses what he finds.
+  tie: similar
+  sure: medium
+  sources:
+  - id: collector-plague
+    backs: telling
+    says: The king looks for the cause of the plague and confesses his father’s sins.
 origin: Mesopotamian prayers “to any god” confess sins the speaker does not know, and Hittite kings confess their fathers’ sins in time of plague. Sources for both are still to be opened.
 sources: []
 literature: []

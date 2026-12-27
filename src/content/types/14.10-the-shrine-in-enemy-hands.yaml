@@ -3,3 +3,16 @@ title: The shrine in enemy hands
 status: draft
 ref: 1 Samuel 5:1-12
 summary: The enemy captures the sign of the god’s presence, and it brings him nothing but harm.
+variants:
+- text: mesha
+  where: lines 12 and 17–18
+  says: The holy things of the beaten people’s god are carried to the victor’s god.
+  tie: shared
+  sure: high
+  excerpt: I took from it the vessels of Jehovah
+  excerptBy: J. King (1878)
+  excerptFrom: wp-mesha
+  sources:
+  - id: wp-mesha
+    backs: telling
+    says: Moab carries off the vessels of the god of Israel.

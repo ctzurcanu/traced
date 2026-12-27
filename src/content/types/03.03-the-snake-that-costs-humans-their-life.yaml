@@ -15,9 +15,9 @@ variants:
   says: While Gilgamesh bathes, a snake swallows the plant that would have restored his youth.
   tie: shared
   sure: medium
-  excerpt: |-
-    Whilst there a serpent discovered the whereabouts of the plant through its smell and swallowed it. When Gilgamish saw what had happened he cursed aloud, and sat down and wept.
-    (Budge’s summary of the passage)
+  excerpt: 'Whilst there a serpent discovered the whereabouts of the plant through its smell and swallowed it. When Gilgamish saw what had happened he cursed aloud, and sat down and wept.
+
+    (Budge’s summary of the passage)'
   sources:
   - id: bi-gilgamesh
     backs: tie
@@ -32,7 +32,7 @@ literature:
 - day
 related:
 - '3.2'
-- '3.2.1'
+- 3.2.1
 - '4.1'
 motifs:
 - id: A1335.5

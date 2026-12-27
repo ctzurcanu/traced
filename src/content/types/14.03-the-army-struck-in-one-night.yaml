@@ -25,12 +25,37 @@ variants:
 - text: sennacherib
   where: third campaign
   says: Hezekiah is shut up “like a bird in a cage” and pays tribute; no capture of the city is claimed.
+  excerpt: Himself I made a prisoner in Jerusalem, his royal residence, like a bird in a cage.
+  excerptFrom: fordham-sennacherib
   tie: shared
   sure: high
   sources:
   - id: wp-siege
     backs: tie
     says: Sets the prism, Herodotus and the Bible side by side as accounts of the same campaign.
+- text: herodotus
+  where: '2.141'
+  says: Mice eat the bowstrings of Sennacherib’s army in the night, and it flees.
+  tie: shared
+  sure: high
+  excerpt: … there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled, and being without defence of arms great numbers fell.
+  excerptFrom: ed-herodotus
+  sources:
+  - id: wp-siege
+    backs: tie
+    says: The page sets this story beside the biblical one.
+- text: zakkur
+  where: side A
+  says: A besieged king is told not to be afraid, and his god sends the besiegers away.
+  tie: similar
+  sure: high
+  excerpt: Do not be afraid! . . . I will save you from all [these kings who] have besieged you.
+  excerptBy: the page names none
+  excerptFrom: wp-zakkur
+  sources:
+  - id: wp-zakkur
+    backs: telling
+    says: Seventeen kings lay siege to Hazrach.
 origin: Here the other texts are not models but independent reports of one event of 701 BC. They agree on the campaign and tribute, not on the ending.
 sources: []
 literature: []

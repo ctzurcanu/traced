@@ -4,6 +4,9 @@ language: Egyptian
 start: -1650
 end: -1550
 when: copy c. 1650–1550 BC
+evidence:
+  kind: copy
+  source: wp-westcar
 disputed: true
 place:
   name: Memphis
@@ -12,6 +15,6 @@ place:
   note: setting of the tales; the find-spot is unknown
 about: Tales of magicians told at the court of Khufu.
 edition:
-  label: Wikipedia, “Westcar Papyrus”
-  url: https://en.wikipedia.org/wiki/Westcar_Papyrus
-  reproduced: false
+  label: Egyptian Tales, first series, edited by W. M. F. Petrie (1895), Project Gutenberg
+  url: https://github.com/GITenberg/Egyptian-Tales-Translated-from-the-Papyri--13-First-series-IVth-to-XIIth-dynasty_7386
+  reproduced: true

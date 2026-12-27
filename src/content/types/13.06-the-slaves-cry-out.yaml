@@ -2,3 +2,16 @@ number: '13.6'
 title: The slaves cry out
 status: draft
 summary: A people is worked to exhaustion by a foreign king, and its god hears.
+variants:
+- text: atrahasis
+  where: I 1–70
+  says: The labouring gods groan under forced work and rise against their master.
+  tie: similar
+  sure: high
+  excerpt: they did forced labor, they bore drudgery
+  excerptBy: after B. R. Foster
+  excerptFrom: livius-atrahasis
+  sources:
+  - id: livius-atrahasis
+    backs: telling
+    says: The lesser gods do forced labour.

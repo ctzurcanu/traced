@@ -36,6 +36,8 @@ variants:
   - id: wp-ptahhotep
     backs: telling
     says: An elderly vizier instructs his son as he hands over his office.
+  excerpt: Be not proud because thou art learned; but discourse with the ignorant man, as with the sage.
+  excerptFrom: ed-ptahhotep
 - text: ahiqar
   where: sayings
   says: 'Ahiqar teaches his nephew: “Spare not your son from the rod.”'
@@ -45,6 +47,9 @@ variants:
   - id: wp-ahiqar
     backs: tie
     says: Some of his sayings resemble Proverbs and Sirach.
+  excerpt: Spare not your son from the rod; otherwise, can you save him [from wickedness]?
+  excerptBy: J. M. Lindenberger
+  excerptFrom: posen-ahiqar
 origin: 'The oldest literary form that the Bible shares: it was more than two thousand years old when Proverbs was put together.'
 sources: []
 literature: []

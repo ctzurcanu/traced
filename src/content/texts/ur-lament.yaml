@@ -4,6 +4,9 @@ language: Sumerian
 start: -2000
 end: -1900
 when: c. 2000 BC
+evidence:
+  kind: copy
+  source: wp-ur-lament
 disputed: false
 place:
   name: Ur

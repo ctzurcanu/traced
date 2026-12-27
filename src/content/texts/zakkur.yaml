@@ -1,0 +1,20 @@
+title: Stele of Zakkur
+tradition: Aramean
+language: Aramaic
+start: -805
+end: -775
+when: c. 805–775 BC
+evidence:
+  kind: copy
+  source: wp-zakkur
+disputed: false
+place:
+  name: Hazrach
+  lat: 35.9
+  lon: 36.8
+  note: Tell Afis, where it was found
+about: A king besieged by seventeen kings is promised rescue by his god.
+edition:
+  label: Wikipedia, “Stele of Zakkur”
+  url: https://en.wikipedia.org/wiki/Stele_of_Zakkur
+  reproduced: false

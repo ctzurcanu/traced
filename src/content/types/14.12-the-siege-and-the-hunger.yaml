@@ -3,3 +3,18 @@ title: The siege and the hunger
 status: draft
 ref: 2 Kings 6:24-33
 summary: A city is shut in until its people eat what no one should eat.
+variants:
+- text: atrahasis
+  where: tablet II
+  says: In the famine parents close the door to their children, and people eat them.
+  tie: similar
+  sure: high
+- text: esarhaddon-treaty
+  where: sections 39–56
+  says: Whoever breaks the treaty will eat the flesh of his children.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-esarhaddon
+    backs: telling
+    says: The treaty ends in a long series of curses.

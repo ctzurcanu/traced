@@ -1,4 +1,4 @@
-number: '18.1.1'
+number: 18.1.1
 title: The nations shared out among the gods
 status: draft
 ref: Deuteronomy 32:8-9
@@ -32,7 +32,8 @@ variants:
   says: Zeus, Poseidon and Hades cast lots for sky, sea and underworld.
   tie: similar
   sure: medium
-  sources: []
+  excerpt: Heaven and earth were divided into three parts, and each of us was to have an equal share. When we cast lots, it fell to me to have my dwelling in the sea for evermore; Hades took the darkness of the realms under the earth
+  excerptFrom: ed-iliad
 origin: At Ugarit El has seventy sons, and Genesis 10 counts seventy nations. The Greek and the Qumran text show that the Hebrew was changed to avoid other gods.
 sources:
 - id: chavel

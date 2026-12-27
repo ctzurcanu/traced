@@ -3,3 +3,16 @@ title: The last attack of the peoples
 status: draft
 ref: Ezekiel 38:1-23
 summary: A horde from the far north comes against the people at peace and is destroyed.
+variants:
+- text: cuthean
+  where: the enemy
+  says: A horde without number, led by seven kings, comes from the mountains; the gods keep it for a later day.
+  tie: similar
+  sure: medium
+  excerpt: Destroy not the brood of destruction! In future days, Enlil will summon them for evil.
+  excerptBy: B. R. Foster
+  excerptFrom: wp-cuthean
+  sources:
+  - id: wp-cuthean
+    backs: telling
+    says: The enemy numbers 360,000 under seven kings.

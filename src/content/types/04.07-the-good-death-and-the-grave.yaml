@@ -2,3 +2,26 @@ number: '4.7'
 title: The good death and the grave
 status: draft
 summary: An old leader dies at a full age, is mourned, and is buried with his own people.
+variants:
+- text: antigone
+  where: entire play
+  says: The dead must be buried by their own people, whatever the king orders.
+  tie: similar
+  sure: high
+  excerpt: My brother, and, though thou deny him, thine No man shall say that I betrayed a brother.
+  excerptFrom: ed-sophocles
+  sources:
+  - id: wp-antigone
+    backs: telling
+    says: The play dates from about 441 BC.
+- text: sinuhe
+  where: B 190–199, 257–260
+  says: An old man wants above all to be buried in the land where he was born.
+  tie: similar
+  sure: high
+  excerpt: How great a thing is it that my body should be embalmed in the land where I was born! To return there is happiness.
+  excerptFrom: ed-petrie-1
+  sources:
+  - id: wp-sinuhe
+    backs: telling
+    says: Sinuhe goes home to Egypt to die and to be buried there.

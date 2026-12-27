@@ -3,3 +3,16 @@ title: Alliances between kings
 status: draft
 ref: 1 Maccabees 8:1-32
 summary: Rulers court each other with letters, crowns and treaties, and change sides.
+variants:
+- text: amarna
+  where: letters of kings
+  says: Kings call each other brother, exchange gifts and daughters, and complain.
+  tie: similar
+  sure: high
+  excerpt: Nor have you sent me the goods that your father was going to send me
+  excerptBy: the page names none
+  excerptFrom: wp-amarna
+  sources:
+  - id: wp-amarna
+    backs: telling
+    says: Tushratta gives his daughter to the king of Egypt and complains about the gold.

@@ -27,6 +27,9 @@ variants:
   - id: wp-neferti
     backs: telling
     says: Neferti foretells chaos, then a king from the south who restores order.
+  excerpt: The river of Egypt is dry … I can show you the son as attacker, the brother as enemy, man murdering his father.
+  excerptBy: University College London (2002)
+  excerptFrom: ucl-neferti
 - text: ipuwer
   where: passim
   says: The rich man is in rags; she who had no box owns a chest.
@@ -45,6 +48,9 @@ variants:
   - id: wp-deir-alla
     backs: telling
     says: Birds and animals are shown in reversed roles.
+  excerpt: Thou mayest break the bolts of heaven, in thy clouds let there be gloominess
+  excerptBy: J. Hoftijzer and G. van der Kooij (1991)
+  excerptFrom: wp-deir-alla
 origin: A form of prophecy in Egypt from about 1900 BC, and in Balaam’s vision close to Israel.
 sources: []
 literature: []

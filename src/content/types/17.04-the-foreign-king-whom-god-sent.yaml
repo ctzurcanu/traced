@@ -1,5 +1,5 @@
 number: '17.4'
-title: The foreign king whom God sent
+title: The foreign king whom the god sent
 status: draft
 ref: Isaiah 44:24-45:7
 elsewhere:
@@ -30,6 +30,9 @@ variants:
   - id: wp-cyrus
     backs: telling
     says: Marduk sought a righteous king and “took the hand of Cyrus”.
+  excerpt: he searched everywhere and then he took a righteous king, his favorite, by the hand, he called out his name
+  excerptBy: M. Cogan, adapted
+  excerptFrom: livius-cyrus
 origin: Two temples explain the same event of 539 BC in almost the same phrases, each for its own god. Both draw on the court language of Babylon.
 sources:
 - id: wp-cyrus

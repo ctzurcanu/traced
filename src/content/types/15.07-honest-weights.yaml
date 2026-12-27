@@ -11,7 +11,7 @@ elsewhere:
   says: Merchants who shrink the measure.
 - ref: Sirach 42:1-5
   says: Do not be ashamed of exact scales.
-summary: False measures are hateful to God.
+summary: False measures are hateful to the gods.
 parts:
 - two sets of weights
 - the god who watches the market
@@ -27,14 +27,16 @@ variants:
   - id: wp-ur-nammu
     backs: telling
     says: Ur-Nammu standardized weights and measures.
+  excerpt: He fashioned the bronze sila-measure, standardized the one-mina weight
+  excerptBy: S. N. Kramer
+  excerptFrom: wp-ur-nammu
 - text: amenemope
   where: chapters 16–17
   says: Do not tamper with the scales; the ape of Thoth sits by the balance.
   tie: shared
   sure: high
-  sources: []
 origin: A common concern of kings, scribes and sages from Sumer to Egypt.
 sources: []
 literature: []
 related:
-- '19.1.1'
+- 19.1.1

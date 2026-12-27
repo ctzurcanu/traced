@@ -4,6 +4,8 @@ language: Akkadian
 start: -1275
 end: -1200
 when: c. 1250 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Ugarit

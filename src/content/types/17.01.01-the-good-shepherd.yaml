@@ -1,4 +1,4 @@
-number: '17.1.1'
+number: 17.1.1
 title: The good shepherd
 status: draft
 ref: Psalms 23:1-6
@@ -31,6 +31,20 @@ variants:
   - id: wp-hammurabi
     backs: telling
     says: In the prologue the king calls himself a shepherd.
+- text: plato
+  where: Statesman 271e
+  says: A god was once the shepherd of mankind; the king is compared with a shepherd.
+  tie: similar
+  sure: high
+  excerpt: In those days God himself was their shepherd, and ruled over them, just as man, who is by comparison a divine being, still rules over the lower animals.
+  excerptFrom: ed-statesman
+- text: iliad
+  where: passim
+  says: Agamemnon and other kings are called shepherds of the people.
+  tie: shared
+  sure: high
+  excerpt: King Mercury gave it to Pelops, the mighty charioteer, and Pelops to Atreus, shepherd of his people
+  excerptFrom: ed-iliad
 origin: A title of gods and kings in Mesopotamia from the 3rd millennium BC on.
 sources: []
 literature: []

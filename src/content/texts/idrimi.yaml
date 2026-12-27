@@ -1,0 +1,20 @@
+title: Statue of Idrimi
+tradition: Syrian
+language: Akkadian
+start: -1500
+end: -1450
+when: c. 1500–1450 BC
+evidence:
+  kind: copy
+  source: wp-idrimi
+disputed: false
+place:
+  name: Alalakh
+  lat: 36.24
+  lon: 36.38
+  note: where the statue was found, in a temple
+about: A younger son flees, lives among outlaws and becomes king.
+edition:
+  label: Wikipedia, “Statue of Idrimi”
+  url: https://en.wikipedia.org/wiki/Statue_of_Idrimi
+  reproduced: false

@@ -1,0 +1,20 @@
+title: Middle Assyrian Laws
+tradition: Assyrian
+language: Akkadian
+start: -1100
+end: -1050
+when: c. 1075 BC
+evidence:
+  kind: copy
+  source: fordham-assura
+disputed: false
+place:
+  name: Assur
+  lat: 35.456
+  lon: 43.262
+  note: where the tablets were found
+about: Rulings on women, marriage, injury and land.
+edition:
+  label: Code of the Assura, Ancient History Sourcebook, Fordham University
+  url: https://sourcebooks.web.fordham.edu/ancient/1075assyriancode.asp
+  reproduced: false

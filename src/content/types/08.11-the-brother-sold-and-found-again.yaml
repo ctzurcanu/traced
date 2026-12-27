@@ -2,3 +2,16 @@ number: '8.11'
 title: The brother sold and found again
 status: draft
 summary: Jealous brothers get rid of one of their own; years later they stand before him without knowing him.
+variants:
+- text: idrimi
+  where: lines 3–30
+  says: The youngest thinks what his older brothers do not, leaves them, and returns to power after seven years.
+  tie: similar
+  sure: medium
+  excerpt: Though my older brothers lived with me, none deliberated matters as I did. … For seven long years, I stayed among the habiru.
+  excerptBy: the page names none
+  excerptFrom: wp-idrimi
+  sources:
+  - id: wp-idrimi
+    backs: telling
+    says: The king tells of flight, exile and return.

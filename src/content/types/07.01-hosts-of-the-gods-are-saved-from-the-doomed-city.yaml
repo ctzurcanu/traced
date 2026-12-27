@@ -16,7 +16,21 @@ parts:
 - escape to higher ground
 hebrew: Two angels lodge with Lot in Sodom. The men of the city attack; fire and sulfur fall.
 greek: The same story.
-variants: []
+variants:
+- text: odyssey
+  where: 17.485–487
+  says: Gods in the shape of strangers go from town to town to see who is just.
+  tie: similar
+  sure: high
+  excerpt: They (curious oft of mortal actions) deign In forms like these to round the earth and main, Just and unjust recording in their mind, And with sure eyes inspecting all mankind.
+  excerptFrom: ed-odyssey-pope
+  sources:
+  - id: vridar-visits
+    backs: tie
+    says: The page compares the Odyssey with Genesis 18–19 as a common pattern, not as a source.
+  - id: wp-xenia
+    backs: tie
+    says: The page names Genesis 18 and 19 beside the Greek stories of gods received as strangers.
 origin: A widespread tale. No text older than Genesis with the whole pattern is known; Ovid’s is much later and set in Phrygia.
 sources: []
 literature: []

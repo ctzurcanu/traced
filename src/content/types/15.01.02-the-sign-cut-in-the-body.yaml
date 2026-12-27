@@ -1,4 +1,21 @@
-number: '15.1.2'
+number: 15.1.2
 title: The sign cut in the body
 status: draft
 summary: A mark on the body shows who belongs to the covenant.
+variants:
+- text: egypt-circumcision
+  where: the inscription and the reliefs
+  says: Boys are circumcised together, and the man is proud of it.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-circumcision
+    backs: telling
+    says: The account and the reliefs are from the 24th to the 23rd century BC.
+- text: herodotus
+  where: '2.104'
+  says: Egyptians, Colchians and Ethiopians circumcise; the Syrians of Palestine say they learnt it in Egypt.
+  tie: shared
+  sure: high
+  excerpt: … the Colchians, Egyptians, and Ethiopians alone of all the races of men have practised circumcision from the first. The Phenicians and the Syrians who dwell in Palestine confess themselves that they have learnt it from the Egyptians
+  excerptFrom: ed-herodotus

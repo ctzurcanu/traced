@@ -4,6 +4,9 @@ language: Greek
 start: -760
 end: -650
 when: 8th or early 7th century BC
+evidence:
+  kind: copy
+  source: chs-papyri
 disputed: true
 place:
   name: Ionia
@@ -12,6 +15,9 @@ place:
   note: the traditional region of Homer (shown at Smyrna)
 about: The poem of the war at Troy.
 edition:
-  label: Wikipedia, “Goliath”
-  url: https://en.wikipedia.org/wiki/Goliath
-  reproduced: false
+  label: Homer, Iliad, translated by S. Butler (1898), Project Gutenberg
+  url: https://github.com/GITenberg/The-Iliad_2199
+  reproduced: true
+oldest:
+  when: oldest papyri 3rd century BC
+  place: Egypt

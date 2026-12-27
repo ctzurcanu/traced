@@ -1,0 +1,20 @@
+title: Passover letter from Elephantine
+tradition: Judean
+language: Aramaic
+start: -419
+end: -419
+when: 419 BC, dated in the letter
+evidence:
+  kind: copy
+  source: cojs-passover
+disputed: false
+place:
+  name: Elephantine
+  lat: 24.085
+  lon: 32.886
+  note: the island fortress in the Nile
+about: Hananiah writes to the Judean garrison how to keep seven days without leaven. The papyrus is torn, and the word Passover itself is a restoration.
+edition:
+  label: Center for Online Judaic Studies
+  url: https://cojs.org/the_passover_papyrus_from_elephantine-_419_bce/
+  reproduced: false

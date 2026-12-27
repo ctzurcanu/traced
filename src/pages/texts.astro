@@ -2,28 +2,35 @@
 /** Every text used, oldest first, with its date, place, edition and the ideas found in it. */
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { getCollection } from 'astro:content';
-import { byNumber, typePath } from '../lib/types';
+import sources from '../data/sources.json';
+import { byNumber, linkedTexts, typePath } from '../lib/types';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const types = byNumber(await getCollection('types'));
 const texts = (await getCollection('texts')).sort((a, b) => a.data.start + a.data.end - b.data.start - b.data.end);
+const all = new Map(texts.map((x) => [x.id, x.data]));
 ---
 
-<StarlightPage frontmatter={{ title: 'Texts, oldest first', description: 'The texts in which the ideas are found: date, place and edition.', tableOfContents: false, prev: false, next: false }}>
+<StarlightPage frontmatter={{ title: 'Texts, oldest first', description: 'The texts in which the ideas are found, by when each was written: date, place and edition.', tableOfContents: false, prev: false, next: false }}>
 	{
 		texts.map(({ id, data }) => {
-			const own = types.filter((t) => t.data.variants.some((v) => v.text === id));
+			const own = types.filter((t) => t.data.variants.length > 0 && linkedTexts(t.data, all).some((v) => v.text === id));
 			return (
 				<Fragment>
 					<h2 id={id}>{data.title}</h2>
 					<p>{data.about}</p>
 					<ul>
 						<li><strong>Language:</strong> {data.language}</li>
-						<li><strong>Written:</strong> {data.when}</li>
-						<li><strong>Place:</strong> {data.place.name} ({data.place.note})</li>
+						<li><strong>{data.oldest ? 'Written' : 'Written or oldest proof'}:</strong> {data.when}</li>
+						{data.oldest && <li><strong>Oldest surviving copy:</strong> {data.oldest.when}{data.oldest.place && `, ${data.oldest.place}`}</li>}
+						<li><strong>Source of the dates:</strong> {data.evidence.source ? <a href={(sources as Record<string, { url: string; label: string }>)[data.evidence.source].url}>{(sources as Record<string, { url: string; label: string }>)[data.evidence.source].label}</a> : 'No page that dates it has been read yet.'}</li>
+						{data.evidence.note && <li><strong>What is known:</strong> {data.evidence.note}</li>}
+						{data.estimate && <li><strong>Thought to be composed:</strong> {data.estimate.when} (not used here)</li>}
+						<li><strong>Found or written at:</strong> {data.place.name} ({data.place.note})</li>
 						<li>
 							<strong>{data.edition.reproduced ? 'Quoted from' : 'Edition or reference'}:</strong> <a href={data.edition.url}>{data.edition.label}</a>
 						</li>
+						{own.length === 0 && <li>{data.evidence.lost ? 'Not linked, because nothing of it survives; it is named on the pages of its ideas.' : 'Not linked to any idea: its oldest proof is later than that of the passages it was compared with.'}</li>}
 						{own.length > 0 && (
 							<li>
 								<strong>Ideas:</strong>{' '}

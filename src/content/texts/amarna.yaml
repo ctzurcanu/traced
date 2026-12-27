@@ -1,0 +1,20 @@
+title: Amarna letters
+tradition: Egyptian
+language: Akkadian
+start: -1360
+end: -1332
+when: c. 1360–1332 BC
+evidence:
+  kind: copy
+  source: wp-amarna
+disputed: false
+place:
+  name: Akhetaten
+  lat: 27.65
+  lon: 30.9
+  note: el-Amarna, where the archive was found
+about: Letters between the king of Egypt and other kings and vassals.
+edition:
+  label: Wikipedia, “Amarna letters”
+  url: https://en.wikipedia.org/wiki/Amarna_letters
+  reproduced: false

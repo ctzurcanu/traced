@@ -4,6 +4,8 @@ language: Akkadian
 start: -625
 end: -562
 when: c. 610–562 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Babylon

@@ -4,6 +4,8 @@ language: Sumerian
 start: -1650
 end: -1550
 when: tablet c. 1600 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Nippur

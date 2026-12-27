@@ -1,5 +1,5 @@
 number: '18.7'
-title: The Lord is king
+title: The god has become king
 status: draft
 ref: Psalms 93:1-5
 summary: The god has taken his throne; the sea, the fields and the peoples must cheer.
@@ -9,8 +9,13 @@ variants:
   says: “Yamm is dead, Baal shall be king!”
   tie: shared
   sure: high
+  excerpt: Thou wilt take Thine eternal kingdom … Thine everlasting sovereignty!
+  excerptBy: A. Leitch, online text
+  excerptFrom: hanover-baal
 - text: enuma-elish
   where: tablet IV, opening
   says: 'The gods give Marduk the throne and call out: “Marduk is king!”'
   tie: shared
   sure: medium
+  excerpt: From this day onward thy command shall not be abrogated. The power to exalt to heaven and to cast down to the earth both shall be in thy hand, That which goeth forth from thy mouth shall be established, against thy utterance shall be no appeal.
+  excerptFrom: ed-enuma

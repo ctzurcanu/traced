@@ -1,0 +1,20 @@
+title: Assyrian King List
+tradition: Assyrian
+language: Akkadian
+start: -800
+end: -700
+when: oldest copy 8th century BC
+evidence:
+  kind: copy
+  source: wp-assyrian-king-list
+disputed: false
+place:
+  name: Assur
+  lat: 35.46
+  lon: 43.26
+  note: one of the places where copies were found
+about: Kings of Assyria with their fathers and the years they ruled.
+edition:
+  label: Wikipedia, “Assyrian King List”
+  url: https://en.wikipedia.org/wiki/Assyrian_King_List
+  reproduced: false

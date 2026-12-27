@@ -1,4 +1,4 @@
-number: '15.6.1'
+number: 15.6.1
 title: Slaves for debt go free
 status: draft
 ref: Exodus 21:1-11
@@ -24,7 +24,8 @@ variants:
   says: Those sold for debt work three years and are freed in the fourth.
   tie: shared
   sure: high
-  sources: []
+  excerpt: If a man a debt has seized him, and he has given his wife, his son, his daughter for the money, or has handed over to work off the debt, for three years they shall work in the house of their buyer or exploiter, in the fourth year he shall fix their liberty.
+  excerptFrom: ed-hammurabi
 - text: ammisaduqa
   where: whole decree
   says: The king cancels debts and frees those enslaved for them.

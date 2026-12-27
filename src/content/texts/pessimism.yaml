@@ -4,6 +4,8 @@ language: Akkadian
 start: -1000
 end: -700
 when: soon after 1000 BC
+evidence:
+  kind: copy
 disputed: true
 place:
   name: Babylon
@@ -15,3 +17,6 @@ edition:
   label: Wikipedia, “Dialogue of Pessimism”
   url: https://en.wikipedia.org/wiki/Dialogue_of_Pessimism
   reproduced: false
+oldest:
+  when: Assyrian and Babylonian copies
+  place: Babylon

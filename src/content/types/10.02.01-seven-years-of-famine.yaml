@@ -1,4 +1,4 @@
-number: '10.2.1'
+number: 10.2.1
 title: Seven years of famine
 status: draft
 ref: Genesis 41:25-57
@@ -34,7 +34,18 @@ variants:
   - id: wp-famine-stela
     backs: tie
     says: The seven-year famine is a motif across the Near East, Gilgamesh included.
-origin: A fixed motif of the region. The Egyptian inscription is much later than its setting and probably later than Genesis.
+- text: famine-stela
+  where: whole text
+  says: After seven years without the Nile’s flood, the god Khnum promises its return in a dream.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-famine-stela
+    backs: tie
+    says: Early translators linked it to Genesis 41; later scholars see a common Near Eastern motif.
+  excerpt: I am in misery on my throne. My heart is very sore because of the calamity which hath happened, for the Nile hath not come forth for seven years. There is no grain, there are no vegetables, there is no food
+  excerptFrom: ed-legends
+origin: A fixed motif of the region. The Egyptian inscription is much later than its setting; it is not proven to be older or later than Genesis.
 sources: []
 literature: []
 related: []

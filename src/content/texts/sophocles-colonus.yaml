@@ -1,0 +1,20 @@
+title: Sophocles, Oedipus at Colonus
+tradition: Greek
+language: Greek
+start: -406
+end: -401
+when: written shortly before 406 BC, staged in 401 BC
+evidence:
+  kind: mention
+  source: ed-sophocles
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was performed
+about: The blind old king finds a place to die.
+edition:
+  label: F. Storr’s translation (1912), Project Gutenberg
+  url: https://github.com/GITenberg/Plays-of-Sophocles--Oedipus-the-King--Oedipus-at-Colonus--Antigone_31
+  reproduced: true

@@ -4,6 +4,9 @@ language: Egyptian
 start: -1300
 end: -1075
 when: c. 1300–1075 BC
+evidence:
+  kind: copy
+  source: wp-amenemope
 disputed: false
 place:
   name: Thebes
@@ -15,3 +18,6 @@ edition:
   label: Wikipedia, “Instruction of Amenemope”
   url: https://en.wikipedia.org/wiki/Instruction_of_Amenemope
   reproduced: false
+oldest:
+  when: papyrus fragment in Stockholm, 21st–22nd Dynasty; an ostracon is of c. 1000–900 BC, the complete papyrus of c. 600–500 BC
+  place: Thebes

@@ -14,7 +14,9 @@ variants:
   says: The gods complain about digging canals, so humans are made to do it.
   tie: shared
   sure: high
-  sources: []
+  excerpt: Impose on him the work of carrying baskets.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-112
 - text: atrahasis
   where: Tablet I
   says: The lesser gods go on strike; humans are created to take over the toil.
@@ -27,16 +29,21 @@ variants:
   - id: wp-atrahasis
     backs: telling
     says: The lesser gods strike after 40 years, and man is made to do the work.
+  excerpt: they did forced labor, they bore drudgery
+  excerptBy: after B. R. Foster
+  excerptFrom: livius-atrahasis
 - text: enuma-elish
   where: Tablet VI, 3–6
   says: Humans are made so that the gods can be served and set free.
   tie: shared
   sure: high
-  excerpt: |-
-    I will solidify blood, I will form bone.
-    I will set up man, 'Man' [shall be] his name.
-    I will create the man 'Man.'
-    The service of the gods shall be established, and I will set them (i.e., the gods) free.
+  excerpt: 'I will solidify blood, I will form bone.
+
+    I will set up man, ''Man'' [shall be] his name.
+
+    I will create the man ''Man.''
+
+    The service of the gods shall be established, and I will set them (i.e., the gods) free.'
   sources:
   - id: wp-enuma
     backs: telling

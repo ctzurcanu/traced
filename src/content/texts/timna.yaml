@@ -4,6 +4,9 @@ language: a building, not a text
 start: -1150
 end: -1100
 when: 12th century BC
+evidence:
+  kind: copy
+  source: wp-tabernacle
 disputed: true
 place:
   name: Timna

@@ -97,7 +97,66 @@
 		max-width: none;
 	}
 }
-.idea-index td:not(:nth-child(2), :nth-child(4)),
+.idea-index td {
+	vertical-align: top;
+}
+.idea-index td:nth-child(2) {
+	min-width: 13rem;
+}
+/* The matching lines of an older text, or a note that only a summary is given. */
+blockquote.lines {
+	margin: 0.35em 0 0.6em;
+	padding: 0 0 0 0.7em;
+	border-inline-start: 2px solid var(--sl-color-accent);
+	font-style: italic;
+}
+blockquote.lines cite {
+	display: block;
+	margin-top: 0.25em;
+	font-size: var(--sl-text-xs);
+	font-style: normal;
+	color: var(--sl-color-gray-3);
+}
+ul.motifs ul.found {
+	margin: 0.1em 0 0.3em;
+	padding-inline-start: 1.1em;
+	font-size: var(--sl-text-sm);
+}
+ul.motifs ul.found li {
+	margin-top: 0.1em;
+}
+ul.motifs .at,
+.untraced {
+	color: var(--sl-color-gray-3);
+	font-size: var(--sl-text-xs);
+}
+p.lines.none {
+	margin: 0.2em 0 0.6em;
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-3);
+}
+/* The texts of an idea, the oldest first. */
+ol.found {
+	margin: 0;
+	padding-inline-start: 1.4em;
+}
+ol.found li {
+	margin-top: 0.15em;
+}
+ol.found .at,
+.idea-index .at {
+	color: var(--sl-color-gray-3);
+	font-size: var(--sl-text-sm);
+}
+ol.found details {
+	display: inline;
+}
+ol.found summary {
+	cursor: pointer;
+	color: var(--sl-color-text-accent);
+	font-size: var(--sl-text-sm);
+}
+.idea-index td:first-child,
 .sure {
 	white-space: nowrap;
 }

@@ -1,26 +1,25 @@
 ---
-/** The index of ideas: every type by number, with its main passage and the earliest text that has it. */
+/** The index of ideas: every type by number, with every text it is found in, the oldest first. */
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { getCollection } from 'astro:content';
 import { allBooks } from '../lib/bible-index';
-import { ageOf, bookOf, byNumber, countMotifs, mainRef, motifCount, nice, overlaps, refsOf, sectionsOf, typePath } from '../lib/types';
+import { bookOf, byNumber, countMotifs, linkedTexts, motifCount, overlaps, refsOf, sectionsOf, tracedMotifs, typePath, witnesses, witnessList } from '../lib/types';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const types = byNumber(await getCollection('types'));
 const texts = new Map((await getCollection('texts')).map((x) => [x.id, x.data]));
 const RANK = { high: 3, medium: 2, low: 1 } as const;
-const year = (n: number) => `${Math.abs(n)} ${n < 0 ? 'BC' : 'AD'}`;
-/** The oldest text whose tie is real (shared or taken over), else the oldest similar one. */
 const rows = types.map(({ data }) => {
-	const before = data.variants.map((v) => ({ ...v, data: texts.get(v.text)! })).sort((a, b) => a.data.start - b.data.start);
-	const real = before.filter((v) => v.tie !== 'similar');
-	const oldest = (real.length ? real : before)[0];
-	const best = real.sort((a, b) => RANK[b.sure] - RANK[a.sure])[0];
-	return { ...data, main: mainRef(data), oldest, debated: oldest && ageOf(oldest.data, oldest.passage ?? mainRef(data)!, texts) === 'debated', tie: best ? `shared, ${best.sure}` : before.length ? 'similar only' : 'none found', level: best ? best.sure : before.length ? 'similar' : 'none' };
+	const before = data.variants.length ? linkedTexts(data, texts) : [];
+	const best = before.filter((v) => v.tie !== 'similar').sort((a, b) => RANK[b.sure] - RANK[a.sure])[0];
+	return { ...data, data, first: witnesses(data, texts)[0], tie: best ? `shared, ${best.sure}` : before.length ? 'similar only' : 'none found yet', level: best ? best.sure : before.length ? 'similar' : 'none' };
 });
-const ties = types.flatMap(({ data }) => data.variants);
+const traced = rows.filter((x) => x.first?.id).length;
+const untraced = rows.filter((x) => x.first && x.level === 'none').length;
+const ties = types.flatMap(({ data }) => (data.variants.length ? linkedTexts(data, texts) : []));
 const has = (v: (typeof ties)[number], backs: string) => v.sources.some((x) => x.backs === backs);
 const backed = { tie: ties.filter((v) => has(v, 'tie')).length, telling: ties.filter((v) => !has(v, 'tie') && has(v, 'telling')).length, none: ties.filter((v) => !v.sources.length).length };
+const quoted = ties.filter((v) => v.excerpt).length;
 const books = new Set(types.flatMap(({ data }) => refsOf(data).map(bookOf))).size;
 /** The books in which every section has an idea. */
 const described = types.flatMap(({ data }) => [...(data.ref ? [data.ref] : []), ...data.elsewhere.map((x) => x.ref)]);
@@ -31,15 +30,21 @@ const roots = rows.filter((x) => !x.number.includes('.'));
 
 <StarlightPage frontmatter={{ title: 'Index of ideas', description: 'A numbered classification of the ideas in the Hebrew Bible and the Septuagint, each traced to earlier texts.', tableOfContents: false, prev: false, next: false }}>
 	<p>
-		Each idea in the Hebrew Bible and the Septuagint gets a number in a tree, as folktales have in the Aarne–Thompson–Uther index: 6 is a general idea, 6.4 a part of it, and
-		6.4.1 a part of 6.4. Its page shows the older texts that have the same idea, and where and when they were written. There are {types.length} ideas and, below them, {motifCount.toLocaleString('en')} single motifs and statements so far, traced in{' '}
+		Ideas that the Hebrew Bible and the Septuagint share with older texts, or tell on their own. Each has a number in a tree, as folktales have in the Aarne–Thompson–Uther index: 6 is a general idea, 6.4 a part of it, and
+		6.4.1 a part of 6.4. Beside each idea stand all the texts it is found in, the oldest one first, with its date and place. {traced} ideas start with a text older than the Bible; for {untraced} none has been traced yet, and they start with the Bible or the Septuagint. There are {types.length} ideas and, below them, {motifCount.toLocaleString('en')} single motifs so far, traced in{' '}
 		<a href={`${base}texts`}>{texts.size} texts</a>, with passages in {books} books. Every passage has an idea in {whole.length} books{some > 0 && <Fragment> ({whole.join(', ')}); in the other {some} only some passages have one</Fragment>}.
 	</p>
 	<p>
-		Only texts that can be older than the passage are linked. Where the dates of the two overlap, so that it depends on how the passage is dated, the page says that it is debated which is older; here such texts have a question mark.
+		Every text below is a link to the lines that match. The single motifs are being matched to older texts one by one: {tracedMotifs} have one so far, beginning with Genesis 1–11. Where none is known yet, the motif says so.
 	</p>
 	<p>
-		<strong>All entries are drafts.</strong> Dates, ties and confidence levels were written with an AI assistant from general scholarship and still need checking. {backed.tie} of {ties.length} ties cite a page that was opened and discusses how the texts are connected; for {backed.telling} the page only confirms what the older text says; {backed.none} have no online source yet. Each card says which.
+		The ideas stand here in the order of the Bible. <a href={`${base}oldest`}>All ideas by their oldest text</a> lists the same ideas from the earliest text to the latest.
+	</p>
+	<p>
+		Texts known to have been written before the Septuagint stand at the time they were written, also when their surviving copies are later; each page names the oldest copy or the mention that shows it. The Hebrew Bible and the books of the Septuagint stand at their oldest proof. The Hebrew Bible is proven by the Septuagint (3rd–2nd century BC) and the Dead Sea Scrolls (from c. 250 BC); only the Priestly Blessing, Numbers 6:24–26, is proven earlier, by the silver scrolls of Ketef Hinnom (c. 600 BC). A question mark means that it is not certain which text is older.
+	</p>
+	<p>
+		<strong>All entries are drafts.</strong> Dates, ties and confidence levels were written with an AI assistant from general scholarship and still need checking. {backed.tie} of {ties.length} ties cite a page that was opened and discusses how the texts are connected; for {backed.telling} the page only confirms what the older text says; {backed.none} have no online source yet. {quoted} ties quote the matching lines of the older text; the other {ties.length - quoted} give only a summary so far. Each card says which.
 	</p>
 	{
 		roots.map((r) => (
@@ -53,10 +58,8 @@ const roots = rows.filter((x) => !x.number.includes('.'));
 						<tr>
 							<th>No.</th>
 							<th>Idea</th>
-							<th>Motifs</th>
-							<th>Main passage</th>
-							<th>Oldest text</th>
-							<th>Strongest tie</th>
+							<th>Found in, oldest first</th>
+							<th>Strongest tie to an older text</th>
 						</tr>
 					</thead>
 					<tbody>
@@ -65,10 +68,9 @@ const roots = rows.filter((x) => !x.number.includes('.'));
 								<td>{x.number}</td>
 								<td style={`padding-inline-start: ${(x.number.split('.').length - 2) * 1.2}rem`}>
 									<a href={base + typePath(x.number)}>{x.title}</a>
+									{countMotifs(x.number) > 0 && <div class="at">{countMotifs(x.number)} single motifs</div>}
 								</td>
-								<td>{countMotifs(x.number) || ''}</td>
-								<td>{x.main ? nice(x.main) : ''}</td>
-								<td>{x.oldest ? `${x.oldest.data.title}, ${x.oldest.data.start === x.oldest.data.end ? '' : `${Math.abs(x.oldest.data.start)}–`}${year(x.oldest.data.end)}${x.debated ? ' (?)' : ''}` : '–'}</td>
+								<td><Fragment set:html={witnessList(x.data, texts, base, true)} /></td>
 								<td>
 									<span class={`sure sure-${x.level}`}>{x.tie}</span>
 								</td>

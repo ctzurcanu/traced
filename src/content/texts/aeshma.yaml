@@ -1,17 +1,26 @@
 title: Aeshma in the Avesta
 tradition: Persian
 language: Avestan
-start: -1000
-end: -400
-when: oral texts, very hard to date
+start: 1323
+end: 1324
+when: oldest manuscript of the Avesta, AD 1323
+evidence:
+  kind: copy
+  unsure: true
+  source: wp-avesta
+  note: 'It could be older than Tobit: the demon is named in the Gathas (Yasna 29, 30, 48, 49), whose old form of the language many date near 1000 BC. No dated copy or mention that early has been found.'
 disputed: true
 place:
-  name: Eastern Iran
-  lat: 34.35
-  lon: 62.2
-  note: region often proposed for the oldest parts
+  name: Cambay
+  lat: 22.3
+  lon: 72.62
+  note: where the oldest manuscript was written
 about: The demon of wrath, enemy of the good.
 edition:
   label: Wikipedia, “Asmodeus”
   url: https://en.wikipedia.org/wiki/Asmodeus
   reproduced: false
+estimate:
+  start: -1000
+  end: -400
+  when: oral texts, very hard to date

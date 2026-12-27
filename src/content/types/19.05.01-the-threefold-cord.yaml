@@ -1,4 +1,4 @@
-number: '19.5.1'
+number: 19.5.1
 title: The threefold cord
 status: draft
 ref: Ecclesiastes 4:9-12
@@ -20,6 +20,13 @@ variants:
   - id: wp-gilgamesh
     backs: tie
     says: The saying appears in both (the page itself asks for a citation).
+- text: iliad
+  where: 10.224–226
+  says: Two who go together see more than one alone.
+  tie: similar
+  sure: high
+  excerpt: When two men are together, one of them may see some opportunity which the other has not caught sight of; if a man is alone he is less full of resource, and his wit is weaker.
+  excerptFrom: ed-iliad
 origin: 'A proverb that travelled. The setting is the same too: companionship in danger.'
 sources: []
 literature: []

@@ -19,14 +19,16 @@ variants:
   - id: wp-adapa
     backs: tie
     says: Andreasen (1981) lists the test with food among the parallels; Heidel rejected the comparison.
+  excerpt: Offer him food of life, that he may eat of it. They brought it to him, but he did not eat. Waters of life they brought him, but he did not drink.
+  excerptFrom: ed-jastrow
 - text: gilgamesh-xi
   where: Tablet XI, end
   says: Gilgamesh finds a plant that makes the old young again and loses it to a snake.
   tie: shared
   sure: medium
-  excerpt: |-
-    Showing it to Ur-Shanabi, he told him that it was a most marvellous plant, and that it would enable a man to obtain his heart's desire. Its name was Shîbu issahir amelu, i.e., The old man becometh young [again], and Gilgamish declared that he would eat of it in order to recover his lost youth …
-    (Budge’s summary of the passage)
+  excerpt: 'Showing it to Ur-Shanabi, he told him that it was a most marvellous plant, and that it would enable a man to obtain his heart''s desire. Its name was Shîbu issahir amelu, i.e., The old man becometh young [again], and Gilgamish declared that he would eat of it in order to recover his lost youth …
+
+    (Budge’s summary of the passage)'
   sources:
   - id: vdtoorn
     backs: tie

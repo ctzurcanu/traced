@@ -1,4 +1,4 @@
-number: '6.4.1'
+number: 6.4.1
 title: Birds sent out to test the flood
 status: draft
 ref: Genesis 8:6-12
@@ -19,22 +19,33 @@ variants:
   - id: darshan-web
     backs: tie
     says: Lists a study of the birds in this tablet (Cavigneaux 2007), and notes that its reading as a flood story is debated.
+  excerpt: I released a dove–strong of wings. It went forth and came back. It exhausted her wings. I did the same again and released a water-bird (pelican?).
+  excerptBy: G. Darshan, after A. Cavigneaux
+  excerptFrom: darshan-web
 - text: gilgamesh-xi
   where: Tablet XI, 146–155
   says: A dove and a swallow return; the raven does not.
   tie: shared
   sure: high
-  excerpt: |-
-    When the seventh day had come
+  excerpt: 'When the seventh day had come
+
     I brought out a dove and let her go free.
+
     The dove flew away and [then] came back;
+
     Because she had no place to alight on she came back.
+
     I brought out a swallow and let her go free.
+
     The swallow flew away and [then] came back;
+
     Because she had no place to alight on she came back.
+
     I brought out a raven and let her go free.
+
     The raven flew away, she saw the sinking waters.
-    She ate, she pecked in the ground, she croaked, she came not back.
+
+    She ate, she pecked in the ground, she croaked, she came not back.'
   sources:
   - id: darshan-web
     backs: tie
@@ -42,6 +53,16 @@ variants:
   - id: wp-gilgamesh-flood
     backs: telling
     says: Dove and swallow return, the raven does not.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: 'Birds are sent three times: they return, return with muddy feet, then stay away.'
+  tie: shared
+  sure: high
+  excerpt: Xisuthrus sent out birds from the vessel; which, not finding any food nor any place whereupon they might rest their feet, returned to him again. After an interval of some days, he sent them forth a second time; and they now returned with their feet tinged with mud. He made a trial a third time with these birds; but they returned to him no more.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Sets the birds of Berossus beside those of Gilgamesh and Genesis.
 origin: 'A shared Mesopotamian tradition. Direct copying from Gilgamesh is doubtful: the number, kind and order of the birds vary from text to text. The scene may have stood in Atrahasis, but the tablet is broken there.'
 literature:
 - darshan

@@ -1,0 +1,20 @@
+title: Treaty of Ashur-nerari V with Mati’-ilu
+tradition: Assyrian
+language: Akkadian
+start: -754
+end: -745
+when: c. 754–745 BC
+evidence:
+  kind: copy
+  source: oracc-corpus
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: where the tablet was found
+about: A treaty with the king of Arpad and the curses that fall on him if he breaks it.
+edition:
+  label: State Archives of Assyria, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

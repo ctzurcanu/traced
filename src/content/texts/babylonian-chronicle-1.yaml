@@ -1,0 +1,20 @@
+title: Babylonian Chronicle, from Nabonassar to Shamash-shum-ukin
+tradition: Babylonian
+language: Akkadian
+start: -499
+end: -499
+when: events to 668 BC; the dated copy was written in 499 BC
+evidence:
+  kind: copy
+  source: livius-abc1
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: where it was kept
+about: A year-by-year record of Babylonia, Assyria and Elam.
+edition:
+  label: After A. K. Grayson and J.-J. Glassner, Livius.org
+  url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin/abc-1.iii
+  reproduced: false

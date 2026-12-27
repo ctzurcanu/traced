@@ -1,4 +1,4 @@
-number: '20.3.1'
+number: 20.3.1
 title: Nothing is worth the trouble
 status: draft
 ref: Ecclesiastes 1:1-2:26
@@ -22,6 +22,9 @@ variants:
   - id: wp-pessimism
     backs: tie
     says: Its yes and no resemble the list of times in Ecclesiastes 3; both have been read as gloomy or cheerful.
+  excerpt: Who is so tall as to ascend to heaven?
+  excerptBy: J. Bottéro (1992), after W. G. Lambert
+  excerptFrom: wp-pessimism
 origin: A mood found in Babylon, Egypt and Greece. Greek thought of the 3rd century BC is also proposed as background.
 sources:
 - id: wp-ecclesiastes

@@ -4,6 +4,9 @@ language: objects, not a text
 start: -1650
 end: -1150
 when: Late Bronze Age
+evidence:
+  kind: copy
+  source: wp-nehushtan
 disputed: true
 place:
   name: Megiddo

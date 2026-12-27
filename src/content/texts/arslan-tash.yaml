@@ -1,0 +1,22 @@
+title: Amulets of Arslan Tash
+tradition: Aramean
+language: Phoenician
+start: -700
+end: -600
+when: 7th century BC
+evidence:
+  kind: copy
+  source: wp-arslan-tash
+  note: Two scholars doubted in 1983 that the amulets are genuine; others defended them.
+  unsure: true
+disputed: true
+place:
+  name: Arslan Tash
+  lat: 36.85
+  lon: 38.42
+  note: ancient Hadatu, where they are said to have been found
+about: Spells that keep night demons from the door.
+edition:
+  label: Wikipedia, “Arslan Tash amulets”
+  url: https://en.wikipedia.org/wiki/Arslan_Tash_amulets
+  reproduced: false

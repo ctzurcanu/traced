@@ -1,0 +1,20 @@
+title: Hesiod, Theogony
+tradition: Greek
+language: Greek
+start: -730
+end: -700
+when: c. 730–700 BC
+evidence:
+  kind: mention
+  source: wp-theogony
+disputed: false
+place:
+  name: Ascra, Boeotia
+  lat: 38.327
+  lon: 23.075
+  note: Hesiod’s home village
+about: The birth of the world and of the gods.
+edition:
+  label: Hesiod, translated by H. G. Evelyn-White (1914), Project Gutenberg
+  url: https://github.com/GITenberg/Hesiod-the-Homeric-Hymns-and-Homerica_348
+  reproduced: true

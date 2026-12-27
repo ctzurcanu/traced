@@ -2,8 +2,11 @@ title: Enmerkar and the Lord of Aratta
 tradition: Sumerian
 language: Sumerian
 start: -2100
-end: -1800
-when: composed c. 21st century BC; copies c. 1800 BC
+end: -1900
+when: c. 21st century BC
+evidence:
+  kind: copy
+  source: wp-enmerkar
 disputed: true
 place:
   name: Nippur
@@ -15,3 +18,6 @@ edition:
   label: ETCSL 1.8.2.3 (© Oxford, linked only)
   url: https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm
   reproduced: false
+oldest:
+  when: copies from soon after the Sumerian period
+  place: Nippur

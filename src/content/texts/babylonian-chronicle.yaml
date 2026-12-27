@@ -1,0 +1,20 @@
+title: Babylonian Chronicle (Nebuchadnezzar)
+tradition: Babylonian
+language: Akkadian
+start: -595
+end: -595
+when: c. 595 BC
+evidence:
+  kind: copy
+  source: wp-nebuchadnezzar-chronicle
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: where the chronicles are thought to come from
+about: The events of each year of the king’s reign.
+edition:
+  label: Wikipedia, “Nebuchadnezzar Chronicle”
+  url: https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle
+  reproduced: false

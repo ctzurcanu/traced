@@ -38,6 +38,7 @@ parts.push({ title: 'Only in the Septuagint', from: 0, to: others.length, sign: 
 		<summary>Ideas</summary>
 		<ul class="texts-tree">
 			<li><a href={base} aria-current={here === base.replace(/\/$/, '') ? 'page' : undefined}>Index</a></li>
+			<li><a href={`${base}oldest`} aria-current={here.endsWith('/oldest') ? 'page' : undefined}>Ideas by oldest text</a></li>
 			<li><a href={`${base}texts`} aria-current={here.endsWith('/texts') ? 'page' : undefined}>Texts, oldest first</a></li>
 		</ul>
 		<div class="texts-tree"><IdeaTree types={types} fold current={currentType} /></div>

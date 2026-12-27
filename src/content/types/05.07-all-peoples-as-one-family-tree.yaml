@@ -19,11 +19,11 @@ variants:
   - id: cambridge-nations
     backs: tie
     says: 'Compares the Table of Nations with the Catalogue: from Hellen were born Dorus, Xuthus and Aeolus.'
-origin: No ancient Near Eastern text of this kind is known. The Greek poem is similar in form and close in date, so either could be older, or both may follow a common fashion.
+origin: No ancient Near Eastern text of this kind is known. The Greek poem is similar in form. Which is older is not proven, and both may follow a common fashion.
 literature:
 - west
 - day
 related:
 - '5.4'
-- '5.8.1'
+- 5.8.1
 motifs: []

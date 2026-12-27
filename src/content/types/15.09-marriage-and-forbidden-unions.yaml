@@ -9,3 +9,14 @@ variants:
   says: A wife caught with another man is bound with him and thrown into the water; incest is punished case by case.
   tie: shared
   sure: high
+  excerpt: If the wife of a man has been caught in lying with another male, one shall bind them and throw them into the waters.
+  excerptFrom: ed-hammurabi
+- text: gortyn
+  where: columns II–III
+  says: Fines for adultery and rules for divorce are fixed by the city.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-gortyn
+    backs: telling
+    says: The code sets fines for adultery and divides goods after a divorce.

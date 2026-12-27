@@ -1,4 +1,4 @@
-number: '3.1.1'
+number: 3.1.1
 title: Great rivers from one source
 status: draft
 ref: Genesis 2:10-14
@@ -24,7 +24,6 @@ variants:
   says: The high god El lives “at the source of the two rivers”.
   tie: shared
   sure: medium
-  sources: []
 origin: The home of a god at the source of the rivers is a north-west Semitic idea found at Ugarit. The four named rivers are known only from Genesis.
 literature:
 - smith-pitard

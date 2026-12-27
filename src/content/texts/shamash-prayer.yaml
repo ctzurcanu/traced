@@ -1,0 +1,20 @@
+title: Prayer to Shamash at sunset
+tradition: Babylonian
+language: Akkadian
+start: -1500
+end: -1000
+when: c. 1500–1000 BC
+evidence:
+  kind: copy
+  source: ib-shamash
+disputed: true
+place:
+  name: Sippar
+  lat: 33.06
+  lon: 44.25
+  note: Ebabbar, the temple named in the prayer, stood there
+about: A greeting to the sun god as he goes in through the doors of heaven at evening.
+edition:
+  label: L. W. King (1900), intertextual.bible
+  url: https://intertextual.bible/read/a-prayer-to-shamash-at-sunset
+  reproduced: true

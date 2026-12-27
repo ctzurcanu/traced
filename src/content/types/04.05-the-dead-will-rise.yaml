@@ -29,6 +29,17 @@ variants:
   - id: wp-resurrection
     backs: tie
     says: The Zoroastrian renewal includes a revival of the dead, attested not before the 4th century BC.
+- text: plato
+  where: Republic 614b–621b
+  says: Judges sit between heaven and earth and send the just up and the unjust down.
+  tie: similar
+  sure: high
+  excerpt: … to ascend by the heavenly way on the right hand; and in like manner the unjust were bidden by them to descend by the lower way on the left hand
+  excerptFrom: ed-republic
+  sources:
+  - id: wp-myth-er
+    backs: telling
+    says: Souls are judged and go to reward or punishment before a new life.
 origin: 'Persian influence is often proposed and often doubted. Inside the Bible the step can be followed: from the image of a people revived to the hope of the martyrs.'
 sources: []
 literature: []

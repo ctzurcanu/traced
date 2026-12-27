@@ -4,6 +4,9 @@ language: Sumerian
 start: -2130
 end: -2110
 when: c. 2125 BC
+evidence:
+  kind: copy
+  source: wp-gudea
 disputed: false
 place:
   name: Girsu

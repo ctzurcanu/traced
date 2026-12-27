@@ -1,4 +1,21 @@
-number: '15.6.2'
+number: 15.6.2
 title: The land goes back and rests
 status: draft
 summary: At fixed times fields lie fallow, debts lapse, and sold land returns to its family.
+variants:
+- text: ammisaduqa
+  where: whole decree
+  says: A king cancels debts and frees those sold for them.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-jubilee
+    backs: tie
+    says: The page names such royal decrees as forerunners of the biblical years of release.
+- text: plato
+  where: Laws 741b
+  says: The lot that each family received is holy and must not be bought or sold.
+  tie: similar
+  sure: high
+  excerpt: … do not disparage the small and modest proportions of the inheritances which you received in the distribution, by buying and selling them to one another.
+  excerptFrom: ed-laws

@@ -19,6 +19,22 @@ variants:
   - id: wp-king-list
     backs: telling
     says: Eight kings in five cities ruled 241,200 years before the flood.
+  excerpt: In Eridug, Alulim became king; he ruled for 28800 years.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-211
+- text: berossus
+  where: in Abydenus
+  says: Ten kings reign 120 sari (432,000 years), and the tenth is the flood hero.
+  tie: shared
+  sure: medium
+  excerpt: … so that in all the number amounted to ten kings, and the term of their reigns to an hundred and twenty sari.
+  sources:
+  - id: wp-berossus
+    backs: telling
+    says: Ten kings before the flood; the tenth is the flood hero.
+  - id: maqom
+    backs: tie
+    says: Two versions of the list have ten kings, the last of them the hero of the flood.
 origin: 'The pattern is shared: a list, huge numbers, then the flood. The number ten is found in some older lists, not in all. The names do not match.'
 literature:
 - hallo
@@ -26,5 +42,5 @@ literature:
 - day
 related:
 - '5.2'
-- '4.2.1'
+- 4.2.1
 motifs: []

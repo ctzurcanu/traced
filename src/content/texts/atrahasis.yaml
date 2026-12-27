@@ -4,6 +4,9 @@ language: Akkadian
 start: -1700
 end: -1620
 when: main copy c. 1640 BC, under King Ammi-saduqa
+evidence:
+  kind: copy
+  source: wp-atrahasis
 disputed: false
 place:
   name: Sippar

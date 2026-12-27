@@ -1,0 +1,20 @@
+title: Maxims of Ani
+tradition: Egyptian
+language: Egyptian
+start: -1550
+end: -1000
+when: New Kingdom
+evidence:
+  kind: copy
+  source: ed-budge
+disputed: true
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: the Cairo papyrus was found near there
+about: A scribe tells his son how to live, speak and honour his mother.
+edition:
+  label: E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

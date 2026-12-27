@@ -1,4 +1,4 @@
-number: '15.3.1'
+number: 15.3.1
 title: You shall not
 status: draft
 ref: Exodus 20:1-17
@@ -33,8 +33,10 @@ variants:
   - id: wp-book-dead
     backs: telling
     says: The dead person denies 42 sins; the page calls it less a revealed code than everyday morality.
+  excerpt: I have not committed murder. I have not ordered any man to commit murder for me. I have inflicted pain on no man. I have not robbed the temples of their offerings. I have not stolen the cakes of the gods.
+  excerptFrom: ed-budge
 origin: The single rules are old and common. The list as the words of a god to a whole people has no close match.
 sources: []
 literature: []
 related:
-- '18.5.1'
+- 18.5.1

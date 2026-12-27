@@ -1,15 +1,20 @@
 title: Zoroastrian renewal of the world
 tradition: Persian
 language: Avestan and later sources
-start: -400
-end: -300
-when: attested from the 4th century BC
+start: -380
+end: -320
+when: teaching reported by Theopompus, 4th century BC; oldest manuscript AD 1323
+evidence:
+  kind: mention
+  unsure: true
+  source: diogenes-magi
+  note: Theopompus of Chios wrote in the 4th century BC that by the Magi’s teaching people will live again and be immortal, as Diogenes Laertius reports. He names the teaching, not the Avesta, whose oldest manuscript is of AD 1323.
 disputed: true
 place:
-  name: Persepolis
-  lat: 29.935
-  lon: 52.89
-  note: centre of the Persian empire
+  name: Chios
+  lat: 38.37
+  lon: 26.14
+  note: home of Theopompus, who reports it
 about: At the end the dead rise and the world is made pure.
 edition:
   label: Wikipedia, “Resurrection of the dead”

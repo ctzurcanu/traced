@@ -4,6 +4,9 @@ language: Greek
 start: -725
 end: -600
 when: 8th or 7th century BC
+evidence:
+  kind: copy
+  source: wp-odyssey
 disputed: true
 place:
   name: Ionia
@@ -12,6 +15,9 @@ place:
   note: the traditional region of Homer (shown at Smyrna)
 about: The poem of the return of Odysseus.
 edition:
-  label: Wikipedia, “Witch of Endor”
-  url: https://en.wikipedia.org/wiki/Witch_of_Endor
-  reproduced: false
+  label: Homer, Odyssey, translated by W. Cowper (1791), Project Gutenberg
+  url: https://github.com/GITenberg/The-Odyssey-of-Homer_24269
+  reproduced: true
+oldest:
+  when: oldest papyrus 3rd century BC
+  place: Medinet Ghoran

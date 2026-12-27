@@ -4,6 +4,9 @@ language: Egyptian
 start: -1350
 end: -1330
 when: mid-14th century BC
+evidence:
+  kind: copy
+  source: wp-aten
 disputed: false
 place:
   name: Amarna

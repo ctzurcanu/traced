@@ -19,6 +19,8 @@ variants:
   - id: wp-enuma
     backs: telling
     says: The gods build Babylon and its temple Esagila for Marduk.
+  excerpt: In the second year [the shrine was as high as] a hill, and the summit of E-Sagila reached the [celestial] Ocean. They made the ziggurat [to reach] the celestial Ocean
+  excerptFrom: ed-enuma
 - text: etemenanki
   where: building inscriptions
   says: The king is told to make the tower’s top rival the heavens; it is built of baked brick and bitumen.

@@ -22,13 +22,14 @@ variants:
   says: “Two feasts Baal hates, three the Rider on the Clouds.”
   tie: shared
   sure: high
-  sources: []
 - text: ahiqar
   where: sayings
   says: “Two things are good, and a third is pleasing to Shamash.”
   tie: shared
   sure: high
-  sources: []
+  excerpt: For a word is a bird, and he who releases it is a fool.
+  excerptBy: J. M. Lindenberger
+  excerptFrom: posen-ahiqar
 origin: A form of verse in Syria and Canaan, known at Ugarit eight hundred years before.
 sources: []
 literature: []

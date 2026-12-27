@@ -2,3 +2,11 @@ number: '8.13'
 title: The dying father blesses his sons
 status: draft
 summary: Before his death the father tells each son, or tribe, what will become of him.
+variants:
+- text: xenophon
+  where: Cyropaedia 8.7
+  says: The dying king calls his sons, divides his power and tells them to live in peace.
+  tie: similar
+  sure: high
+  excerpt: I implore you both, my sons, by the gods of our fathers, hold each other in honour
+  excerptFrom: ed-cyropaedia

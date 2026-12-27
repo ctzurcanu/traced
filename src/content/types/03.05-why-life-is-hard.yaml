@@ -15,7 +15,6 @@ variants:
   says: After the flood the gods bring in barrenness and infant death to limit people.
   tie: similar
   sure: medium
-  sources: []
 - text: works-days
   where: lines 90–105
   says: Before the jar was opened, people lived free from toil and sickness.
@@ -32,7 +31,7 @@ literature:
 - day
 related:
 - '2.3'
-- '3.2.1'
+- 3.2.1
 motifs:
 - id: A1346
   name: Man to earn bread by sweat of his brow

@@ -24,9 +24,9 @@ variants:
   says: Humble King Ziusudra hears a voice at a wall.
   tie: shared
   sure: high
-  excerpt: |-
-    In humility he prostrates himself, in reverence (. . .),
-    Daily he stands in attendance (. . .).
+  excerpt: 'In humility he prostrates himself, in reverence (. . .),
+
+    Daily he stands in attendance (. . .).'
   sources:
   - id: livius-flood
     backs: tie
@@ -36,18 +36,33 @@ variants:
   says: 'Ea speaks to the reed house: tear it down and build a ship.'
   tie: shared
   sure: high
-  excerpt: |-
-    O House of reeds, O House of reeds! O Wall, O Wall!
+  excerpt: 'O House of reeds, O House of reeds! O Wall, O Wall!
+
     O House of reeds, hear! O Wall, understand!
+
     O man of Shurippak, son of Ubara-Tutu.
+
     Throw down the house, build a ship,
+
     Forsake wealth, seek after life,
+
     Abandon possessions, save thy life,
-    Carry grain of every kind into the ship.
+
+    Carry grain of every kind into the ship.'
   sources:
   - id: livius-flood
     backs: tie
     says: “Wall, wall!”, beside the warnings of the other texts.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: The god appears to Xisuthros in a vision and names the day.
+  tie: shared
+  sure: high
+  excerpt: The Deity, Cronus, appeared to him in a vision, and warned him that upon the 15th day of the month Daesius there would be a flood, by which mankind would be destroyed.
+  sources:
+  - id: wp-berossus
+    backs: telling
+    says: Xisouthros, the tenth king, is the hero of the flood.
 links:
 - from: atrahasis
   to: gilgamesh-xi

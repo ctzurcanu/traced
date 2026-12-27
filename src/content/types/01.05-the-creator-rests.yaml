@@ -19,18 +19,18 @@ variants:
   - id: wp-genesis1
     backs: tie
     says: In the literature of the region rest “is achieved in a temple as a result of having brought order to chaos”.
+  excerpt: I will set up man, 'Man' [shall be] his name. I will create the man 'Man.' The service of the gods shall be established, and I will set them (i.e., the gods) free.
+  excerptFrom: ed-enuma
 - text: atrahasis
   where: Tablet I
   says: The gods stop labouring because humans now work for them.
   tie: similar
   sure: medium
-  sources: []
 - text: baal-cycle
   where: KTU 1.4 vi
   says: Baal’s palace is completed in seven days.
   tie: similar
   sure: low
-  sources: []
 origin: Divine rest after creation is shared. A weekly holy day tied to creation has no known earlier parallel.
 literature:
 - batto

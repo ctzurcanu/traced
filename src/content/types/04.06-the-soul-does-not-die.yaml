@@ -9,7 +9,7 @@ elsewhere:
   says: The martyrs have received pure and immortal souls.
 - ref: Ecclesiastes 3:18-21
   says: “Who knows whether the spirit of man goes upward?”
-summary: The body decays, but the soul lives, and the just are with God.
+summary: The body decays, but the soul lives, and the just go to the divine.
 parts:
 - the body weighs down the soul
 - death only seems an end
@@ -29,6 +29,8 @@ variants:
   - id: wp-4macc
     backs: telling
     says: 4 Maccabees believes in the immortality of the soul and never mentions resurrection.
+  excerpt: … the soul is in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable; and that the body is in the very likeness of the human, and mortal, and unintellectual, and multiform, and dissoluble, and changeable.
+  excerptFrom: ed-phaedo
 origin: The Greek idea of the immortal soul enters the Bible here, in Alexandria. In Wisdom it is a gift to the righteous, not a property of every soul.
 sources: []
 literature: []

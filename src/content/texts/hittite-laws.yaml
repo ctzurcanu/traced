@@ -4,6 +4,9 @@ language: Hittite
 start: -1650
 end: -1500
 when: c. 1650–1500 BC, copied for centuries after
+evidence:
+  kind: copy
+  source: wp-hittite-laws
 disputed: false
 place:
   name: Hattusa

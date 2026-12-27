@@ -1,0 +1,20 @@
+title: Gilgamesh, Enkidu and the nether world
+tradition: Sumerian
+language: Sumerian
+start: -2000
+end: -1700
+when: copies of the early 2nd millennium BC
+evidence:
+  kind: copy
+  source: wp-gilgamesh-netherworld
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: find place of most copies
+about: Opens with the days when heaven was separated from the earth.
+edition:
+  label: Electronic Text Corpus of Sumerian Literature, Oxford
+  url: https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm
+  reproduced: false

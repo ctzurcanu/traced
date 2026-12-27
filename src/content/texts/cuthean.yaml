@@ -1,0 +1,20 @@
+title: Cuthean Legend of Naram-Sin
+tradition: Babylonian
+language: Akkadian
+start: -1894
+end: -1595
+when: Old Babylonian period, and copied for 1,500 years
+evidence:
+  kind: copy
+  source: wp-cuthean
+disputed: false
+place:
+  name: Babylon
+  lat: 32.54
+  lon: 44.42
+  note: Babylonia; the place of writing is not known
+about: A king despises the omens, and his armies are destroyed.
+edition:
+  label: Wikipedia, “Cuthean Legend of Naram-Sin”
+  url: https://en.wikipedia.org/wiki/Cuthean_Legend_of_Naram-Sin
+  reproduced: false

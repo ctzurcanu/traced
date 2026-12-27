@@ -1,0 +1,20 @@
+title: Statue of Udjahorresnet
+tradition: Egyptian
+language: Egyptian
+start: -519
+end: -519
+when: c. 519 BC
+evidence:
+  kind: copy
+  source: wp-udjahorresnet
+disputed: false
+place:
+  name: Sais
+  lat: 30.96
+  lon: 30.77
+  note: the temple of Neith, where it probably stood
+about: An Egyptian official has a temple cleared of foreigners and its school restored by Persian kings.
+edition:
+  label: Wikipedia, “Udjahorresnet”
+  url: https://en.wikipedia.org/wiki/Udjahorresnet
+  reproduced: false

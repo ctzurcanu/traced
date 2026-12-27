@@ -3,3 +3,17 @@ title: The time is counted
 status: draft
 ref: Daniel 9:20-27
 summary: Years, weeks and kings are reckoned up to the end that must come.
+variants:
+- text: esarhaddon-babylon
+  where: the calculated time
+  says: Seventy years of ruin are written down for Babylon, and the god turns the number round to eleven.
+  tie: shared
+  sure: high
+  passage: Jeremiah 25:1-14
+  excerpt: The merciful god Marduk wrote that the calculated time of its abandonment (should last) 70 years
+  excerptBy: E. Leichty and J. Novotny
+  excerptFrom: leuchter
+  sources:
+  - id: leuchter
+    backs: tie
+    says: M. Leuchter argues that Jeremiah’s seventy years point to this inscription.

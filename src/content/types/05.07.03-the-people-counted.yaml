@@ -1,4 +1,10 @@
-number: '5.7.3'
+number: 5.7.3
 title: The people counted
 status: draft
 summary: A whole people is counted by families, for war, tax or service.
+variants:
+- text: mari
+  where: letters on the counting of the people
+  says: The people are counted and written down by name for service.
+  tie: similar
+  sure: medium

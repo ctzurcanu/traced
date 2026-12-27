@@ -30,6 +30,9 @@ variants:
   - id: wp-gudea
     backs: tie
     says: Its style and format resemble Exodus 25 and Numbers 7; V. Hurowitz finds parallels in 1 Kings 6–8.
+  excerpt: The house reaches up to heaven like a huge mountain.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-217
 - text: baal-cycle
   where: KTU 1.4
   says: Baal’s palace is permitted, built by the craftsman god, and opened with a feast.

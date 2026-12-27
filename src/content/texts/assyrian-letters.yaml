@@ -1,0 +1,20 @@
+title: Letters to the kings of Assyria
+tradition: Assyrian
+language: Akkadian
+start: -731
+end: -631
+when: c. 731 to 7th century BC
+evidence:
+  kind: copy
+  source: oracc-corpus
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: the royal archive
+about: Reports from governors, scholars and priests to the court.
+edition:
+  label: State Archives of Assyria, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

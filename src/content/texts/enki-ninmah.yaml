@@ -4,6 +4,8 @@ language: Sumerian
 start: -1900
 end: -1700
 when: copies c. 1900–1700 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Nippur

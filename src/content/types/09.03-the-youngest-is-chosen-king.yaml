@@ -27,6 +27,8 @@ variants:
   - id: wp-sargon
     backs: telling
     says: Akki made him a gardener; Ishtar granted him her love and he became king.
+  excerpt: Akki, the water drawer, educated me as his son, and made me his gardener.
+  excerptFrom: ed-mackenzie
 - text: hattusili
   where: §§1–4
   says: The youngest and sickly child is given to Ishtar, who makes him king over his nephew.

@@ -1,0 +1,20 @@
+title: Cairo Hymn to Amun-Re
+tradition: Egyptian
+language: Egyptian
+start: -1550
+end: -1350
+when: 18th Dynasty papyrus, copied from an older text as its last line says
+evidence:
+  kind: copy
+  source: ed-budge
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: the city of Amun
+about: A long hymn to the maker of gods, men and beasts, who hears the poor.
+edition:
+  label: E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

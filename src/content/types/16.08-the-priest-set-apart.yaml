@@ -3,3 +3,21 @@ title: The priest set apart
 status: draft
 ref: Exodus 28:1-43
 summary: A family is washed, dressed, anointed and paid to serve at the altar.
+variants:
+- text: emar-priestess
+  where: the festival days
+  says: The new priestess is anointed with oil and installed in a feast of seven days.
+  tie: similar
+  sure: high
+  excerpt: Just before the evening watch, they will take fine oil of the temple
+  excerptBy: G. Klingbeil
+  excerptFrom: klingbeil
+  sources:
+  - id: klingbeil
+    backs: tie
+    says: The article compares the rite with the anointing of Aaron in Leviticus 8 and names the differences.
+- text: hittite-temple
+  where: the rules for priests
+  says: Priests must be washed, shaved and dressed in clean clothes before they serve.
+  tie: shared
+  sure: high

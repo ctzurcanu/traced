@@ -1,0 +1,20 @@
+title: Inscriptions of Esarhaddon
+tradition: Assyrian
+language: Akkadian
+start: -680
+end: -669
+when: 680–669 BC
+evidence:
+  kind: copy
+  source: oracc-q003230
+disputed: false
+place:
+  name: Nineveh
+  lat: 36.36
+  lon: 43.15
+  note: the king’s capital
+about: The king tells how he, the youngest son, came to the throne, and lists his wars.
+edition:
+  label: E. Leichty, Royal Inscriptions of Esarhaddon (RINAP 4), ORACC
+  url: https://oracc.museum.upenn.edu/rinap/rinap4/Q003230
+  reproduced: false

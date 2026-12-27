@@ -1,4 +1,4 @@
-number: '7.3.1'
+number: 7.3.1
 title: The lament over the ruined city
 status: draft
 ref: Lamentations 1:1-22
@@ -31,6 +31,9 @@ variants:
   - id: wp-ur-lament
     backs: tie
     says: The Book of Lamentations is similar in style and theme; P. Alexander compares single lines.
+  excerpt: “Let not my city be destroyed,” I implored them.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-222
 origin: A form with a long history in Mesopotamia, where such songs were still sung in the exiles’ time. Zion, who weeps in place of a goddess, is a woman, not a deity.
 sources: []
 literature: []

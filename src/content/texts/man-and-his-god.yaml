@@ -1,0 +1,20 @@
+title: A Man and His God (the Sumerian Job)
+tradition: Sumerian
+language: Sumerian
+start: -2000
+end: -1800
+when: written c. 2000–1800 BC
+evidence:
+  kind: copy
+  source: ib-man-and-his-god
+disputed: false
+place:
+  name: Nippur
+  lat: 32.127
+  lon: 45.231
+  note: where most of the tablets were found
+about: A young man struck by illness and slander weeps before his god until the god gives back his joy.
+edition:
+  label: intertextual.bible, after ETCSL
+  url: https://intertextual.bible/read/man-and-his-god
+  reproduced: false

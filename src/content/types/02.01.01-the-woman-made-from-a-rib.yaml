@@ -1,8 +1,8 @@
-number: '2.1.1'
-title: The woman made from a rib
+number: 2.1.1
+title: Woman and the rib
 status: draft
 ref: Genesis 2:21-25
-summary: The first woman comes from the body of the first man.
+summary: A female being is made from, or made for, a rib.
 parts:
 - deep sleep
 - a rib taken
@@ -15,13 +15,22 @@ variants:
   says: Eight deities are born to heal Enki. For his rib comes Ninti, whose name can mean both “lady of the rib” and “lady who makes live”.
   tie: similar
   sure: low
-  sources: []
+  excerpt: “My brother, what part of you hurts you?” “My ribs hurt me.” She gave birth to Ninti out of it.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-111
+- text: plato
+  where: Symposium 189d–191d
+  says: One human being is cut in two, and the halves long to be one again.
+  tie: similar
+  sure: medium
+  excerpt: … so ancient is the desire of one another which is implanted in us, reuniting our original nature, making one of two, and healing the state of man.
+  excerptFrom: ed-symposium
 origin: Kramer proposed that this Sumerian pun lies behind the rib. The idea is well known but contested, because the pun works only in Sumerian.
 literature:
 - kramer
 - westermann
 related:
-- '2.4.1'
+- 2.4.1
 motifs:
 - id: A1275.1
   name: Creation of first woman from man’s rib

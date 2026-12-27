@@ -36,6 +36,9 @@ variants:
   - id: wp-gudea
     backs: telling
     says: The god orders the temple in a dream.
+  excerpt: Gudea lay down for a dream oracle, and while he was sleeping a message came to him.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-217
 - text: dream-stela
   where: whole text
   says: The prince sleeps in the Sphinx’s shadow; the god promises him the crown.

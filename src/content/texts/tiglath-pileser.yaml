@@ -1,0 +1,20 @@
+title: Inscriptions of Tiglath-pileser III
+tradition: Assyrian
+language: Akkadian
+start: -744
+end: -727
+when: 744–727 BC
+evidence:
+  kind: copy
+  source: bethel-tiglath
+disputed: false
+place:
+  name: Kalhu (Nimrud)
+  lat: 36.099
+  lon: 43.328
+  note: the royal palace
+about: The king lists the peoples he conquered and the tribute he took, that of Menahem of Samaria included.
+edition:
+  label: Royal Inscriptions of the Neo-Assyrian Period, ORACC, gathered in the Akkadian English Corpus
+  url: https://huggingface.co/datasets/veezbo/akkadian_english_corpus
+  reproduced: false

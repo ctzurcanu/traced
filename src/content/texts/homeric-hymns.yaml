@@ -1,0 +1,20 @@
+title: Homeric Hymns
+tradition: Greek
+language: Greek
+start: -550
+end: -400
+when: To Hermes, second half of the 6th century BC; To Hephaestus, second half of the 5th century BC
+evidence:
+  kind: mention
+  source: wp-homeric-hymns
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: Greek world; the exact places are not known
+about: Songs to the gods in the style of Homer.
+edition:
+  label: Hesiod, the Homeric Hymns and Homerica, translated by H. G. Evelyn-White (1914), Project Gutenberg
+  url: https://github.com/GITenberg/Hesiod-the-Homeric-Hymns-and-Homerica_348
+  reproduced: true

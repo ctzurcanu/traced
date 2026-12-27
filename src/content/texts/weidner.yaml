@@ -4,6 +4,8 @@ language: Akkadian
 start: -1100
 end: -500
 when: late 2nd or 1st millennium BC
+evidence:
+  kind: copy
 disputed: true
 place:
   name: Babylon
@@ -15,3 +17,6 @@ edition:
   label: Livius.org, “ABC 19 (Weidner Chronicle)”
   url: https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-19-weidner-chronicle/
   reproduced: false
+oldest:
+  when: Neo-Assyrian and Neo-Babylonian copies
+  place: Babylon

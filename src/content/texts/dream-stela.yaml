@@ -4,6 +4,9 @@ language: Egyptian
 start: -1401
 end: -1390
 when: c. 1401 BC
+evidence:
+  kind: copy
+  source: wp-dream-stela
 disputed: true
 place:
   name: Giza

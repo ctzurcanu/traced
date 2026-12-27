@@ -31,6 +31,8 @@ variants:
   - id: wp-enuma
     backs: telling
     says: Marduk’s spoken command can wreck and create.
+  excerpt: Speak but the word, and the cloak shall disappear, Speak a second time and the cloak shall return uninjured." Marduk spoke the word, the cloak disappeared, He spoke a second time, the cloak reappeared.
+  excerptFrom: ed-enuma
 origin: The nearest match is Egyptian. No route from the Memphis text to Genesis has been shown, so this is marked as similar only.
 literature:
 - lichtheim

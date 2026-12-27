@@ -3,3 +3,13 @@ title: Turn back and be forgiven
 status: draft
 ref: Joel 2:12-17
 summary: The guilty are called to turn round; if they do, the god changes his mind.
+variants:
+- text: mursili-prayers
+  where: second prayer
+  says: The king admits the guilt and asks the gods to relent.
+  tie: similar
+  sure: high
+  sources:
+  - id: collector-plague
+    backs: telling
+    says: The king confesses the sins of his father.

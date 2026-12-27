@@ -19,6 +19,9 @@ variants:
   - id: wp-eden
     backs: tie
     says: Calls the garden of the gods “the oldest Sumerian analog of the Garden of Eden”; Dilmun knew no sickness or death.
+  excerpt: The lion did not slay, the wolf was not carrying off lambs
+  excerptBy: ETCSL
+  excerptFrom: etcsl-111
 - text: gilgamesh-xi
   where: Tablet IX, end
   says: Beyond the mountain of the sunrise Gilgamesh finds trees that bear jewels.
@@ -38,6 +41,13 @@ variants:
   - id: wp-works-days
     backs: telling
     says: In the Golden Age the earth gave its fruit unprompted.
+- text: plato
+  where: Statesman 271c–272b
+  says: In the first age the earth gave food by itself, people went naked, and no beast ate another.
+  tie: similar
+  sure: medium
+  excerpt: In those days God himself was their shepherd, and ruled over them, just as man, who is by comparison a divine being, still rules over the lower animals.
+  excerptFrom: ed-statesman
 origin: 'The theme is widespread. Dilmun is the closest early text, but its paradise is partly a matter of translation: some scholars read its opening as a land that is not yet alive.'
 literature:
 - kramer

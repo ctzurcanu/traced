@@ -1,0 +1,20 @@
+title: Siloam tunnel inscription
+tradition: Judahite
+language: Hebrew
+start: -725
+end: -600
+when: late 8th or 7th century BC, by its letters
+evidence:
+  kind: copy
+  source: livius-siloam
+disputed: false
+place:
+  name: Jerusalem
+  lat: 31.773
+  lon: 35.236
+  note: cut in the wall of the water tunnel
+about: The workmen tell how two teams, digging from both ends, met in the middle.
+edition:
+  label: W. F. Albright’s translation, Livius.org
+  url: https://www.livius.org/sources/content/anet/321-the-siloam-inscription/
+  reproduced: false

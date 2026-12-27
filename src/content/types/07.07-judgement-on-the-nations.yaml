@@ -3,3 +3,13 @@ title: Judgement on the nations
 status: draft
 ref: Isaiah 13:1-22
 summary: Saying after saying announces the ruin of the neighbours, near and far.
+variants:
+- text: execration
+  where: names of peoples and cities
+  says: The enemies all round are named one after another and ruined in a rite.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-execration
+    backs: tie
+    says: A. Bentzen (1950) compared Amos 1–2 with the execration rite as a pattern, not as a source.

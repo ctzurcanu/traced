@@ -1,4 +1,4 @@
-number: '6.3.1'
+number: 6.3.1
 title: Family and animals taken aboard
 status: draft
 ref: Genesis 6:18-7:16
@@ -24,17 +24,31 @@ variants:
   says: Family, cattle, wild animals and craftsmen go aboard.
   tie: shared
   sure: high
-  excerpt: |-
-    With all that I possessed of living grain I loaded it.
+  excerpt: 'With all that I possessed of living grain I loaded it.
+
     I made to go up into the ship all my family and kinsfolk,
+
     The cattle of the field, the beasts of the field, all handicraftsmen I made them go up into it.
+
     …
+
     "When I saw it terror possessed me,
-    I went into the ship and shut my door.
+
+    I went into the ship and shut my door.'
   sources:
   - id: wp-gilgamesh-flood
     backs: telling
     says: He loads relatives, craftsmen and “all the beasts and animals of the field”.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: Friends, relations, birds and four-footed animals.
+  tie: shared
+  sure: high
+  excerpt: … and to convey on board everything necessary to sustain life, together with all the different animals, both birds and quadrupeds.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Wild animals, birds and four-footed animals.
 origin: Shared throughout the tradition. Counting animals by twos and sevens is special to Genesis, though an Old Babylonian flood tablet published by Finkel also appears to say “two by two”.
 literature:
 - lambert-millard

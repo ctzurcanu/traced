@@ -3,3 +3,11 @@ title: The proud ruler dies miserably
 status: draft
 ref: 2 Maccabees 9:1-29
 summary: A king who fought a god is struck by a foul disease, or falls with all his power.
+variants:
+- text: herodotus
+  where: '4.205'
+  says: A cruel queen dies eaten by worms while still alive, as a punishment from the gods.
+  tie: similar
+  sure: high
+  excerpt: … she died an evil death, having become suddenly full of worms while yet alive
+  excerptFrom: ed-herodotus

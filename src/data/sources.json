@@ -458,5 +458,729 @@
 	"yale-3": {
 		"label": "C. Hayes, Yale Open Courses RLST 145, lecture 3",
 		"url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-3"
+	},
+	"wp-hebrew-mss": {
+		"label": "Wikipedia, “List of Hebrew Bible manuscripts”",
+		"url": "https://en.wikipedia.org/wiki/List_of_Hebrew_Bible_manuscripts"
+	},
+	"wp-cave4": {
+		"label": "Wikipedia, “List of manuscripts from Qumran Cave 4”",
+		"url": "https://en.wikipedia.org/wiki/List_of_manuscripts_from_Qumran_Cave_4"
+	},
+	"wp-dss-list": {
+		"label": "Wikipedia, “List of the Dead Sea Scrolls”",
+		"url": "https://en.wikipedia.org/wiki/List_of_the_Dead_Sea_Scrolls"
+	},
+	"wp-dss": {
+		"label": "Wikipedia, “Dead Sea Scrolls”",
+		"url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+	},
+	"wp-lxx-mss": {
+		"label": "Wikipedia, “Septuagint manuscripts”",
+		"url": "https://en.wikipedia.org/wiki/Septuagint_manuscripts"
+	},
+	"wp-merikare": {
+		"label": "Wikipedia, “Teaching for King Merykara”",
+		"url": "https://en.wikipedia.org/wiki/Teaching_for_King_Merykara"
+	},
+	"wp-odyssey": {
+		"label": "Wikipedia, “Odyssey”",
+		"url": "https://en.wikipedia.org/wiki/Odyssey"
+	},
+	"wp-phaedo": {
+		"label": "Wikipedia, “Phaedo”",
+		"url": "https://en.wikipedia.org/wiki/Phaedo"
+	},
+	"wp-theognis": {
+		"label": "Wikipedia, “Theognis of Megara”",
+		"url": "https://en.wikipedia.org/wiki/Theognis_of_Megara"
+	},
+	"wp-herodotus": {
+		"label": "Wikipedia, “Histories (Herodotus)”",
+		"url": "https://en.wikipedia.org/wiki/Histories_(Herodotus)"
+	},
+	"wp-avesta": {
+		"label": "Wikipedia, “Avesta”",
+		"url": "https://en.wikipedia.org/wiki/Avesta"
+	},
+	"wp-enmerkar": {
+		"label": "Wikipedia, “Enmerkar and the Lord of Aratta”",
+		"url": "https://en.wikipedia.org/wiki/Enmerkar_and_the_Lord_of_Aratta"
+	},
+	"wp-psalm151": {
+		"label": "Wikipedia, “Psalm 151”",
+		"url": "https://en.wikipedia.org/wiki/Psalm_151"
+	},
+	"wp-1macc": {
+		"label": "Wikipedia, “1 Maccabees”",
+		"url": "https://en.wikipedia.org/wiki/1_Maccabees"
+	},
+	"wp-2macc": {
+		"label": "Wikipedia, “2 Maccabees”",
+		"url": "https://en.wikipedia.org/wiki/2_Maccabees"
+	},
+	"wp-3macc": {
+		"label": "Wikipedia, “3 Maccabees”",
+		"url": "https://en.wikipedia.org/wiki/3_Maccabees"
+	},
+	"wp-manasseh": {
+		"label": "Wikipedia, “Prayer of Manasseh”",
+		"url": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh"
+	},
+	"wp-baruch": {
+		"label": "Wikipedia, “Book of Baruch”",
+		"url": "https://en.wikipedia.org/wiki/Book_of_Baruch"
+	},
+	"wp-biblical-mss": {
+		"label": "Wikipedia, “Biblical manuscript”",
+		"url": "https://en.wikipedia.org/wiki/Biblical_manuscript"
+	},
+	"de-cave4": {
+		"label": "Wikipedia (German), “Liste der Handschriften aus Höhle 4Q”",
+		"url": "https://de.wikipedia.org/wiki/Liste_der_Handschriften_aus_H%C3%B6hle_4Q"
+	},
+	"chs-papyri": {
+		"label": "“An Introduction to Homer and the Papyri”, Center for Hellenic Studies, Harvard",
+		"url": "https://chs.harvard.edu/homer-the-papyri-introduction/"
+	},
+	"schoyen-hesiod": {
+		"label": "Schøyen Collection, MS 5068: Hesiod",
+		"url": "https://www.schoyencollection.com/papyri-ostraca-collection/greek/hesiod-erga-kai-hemerai-ms-5068"
+	},
+	"harland-isis": {
+		"label": "P. Harland, “Aretalogy of Isis”, Associations in the Greco-Roman World",
+		"url": "https://philipharland.com/greco-roman-associations/aretalogy-of-isis-mentioning-initiates-ii-i-bce/"
+	},
+	"cq-herodotus": {
+		"label": "“Herodotus’ Proem and Aristotle, Rhetorica 1409a”, Classical Quarterly",
+		"url": "https://www.cambridge.org/core/journals/classical-quarterly/article/herodotus-proem-and-aristotle-rhetorica-1409a/C82B20EF90846A33133496C10E7B8F7D"
+	},
+	"diogenes-magi": {
+		"label": "Diogenes Laertius 1.6–10, Perseus",
+		"url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0004.tlg001.perseus-eng2:1.prol.6-1.prol.10/text"
+	},
+	"iranica-aesma": {
+		"label": "Encyclopaedia Iranica, “Aēšma”",
+		"url": "https://iranicaonline.org/articles/aesma-wrath"
+	},
+	"wp-pharmakos": {
+		"label": "Wikipedia, “Pharmakos”",
+		"url": "https://en.wikipedia.org/wiki/Pharmakos"
+	},
+	"wp-theocritus": {
+		"label": "Wikipedia, “Theocritus”",
+		"url": "https://en.wikipedia.org/wiki/Theocritus"
+	},
+	"wp-nabonidus-prayer": {
+		"label": "Wikipedia, “Prayer of Nabonidus”",
+		"url": "https://en.wikipedia.org/wiki/Prayer_of_Nabonidus"
+	},
+	"antigone-aristotle": {
+		"label": "L. Canfora, “The Fate of Aristotle’s Library”, Antigone Journal",
+		"url": "https://antigonejournal.com/2022/06/aristotle-library-alexandria/"
+	},
+	"laches-papyrus": {
+		"label": "P. Petrie 2 50 (Plato, Laches), papyri.info",
+		"url": "https://papyri-prod.lib.duke.edu/dclp/62650"
+	},
+	"wp-alexandria": {
+		"label": "Wikipedia, “Library of Alexandria”",
+		"url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+	},
+	"antigone-just": {
+		"label": "Plato the Prophet? The Crucified Just Man, Antigone Journal",
+		"url": "https://antigonejournal.com/2024/03/plato-prophet-crucifixion/"
+	},
+	"banner-gmirkin": {
+		"label": "A. Banner, review of R. Gmirkin, Plato’s Timaeus and the Biblical Creation Accounts, Bryn Mawr Classical Review 2023.06.27",
+		"url": "https://bmcr.brynmawr.edu/?p=75357"
+	},
+	"bibleinterp-gmirkin": {
+		"label": "Review of R. Gmirkin, Plato and the Creation of the Hebrew Bible, The Bible and Interpretation",
+		"url": "https://bibleinterp.arizona.edu/comment/539"
+	},
+	"bibleinterp-greek": {
+		"label": "Greek Literature and the Primary History, The Bible and Interpretation",
+		"url": "https://bibleinterp.arizona.edu/comment/758"
+	},
+	"bltn-bee": {
+		"label": "Whence the Honey Bee? Aristotle and the LXX, BLT",
+		"url": "https://bltnotjustasandwich.com/2012/02/25/whence-the-honey-bee-aristotle-and-the-lxx/"
+	},
+	"collector-plague": {
+		"label": "Hittite Royal Prayers, TheCollector",
+		"url": "https://www.thecollector.com/the-plague-prayers-hittites/"
+	},
+	"ed-aeschylus": {
+		"label": "Aeschylus, The House of Atreus, translated by E. D. A. Morshead (1881), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-House-of-Atreus-Being-the-Agamemnon-the-Libation-bearers-and-the-Furies_8604"
+	},
+	"ed-apology": {
+		"label": "Plato, Apology, Crito and Phaedo, translated by H. Cary (1848), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Apology-Crito-and-Phaedo-of-Socrates_13726"
+	},
+	"ed-budge": {
+		"label": "E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932"
+	},
+	"ed-cyropaedia": {
+		"label": "Xenophon, Cyropaedia, translated by H. G. Dakyns (1914), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Cyropaedia--The-Education-of-Cyrus_2085"
+	},
+	"ed-enuma": {
+		"label": "The Babylonian Legends of the Creation, translated by E. A. W. Budge (1921), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Babylonian-Legends-of-the-Creation_9914"
+	},
+	"ed-ethics": {
+		"label": "Aristotle, Ethics, translated by D. P. Chase (1847), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Ethics-of-Aristotle_8438"
+	},
+	"ed-hammurabi": {
+		"label": "The Oldest Code of Laws in the World, translated by C. H. W. Johns (1903), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Oldest-Code-of-Laws-in-the-WorldB.C.-2285-2242_17150"
+	},
+	"ed-herodotus": {
+		"label": "Herodotus, Histories 1–4, translated by G. C. Macaulay (1890), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-History-of-Herodotus---Volume-1_2707"
+	},
+	"ed-hesiod": {
+		"label": "Hesiod, translated by H. G. Evelyn-White (1914), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Hesiod-the-Homeric-Hymns-and-Homerica_348"
+	},
+	"ed-iliad": {
+		"label": "Homer, Iliad, translated by S. Butler (1898), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Iliad_2199"
+	},
+	"ed-iphigenia": {
+		"label": "Euripides, Iphigenia in Tauris, translated by G. Murray (1910), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Iphigenia-in-Tauris-of-Euripides_5063"
+	},
+	"ed-jastrow": {
+		"label": "M. Jastrow, The Religion of Babylonia and Assyria (1898), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Religion-of-Babylonia-and-Assyria_20758"
+	},
+	"ed-laws": {
+		"label": "Plato, Laws, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Laws_1750"
+	},
+	"ed-legends": {
+		"label": "E. A. W. Budge, Legends of the Gods (1912), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Legends-of-the-Gods-The-Egyptian-Texts-edited-with-Translations_9411"
+	},
+	"ed-mackenzie": {
+		"label": "D. A. Mackenzie, Myths of Babylonia and Assyria (1915), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Myths-of-Babylonia-and-Assyria_16653"
+	},
+	"ed-memorabilia": {
+		"label": "Xenophon, Memorabilia, translated by H. G. Dakyns (1897), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Memorabilia_1177"
+	},
+	"ed-odyssey": {
+		"label": "Homer, Odyssey, translated by W. Cowper (1791), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Odyssey-of-Homer_24269"
+	},
+	"ed-odyssey-pope": {
+		"label": "Homer, Odyssey, translated by A. Pope (1725), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Odyssey_3160"
+	},
+	"ed-petrie-1": {
+		"label": "Egyptian Tales, first series, edited by W. M. F. Petrie (1895), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Egyptian-Tales-Translated-from-the-Papyri--13-First-series-IVth-to-XIIth-dynasty_7386"
+	},
+	"ed-petrie-2": {
+		"label": "Egyptian Tales, second series, edited by W. M. F. Petrie (1895), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Egyptian-Tales-Translated-from-the-Papyri--13-Second-series-XVIIIth-to-XIXth-dynasty_7413"
+	},
+	"ed-phaedo": {
+		"label": "Plato, Phaedo, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Phaedo_1658"
+	},
+	"ed-protagoras": {
+		"label": "Plato, Protagoras, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Protagoras_1591"
+	},
+	"ed-ptahhotep": {
+		"label": "The Instruction of Ptah-hotep, translated by B. G. Gunn (1906), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Instruction-of-Ptah-Hotep-and-the-Instruction-of-Ke-GemniThe-Oldest-Books-in-the-World_30508"
+	},
+	"ed-republic": {
+		"label": "Plato, Republic, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Republic-of-Plato_55201"
+	},
+	"ed-sophocles": {
+		"label": "Sophocles, translated by F. Storr (1912), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Plays-of-Sophocles--Oedipus-the-King--Oedipus-at-Colonus--Antigone_31"
+	},
+	"ed-statesman": {
+		"label": "Plato, Statesman, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Statesman_1738"
+	},
+	"ed-symposium": {
+		"label": "Plato, Symposium, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Symposium_1600"
+	},
+	"ed-theocritus": {
+		"label": "Theocritus, translated by A. Lang (1880), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Theocritus-Bion-and-Moschus-Rendered-into-English-Prose_4775"
+	},
+	"ed-timaeus": {
+		"label": "Plato, Timaeus, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Timaeus_1572"
+	},
+	"etcsl-111": {
+		"label": "Enki and Ninhursaja, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+	},
+	"etcsl-112": {
+		"label": "Enki and Ninmah, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section1/tr112.htm"
+	},
+	"etcsl-1823": {
+		"label": "Enmerkar and the lord of Aratta, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm"
+	},
+	"etcsl-211": {
+		"label": "The Sumerian king list, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm"
+	},
+	"etcsl-217": {
+		"label": "The building of Ningirsu’s temple (Gudea, cylinders A and B), Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section2/tr217.htm"
+	},
+	"etcsl-222": {
+		"label": "The lament for Urim, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section2/tr222.htm"
+	},
+	"etcsl-40833": {
+		"label": "Dumuzid and Enkimdu, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section4/tr40833.htm"
+	},
+	"hanover-baal": {
+		"label": "The Baal Epic, Hanover College history texts",
+		"url": "https://history.hanover.edu/courses/excerpts/260baal.html"
+	},
+	"intertextual-hittite": {
+		"label": "Instructions for Temple Officials and Leviticus 10, intertextual.bible",
+		"url": "https://intertextual.bible/p/5383"
+	},
+	"intertextual-love": {
+		"label": "Esarhaddon’s treaty and Deuteronomy 6:5, intertextual.bible",
+		"url": "https://intertextual.bible/p/4631"
+	},
+	"klingbeil": {
+		"label": "G. Klingbeil on the anointing of Aaron, Leviticus 8 and Emar 369, Andrews University Seminary Studies",
+		"url": "https://biblicalelearning.org/wp-content/uploads/2022/01/Klingeil-AaronAnointing-Lev8-AUSS.htm"
+	},
+	"leuchter": {
+		"label": "M. Leuchter, “Jeremiah’s 70-Year Prophecy and the Atbash Codes”, Biblica 85 (2004)",
+		"url": "https://www.bsw.org/biblica/vol-85-2004/jeremiah-s-70-year-prophecy-and-the-ymq-bl-k-atbash-codes/188/article-p509.html"
+	},
+	"livius-atrahasis": {
+		"label": "The Epic of Atraḫasis, Livius",
+		"url": "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/"
+	},
+	"livius-cyrus": {
+		"label": "Cyrus Cylinder, translation, Livius",
+		"url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"
+	},
+	"mdpi-mari": {
+		"label": "Article on prophets and dreamers at Mari, Religions 16 (2025) 1400",
+		"url": "https://www.mdpi.com/2077-1444/16/11/1400"
+	},
+	"mit-ethics8": {
+		"label": "Aristotle, Nicomachean Ethics 8, translated by W. D. Ross, Internet Classics Archive",
+		"url": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html"
+	},
+	"posen-ahiqar": {
+		"label": "Aramaic Proverbs: The Words of Ahiqar, Posen Library",
+		"url": "https://www.posenlibrary.com/node/591"
+	},
+	"rinap-esarhaddon": {
+		"label": "Esarhaddon, Babylon inscription, RINAP 4, Oracc",
+		"url": "https://oracc.museum.upenn.edu/rinap/rinap4/Q003334"
+	},
+	"sofiatopia-merikare": {
+		"label": "The Royal Instruction of Khety to Merikare, sofiatopia.org",
+		"url": "https://sofiatopia.org/maat/merikare.htm"
+	},
+	"thetorah-blood": {
+		"label": "Blood on the Doorposts, TheTorah.com",
+		"url": "https://www.thetorah.com/article/blood-on-the-doorposts-a-rite-of-passage-marking-israels-freedom"
+	},
+	"ucl-neferti": {
+		"label": "The words of Neferty, Digital Egypt, University College London",
+		"url": "https://www.ucl.ac.uk/museums-static/digitalegypt//literature/nefertytransl.html"
+	},
+	"vridar-homicide": {
+		"label": "Plato and the Hebrew Bible: Homicide Laws, Vridar",
+		"url": "https://vridar.org/2017/06/05/plato-and-the-hebrew-bible-homicide-laws/"
+	},
+	"vridar-visits": {
+		"label": "Two Mini Apocalypses, Greek and Biblical, Vridar",
+		"url": "https://vridar.org/2018/11/28/two-mini-apocalypses-greek-and-biblical-a-common-mythic-grammar/"
+	},
+	"whe-ludlul": {
+		"label": "Ludlul bel nemeqi, World History Encyclopedia",
+		"url": "https://www.worldhistory.org/article/226/ludlul-bel-nemeqi/"
+	},
+	"wp-alcestis": {
+		"label": "Wikipedia, “Alcestis”",
+		"url": "https://en.wikipedia.org/wiki/Alcestis"
+	},
+	"wp-amarna": {
+		"label": "Wikipedia, “Amarna letters”",
+		"url": "https://en.wikipedia.org/wiki/Amarna_letters"
+	},
+	"wp-antigone": {
+		"label": "Wikipedia, “Antigone (Sophocles play)”",
+		"url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)"
+	},
+	"wp-arslan-tash": {
+		"label": "Wikipedia, “Arslan Tash amulets”",
+		"url": "https://en.wikipedia.org/wiki/Arslan_Tash_amulets"
+	},
+	"wp-assyrian-king-list": {
+		"label": "Wikipedia, “Assyrian King List”",
+		"url": "https://en.wikipedia.org/wiki/Assyrian_King_List"
+	},
+	"wp-circumcision": {
+		"label": "Wikipedia, “History of circumcision”",
+		"url": "https://en.wikipedia.org/wiki/History_of_circumcision"
+	},
+	"wp-cuthean": {
+		"label": "Wikipedia, “Cuthean Legend of Naram-Sin”",
+		"url": "https://en.wikipedia.org/wiki/Cuthean_Legend_of_Naram-Sin"
+	},
+	"wp-draco": {
+		"label": "Wikipedia, “Draconian constitution”",
+		"url": "https://en.wikipedia.org/wiki/Draconian_constitution"
+	},
+	"wp-execration": {
+		"label": "Wikipedia, “Execration texts”",
+		"url": "https://en.wikipedia.org/wiki/Execration_texts"
+	},
+	"wp-gortyn": {
+		"label": "Wikipedia, “Gortyn code”",
+		"url": "https://en.wikipedia.org/wiki/Gortyn_code"
+	},
+	"wp-idrimi": {
+		"label": "Wikipedia, “Statue of Idrimi”",
+		"url": "https://en.wikipedia.org/wiki/Statue_of_Idrimi"
+	},
+	"wp-iphigenia": {
+		"label": "Wikipedia, “Iphigenia”",
+		"url": "https://en.wikipedia.org/wiki/Iphigenia"
+	},
+	"wp-kadesh": {
+		"label": "Wikipedia, “Battle of Kadesh”",
+		"url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+	},
+	"wp-myth-er": {
+		"label": "Wikipedia, “Myth of Er”",
+		"url": "https://en.wikipedia.org/wiki/Myth_of_Er"
+	},
+	"wp-nebuchadnezzar-chronicle": {
+		"label": "Wikipedia, “Nebuchadnezzar Chronicle”",
+		"url": "https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle"
+	},
+	"wp-oresteia": {
+		"label": "Wikipedia, “Oresteia”",
+		"url": "https://en.wikipedia.org/wiki/Oresteia"
+	},
+	"wp-sefire": {
+		"label": "Wikipedia, “Sefire steles”",
+		"url": "https://en.wikipedia.org/wiki/Sefire_steles"
+	},
+	"wp-substitute-king": {
+		"label": "Wikipedia, “Substitute king ritual”",
+		"url": "https://en.wikipedia.org/wiki/Substitute_king_ritual"
+	},
+	"wp-theogony": {
+		"label": "Wikipedia, “Theogony”",
+		"url": "https://en.wikipedia.org/wiki/Theogony"
+	},
+	"wp-udjahorresnet": {
+		"label": "Wikipedia, “Udjahorresnet”",
+		"url": "https://en.wikipedia.org/wiki/Udjahorresnet"
+	},
+	"wp-xenia": {
+		"label": "Wikipedia, “Xenia (Greek)”",
+		"url": "https://en.wikipedia.org/wiki/Xenia_(Greek)"
+	},
+	"wp-xenophanes": {
+		"label": "Wikipedia, “Xenophanes”",
+		"url": "https://en.wikipedia.org/wiki/Xenophanes"
+	},
+	"wp-xenophon": {
+		"label": "Wikipedia, “Xenophon”",
+		"url": "https://en.wikipedia.org/wiki/Xenophon"
+	},
+	"wp-zakkur": {
+		"label": "Wikipedia, “Stele of Zakkur”",
+		"url": "https://en.wikipedia.org/wiki/Stele_of_Zakkur"
+	},
+	"wp-gilgamesh-netherworld": {
+		"label": "Wikipedia, “Gilgamesh, Enkidu, and the Netherworld”",
+		"url": "https://en.wikipedia.org/wiki/Gilgamesh,_Enkidu,_and_the_Netherworld"
+	},
+	"bar-ark": {
+		"label": "The animals went in two by two, according to Babylonian ark tablet, Biblical Archaeology Society",
+		"url": "https://www.biblicalarchaeology.org/daily/news/the-animals-went-in-two-by-two-according-to-babylonian-ark-tablet/"
+	},
+	"ed-deluge": {
+		"label": "E. A. W. Budge, The Babylonian Story of the Deluge and the Epic of Gilgamish (1920), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Babylonian-Story-of-the-Deluge-as-Told-by-Assyrian-Tablets-from-Nineveh-The-Discovery-of-t__7096"
+	},
+	"gvsu-atrahasis": {
+		"label": "The Story of Atrahasis, with lines from S. Dalley, Myths from Mesopotamia, Grand Valley State University",
+		"url": "https://faculty.gvsu.edu/websterm/Atrahasi.htm"
+	},
+	"ed-euripides-1": {
+		"label": "The Tragedies of Euripides, volume I, translated by T. A. Buckley, Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Tragedies-of-Euripides-Volume-I._15081"
+	},
+	"ucl-aten": {
+		"label": "The great hymn to the Aten, Digital Egypt, University College London",
+		"url": "https://www.ucl.ac.uk/museums-static/digitalegypt//amarna/belief.html"
+	},
+	"ed-herodotus-2": {
+		"label": "Herodotus, Histories 5–9, translated by G. C. Macaulay (1890), Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-History-of-Herodotus---Volume-2_2456"
+	},
+	"ed-animals": {
+		"label": "Aristotle, History of Animals, translated by R. Cresswell (1862), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Aristotle-s-History-of-Animals-In-Ten-Books_59058"
+	},
+	"etcsl-1814": {
+		"label": "Gilgamesh, Enkidu and the nether world, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm"
+	},
+	"ed-birds": {
+		"label": "Aristophanes, The Birds, Project Gutenberg (translator not named)",
+		"url": "https://github.com/GITenberg/The-Birds_3013"
+	},
+	"ed-gilgamesh-ob": {
+		"label": "M. Jastrow and A. T. Clay, An Old Babylonian Version of the Gilgamesh Epic (1920), Project Gutenberg",
+		"url": "https://github.com/GITenberg/An-Old-Babylonian-Version-of-the-Gilgamesh-Epic_11000"
+	},
+	"attalus-shabaka": {
+		"label": "The Shabaka Stone, translated by M. Lichtheim, attalus.org",
+		"url": "https://www.attalus.org/egypt/shabaka_stone.html"
+	},
+	"wp-homeric-hymns": {
+		"label": "Wikipedia, “Homeric Hymns”",
+		"url": "https://en.wikipedia.org/wiki/Homeric_Hymns"
+	},
+	"ed-bacchae": {
+		"label": "Euripides, The Bacchae, translated by G. Murray, Project Gutenberg",
+		"url": "https://github.com/GITenberg/The-Bacchae-of-Euripides_35173"
+	},
+	"ed-critias": {
+		"label": "Plato, Critias, translated by B. Jowett, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Critias_1571"
+	},
+	"ed-prometheus": {
+		"label": "Aeschylus, Prometheus Bound, translated by T. A. Buckley, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Aeschylus-Prometheus-Bound-and-the-Seven-Against-Thebes_27458"
+	},
+	"ed-king": {
+		"label": "L. W. King, Legends of Babylon and Egypt in Relation to Hebrew Tradition (1918), Project Gutenberg",
+		"url": "https://github.com/GITenberg/Legends-of-Babylon-and-Egypt-in-Relation-to-Hebrew-Tradition_2030"
+	},
+	"wp-prometheus": {
+		"label": "Wikipedia, “Prometheus Bound”",
+		"url": "https://en.wikipedia.org/wiki/Prometheus_Bound"
+	},
+	"intertextual-temple": {
+		"label": "Instructions for Temple Officials, translated by E. H. Sturtevant (1934), intertextual.bible",
+		"url": "https://intertextual.bible/read/instructions-for-temple-officials"
+	},
+	"fordham-hittite": {
+		"label": "Hittite laws, a modernised selection for teaching, Ancient History Sourcebook, Fordham University",
+		"url": "https://sourcebooks.web.fordham.edu/ancient/1650nesilim.asp"
+	},
+	"whe-ipuwer": {
+		"label": "The Admonitions of Ipuwer, translated by A. Dollinger after R. O. Faulkner, World History Encyclopedia",
+		"url": "https://www.worldhistory.org/article/981/the-admonitions-of-ipuwer/"
+	},
+	"bibleinterp-curses": {
+		"label": "Curses in the Book of Deuteronomy and in Old Aramaic Inscriptions, The Bible and Interpretation",
+		"url": "https://bibleinterp.arizona.edu/node/3822"
+	},
+	"fordham-sennacherib": {
+		"label": "Sennacherib’s account of his campaign against Judah, from O. J. Thatcher (1907), modernised, Ancient History Sourcebook, Fordham University",
+		"url": "https://sourcebooks.web.fordham.edu/ancient/701sennach.asp"
+	},
+	"bas-curses": {
+		"label": "Damned If You Don’t, Biblical Archaeology Society Library",
+		"url": "https://library.biblicalarchaeology.org/sidebar/damned-if-you-dont/"
+	},
+	"oracc-corpus": {
+		"label": "Royal inscriptions, treaties and letters of Assyria from ORACC, gathered in the Akkadian English Corpus",
+		"url": "https://huggingface.co/datasets/veezbo/akkadian_english_corpus"
+	},
+	"ib-aqhat": {
+		"label": "Tale of Aqhat and 2 Samuel 1:21, intertextual.bible",
+		"url": "https://intertextual.bible/p/5021"
+	},
+	"wp-steward": {
+		"label": "Wikipedia, “Royal Steward inscription”",
+		"url": "https://en.wikipedia.org/wiki/Royal_Steward_inscription"
+	},
+	"sofiatopia-amenemope": {
+		"label": "The Instruction of Amen-em-apt, translated by W. van den Dungen, sofiatopia.org",
+		"url": "https://maat.sofiatopia.org/amen_em_apt.htm"
+	},
+	"livius-siloam": {
+		"label": "The Siloam inscription, translated by W. F. Albright, Livius.org",
+		"url": "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/"
+	},
+	"wp-danel": {
+		"label": "Wikipedia, “Danel”",
+		"url": "https://en.wikipedia.org/wiki/Danel"
+	},
+	"ehammurabi": {
+		"label": "Epilogue of the laws of Hammurabi, translated by M. E. J. Richardson (2004), eHammurabi",
+		"url": "https://ehammurabi.org/epilogue"
+	},
+	"fordham-assura": {
+		"label": "Code of the Assura, modernised, Ancient History Sourcebook, Fordham University",
+		"url": "https://sourcebooks.web.fordham.edu/ancient/1075assyriancode.asp"
+	},
+	"bh-steward": {
+		"label": "The Royal Steward inscription, BiblicalHebrew.com",
+		"url": "https://biblicalhebrew.com/the-royal-steward-inscription-and-the-biblical-reference-%D7%90%D7%A9%D7%A8-%D7%A2%D7%9C-%D7%94%D7%91%D7%99%D7%AA-one-who-is-over-the-house-clone"
+	},
+	"ed-pfeiffer": {
+		"label": "C. F. Pfeiffer, Tell el Amarna and the Bible (1963), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/58065"
+	},
+	"wp-tel-dan": {
+		"label": "Wikipedia, “Tel Dan stele”",
+		"url": "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+	},
+	"oracc-saa19-98": {
+		"label": "Peace negotiations with the Babylonians, SAA 19 98, State Archives of Assyria online",
+		"url": "https://oracc.museum.upenn.edu//saao/P224440/html"
+	},
+	"livius-abc1": {
+		"label": "Babylonian Chronicle ABC 1, after A. K. Grayson and J.-J. Glassner, Livius.org",
+		"url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin/abc-1.iii"
+	},
+	"bethel-tiglath": {
+		"label": "Inscriptions of Tiglath-pileser III, after ANET 283–284, P. G. Ferris, Bethel University",
+		"url": "https://people.bethel.edu/~pferris/historical/hidden/HistSynopsisLinks/tiglathinscription1.htm"
+	},
+	"tianmu-saa9": {
+		"label": "Assyrian Prophecies, after S. Parpola, SAA 9 (1997), State Archives of Assyria online, reproduced by the Good Work Library",
+		"url": "https://tianmu.org/good-work-library/assyrian/state-archives-of-assyria/the-assyrian-prophecies-state-archives-of-assyria-9"
+	},
+	"ed-aeschylus-4": {
+		"label": "Aeschylus, Suppliant Maidens and Other Plays, translated by E. D. A. Morshead, Project Gutenberg",
+		"url": "https://github.com/GITenberg/Suppliant-Maidens-and-Other-Plays_8714"
+	},
+	"oracc-q003230": {
+		"label": "Esarhaddon, Nineveh A, E. Leichty, RINAP 4, ORACC",
+		"url": "https://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+	},
+	"ib-kirta": {
+		"label": "Legend of Kirta and Psalm 82:3, intertextual.bible",
+		"url": "https://intertextual.bible/p/4973"
+	},
+	"ib-papyrus-harris-500": {
+		"label": "Papyrus Harris 500, after A. M. Blackman, C. W. Goodwin and W. M. Müller, intertextual.bible",
+		"url": "https://intertextual.bible/read/papyrus-harris-500"
+	},
+	"wp-tagi": {
+		"label": "Wikipedia, “Tagi of Ginti”",
+		"url": "https://en.wikipedia.org/wiki/Tagi_of_Ginti"
+	},
+	"ib-ktu": {
+		"label": "The tablets of Ugarit (KTU), intertextual.bible",
+		"url": "https://intertextual.bible/read/ktu"
+	},
+	"ib-the-poem-of-the-righteous-sufferer": {
+		"label": "The Poem of the Righteous Sufferer, translated by B. R. Foster (2022), intertextual.bible",
+		"url": "https://intertextual.bible/read/the-poem-of-the-righteous-sufferer"
+	},
+	"ib-the-poem-of-erra-and-ishum": {
+		"label": "The Poem of Erra and Ishum, after E. Jiménez (2023), intertextual.bible",
+		"url": "https://intertextual.bible/read/the-poem-of-erra-and-ishum"
+	},
+	"ib-man-and-his-god": {
+		"label": "A Man and His God, after J. Black and others, ETCSL (1999), intertextual.bible",
+		"url": "https://intertextual.bible/read/man-and-his-god"
+	},
+	"ib-dialogue-between-a-man-and-his-god": {
+		"label": "Dialogue between a Man and his God, after W. G. Lambert (1987), intertextual.bible",
+		"url": "https://intertextual.bible/read/dialogue-between-a-man-and-his-god"
+	},
+	"ib-lamentation-over-the-destruction-of-sumer-and-ur": {
+		"label": "Lamentation over the Destruction of Sumer and Ur, after J. Black and others, ETCSL, intertextual.bible",
+		"url": "https://intertextual.bible/read/lamentation-over-the-destruction-of-sumer-and-ur"
+	},
+	"ed-budge-dead": {
+		"label": "E. A. W. Budge, The Book of the Dead, Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/7145"
+	},
+	"ib-prayer-to-any-god": {
+		"label": "Prayer to Any God, after S. Langdon (1927), intertextual.bible",
+		"url": "https://intertextual.bible/read/prayer-to-any-god"
+	},
+	"ib-the-instruction-of-ankhsheshonq": {
+		"label": "The Instruction of Ankhsheshonq, after S. R. K. Glanville (1955), intertextual.bible",
+		"url": "https://intertextual.bible/read/the-instruction-of-ankhsheshonq"
+	},
+	"ib-lamentations-over-the-destruction-of-ur": {
+		"label": "Lamentation over the Destruction of Ur, intertextual.bible",
+		"url": "https://intertextual.bible/read/lamentations-over-the-destruction-of-ur"
+	},
+	"bibleca-elephantine": {
+		"label": "The Elephantine petition of 407 BC in several translations, bible.ca",
+		"url": "https://www.bible.ca/manuscripts/bible-manuscripts-archeology-Elephantine-papyrus-Egypt-Aswan-Syene-Darius-persian-Jewish-colony-temple-burned-Bagohi-Sanballat-passover-wine-fortress-Ezek29-10-495-399BC.htm"
+	},
+	"attalus-udja": {
+		"label": "Inscription of Udjahorresne, translated by P. Le Page Renouf (1878), attalus.org",
+		"url": "https://www.attalus.org/egypt/udjahorresne.html"
+	},
+	"cojs-passover": {
+		"label": "The Passover papyrus from Elephantine, 419 BCE, Center for Online Judaic Studies",
+		"url": "https://cojs.org/the_passover_papyrus_from_elephantine-_419_bce/"
+	},
+	"wp-amherst": {
+		"label": "Wikipedia, “Papyrus Amherst 63”",
+		"url": "https://en.wikipedia.org/wiki/Papyrus_Amherst_63"
+	},
+	"wp-counsels": {
+		"label": "Wikipedia, “Counsels of Wisdom”",
+		"url": "https://en.wikipedia.org/wiki/Counsels_of_Wisdom"
+	},
+	"topos-theognis": {
+		"label": "Theognis, Elegies, translated by J. M. Edmonds (1931), ToposText",
+		"url": "https://topostext.org/work/488"
+	},
+	"etcsl-561": {
+		"label": "The Instructions of Shuruppag, Electronic Text Corpus of Sumerian Literature, Oxford",
+		"url": "https://etcsl.orinst.ox.ac.uk/section5/tr561.htm"
+	},
+	"ib-sumerian-proverbs": {
+		"label": "Sumerian Proverb Collections, intertextual.bible",
+		"url": "https://intertextual.bible/read/sumerian-proverb-collections"
+	},
+	"fordham-precepts": {
+		"label": "Akkadian Precepts, after G. A. Barton, Archaeology and the Bible (1920), Internet Ancient History Sourcebook",
+		"url": "https://sourcebooks.web.fordham.edu/ancient/2000akkadprecepts.asp"
+	},
+	"ib-aten": {
+		"label": "Great Hymn to the Aten, after N. de Garis Davies (1908) and J. H. Breasted (1912), intertextual.bible",
+		"url": "https://intertextual.bible/read/great-hymn-to-the-aten"
+	},
+	"ib-shamash": {
+		"label": "A Prayer to Shamash at Sunset, after L. W. King (1900), intertextual.bible",
+		"url": "https://intertextual.bible/read/a-prayer-to-shamash-at-sunset"
+	},
+	"ib-amenemope": {
+		"label": "Instruction of Amenemope, intertextual.bible",
+		"url": "https://intertextual.bible/read/instruction-of-amenemope"
 	}
 }

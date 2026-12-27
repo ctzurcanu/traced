@@ -1,0 +1,20 @@
+title: Kadesh inscriptions of Ramesses II
+tradition: Egyptian
+language: Egyptian
+start: -1274
+end: -1213
+when: after 1274 BC
+evidence:
+  kind: copy
+  source: wp-kadesh
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.65
+  note: Karnak, Luxor and the Ramesseum; also Abydos and Abu Simbel
+about: The poem and the bulletin of the battle against the Hittites.
+edition:
+  label: Wikipedia, “Battle of Kadesh”
+  url: https://en.wikipedia.org/wiki/Battle_of_Kadesh
+  reproduced: false

@@ -3,7 +3,10 @@ tradition: Egyptian
 language: Middle Egyptian
 start: -2025
 end: -1700
-when: c. 2025–1700 BC; copies from the late 18th Dynasty (14th century BC)
+when: c. 2025–1700 BC
+evidence:
+  kind: copy
+  source: wp-merikare
 disputed: true
 place:
   name: Herakleopolis
@@ -15,3 +18,6 @@ edition:
   label: M. Lichtheim, Ancient Egyptian Literature I (1973)
   url: https://en.wikipedia.org/wiki/Teaching_for_King_Merykara
   reproduced: false
+oldest:
+  when: three papyri of the late 18th Dynasty
+  place: Herakleopolis

@@ -4,6 +4,9 @@ language: Akkadian
 start: -700
 end: -690
 when: c. 700–690 BC
+evidence:
+  kind: copy
+  source: wp-siege
 disputed: false
 place:
   name: Nineveh

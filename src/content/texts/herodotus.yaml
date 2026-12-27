@@ -4,6 +4,10 @@ language: Greek
 start: -440
 end: -425
 when: c. 430 BC
+evidence:
+  kind: mention
+  source: cq-herodotus
+  note: Aristotle quotes its opening words in his Rhetoric (3.9). The oldest surviving copies are papyri of the late 1st or 2nd century AD.
 disputed: false
 place:
   name: Halicarnassus
@@ -12,6 +16,8 @@ place:
   note: the author’s birthplace
 about: Inquiries into the wars of Greeks and Persians and the peoples around them.
 edition:
-  label: Wikipedia, “Assyrian siege of Jerusalem”
-  url: https://en.wikipedia.org/wiki/Assyrian_siege_of_Jerusalem
-  reproduced: false
+  label: Herodotus, Histories 1–4, translated by G. C. Macaulay (1890), Project Gutenberg
+  url: https://github.com/GITenberg/The-History-of-Herodotus---Volume-1_2707
+  reproduced: true
+oldest:
+  when: oldest papyri 1st–2nd century AD

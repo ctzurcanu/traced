@@ -4,6 +4,9 @@ language: Eblaite
 start: -2400
 end: -2300
 when: c. 2400 BC
+evidence:
+  kind: copy
+  source: wp-scapegoat
 disputed: false
 place:
   name: Ebla

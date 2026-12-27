@@ -7,6 +7,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import ReferenceSources from '../../components/ReferenceSources.astro';
 import ReferenceTotals from '../../components/ReferenceTotals.astro';
 import { partTotal, partTotals } from '../../lib/reference-totals';
+import { olderPassageCount } from '../../lib/types';
 import { FOLDER, PART_NAME } from '../../lib/scripture';
 
 export function getStaticPaths() {
@@ -15,7 +16,10 @@ export function getStaticPaths() {
 const { part } = Astro.props;
 ---
 
-<StarlightPage frontmatter={{ title: `References: ${partTotal(part)}`, description: 'Where the Bible text, original languages, alignments and dates come from.', tableOfContents: false, prev: false, next: false, head: [{ tag: 'title', content: `${PART_NAME[part]} - References | traced` }] }}>
+<StarlightPage frontmatter={{ title: 'References and sources', description: 'Where the Bible text, original languages, alignments and dates come from.', tableOfContents: false, prev: false, next: false, head: [{ tag: 'title', content: `${PART_NAME[part]} - References | traced` }] }}>
+	<p>
+		The Cross-References column of a book shows only what predates the passage: texts known to be older, and passages of the Bible that are proven to be older than the one they are compared with. {partTotal(part).toLocaleString('en')} references between passages of the Hebrew Bible have been collected; only those at {olderPassageCount} verses lead to a passage that is proven older, always the Priestly Blessing (Numbers 6:24–26). The others are kept in the data (<code>public/xref/</code>) and not shown, because both passages have the same proof, the Septuagint and the Dead Sea Scrolls. They are counted below.
+	</p>
 	<ReferenceTotals books={partTotals(part)} unit="Book" />
 	<ReferenceSources books={partTotals(part)} />
 	<h2>Sources of the texts, maps and dates</h2>

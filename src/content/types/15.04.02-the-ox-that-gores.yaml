@@ -1,4 +1,4 @@
-number: '15.4.2'
+number: 15.4.2
 title: The ox that gores
 status: draft
 ref: Exodus 21:28-36
@@ -29,8 +29,21 @@ variants:
   - id: wp-hammurabi
     backs: tie
     says: The page discusses possible influence on the Covenant Code of Exodus.
+  excerpt: If the ox has pushed a man, by pushing has made known his vice, and he has not blunted his horn, has not shut up his ox, and that ox has gored a man of gentle birth and caused him to die, he shall pay half a mina of silver.
+  excerptFrom: ed-hammurabi
+- text: plato
+  where: Laws 873e
+  says: A beast that kills a person is tried, killed and thrown over the border.
+  tie: similar
+  sure: high
+  excerpt: … beast of burden or other animal cause the death of any one, except in the case of anything of that kind happening to a competitor in the public contests, the kinsmen of the deceased shall prosecute the slayer for murder, and the wardens of the country, such, and so many as the kinsmen appoint, shall try the cause, and let the beast when condemned be slain by them, and let them cast it beyond the borders.
+  excerptFrom: ed-laws
+  sources:
+  - id: vridar-homicide
+    backs: tie
+    says: The page sets this law beside Exodus 21:28–32.
 origin: The rule for ox against ox is nearly word for word that of Eshnunna. Such an exact match in an unusual case is among the best evidence of a shared legal tradition.
 sources: []
 literature: []
 related:
-- '15.4.1'
+- 15.4.1

@@ -4,6 +4,9 @@ language: Akkadian
 start: -1646
 end: -1640
 when: c. 1646 BC
+evidence:
+  kind: copy
+  source: wp-jubilee
 disputed: false
 place:
   name: Babylon

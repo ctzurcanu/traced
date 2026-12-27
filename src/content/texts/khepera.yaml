@@ -1,0 +1,20 @@
+title: Book of Overthrowing Apep, creation account
+tradition: Egyptian
+language: Egyptian
+start: -311
+end: -311
+when: papyrus of 311 BC; the account is older, date unknown
+evidence:
+  kind: copy
+  source: ed-legends
+disputed: false
+place:
+  name: Thebes
+  lat: 25.72
+  lon: 32.61
+  note: home of the priest who owned the papyrus
+about: The god tells how he came into being alone in the water and made everything.
+edition:
+  label: E. A. W. Budge, Legends of the Gods (1912), Project Gutenberg
+  url: https://github.com/GITenberg/Legends-of-the-Gods-The-Egyptian-Texts-edited-with-Translations_9411
+  reproduced: true

@@ -1,4 +1,34 @@
-number: '15.4.3'
+number: 15.4.3
 title: Refuge for the killer
 status: draft
 summary: One who killed without intent is safe in a holy place or an appointed town.
+variants:
+- text: draco
+  where: law on homicide
+  says: Killing with intent and without intent are judged differently.
+  tie: shared
+  sure: medium
+  sources:
+  - id: wp-draco
+    backs: telling
+    says: The law told intentional from unintentional homicide.
+- text: oresteia
+  where: Eumenides
+  says: A killer holds on to the statue of a goddess until a court has judged him.
+  tie: similar
+  sure: high
+  excerpt: Whereof one potent proof I have to tell. Lo, the law stands–The slayer shall not plead, Till by the hand of him who cleanses blood A suckling creature's blood besprinkle him.
+  excerptFrom: ed-aeschylus
+  sources:
+  - id: wp-oresteia
+    backs: telling
+    says: Orestes flees to Athens and is tried and acquitted there.
+- text: plato
+  where: Laws 865a–869e
+  says: One who kills without intent is purified and must stay away for a time.
+  tie: similar
+  sure: high
+  sources:
+  - id: vridar-homicide
+    backs: tie
+    says: The page compares this exile with Exodus 21:13.

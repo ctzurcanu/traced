@@ -26,6 +26,9 @@ variants:
   - id: wp-eden
     backs: telling
     says: 'Dilmun: “a paradisaical abode of the immortals, where sickness and death were unknown”.'
+  excerpt: The lion did not slay, the wolf was not carrying off lambs
+  excerptBy: ETCSL
+  excerptFrom: etcsl-111
 - text: works-days
   where: 109–126
   says: The golden race lived without toil or grief.
@@ -35,6 +38,15 @@ variants:
   - id: wp-works-days
     backs: telling
     says: In the Golden Age the earth gave its fruit unprompted.
+  excerpt: … the fruitful earth unforced bare them fruit abundantly and without stint. They dwelt in ease and peace upon their lands with many good things, rich in flocks and loved by the blessed gods.
+  excerptFrom: ed-hesiod
+- text: plato
+  where: Statesman 271d–e
+  says: Under Cronos there was no savage beast and no war.
+  tie: similar
+  sure: medium
+  excerpt: … neither was there any violence, or devouring of one another, or war or quarrel among them
+  excerptFrom: ed-statesman
 origin: In Sumer and Greece it is how the world was; in Isaiah it is how it will be.
 sources: []
 literature: []

@@ -19,7 +19,6 @@ variants:
   says: A temple tower whose name means “house, foundation of heaven and earth”.
   tie: shared
   sure: medium
-  sources: []
 - text: gudea
   where: cylinder A
   says: A ruler sleeps, a god appears whose head reaches heaven, and a temple is founded.
@@ -29,6 +28,9 @@ variants:
   - id: wp-gudea
     backs: telling
     says: Gudea dreams of a giant winged man who orders him to build a temple.
+  excerpt: The house is a great mountain reaching up to the skies.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-217
 origin: The picture fits Mesopotamian temple towers and their stairs. The story explains why Bethel was a holy place.
 sources: []
 literature: []

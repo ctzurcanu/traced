@@ -15,14 +15,19 @@ variants:
   says: After six days and seven nights with Enkidu, the woman tells him he is like a god and shares her clothing with him.
   tie: shared
   sure: medium
-  excerpt: |-
-    She stripped off a garment,
+  excerpt: 'She stripped off a garment,
+
     Clothed him with one.
+
     Another garment
+
     She kept on herself.
+
     …
+
     He put on a garment,
-    He was like a man.
+
+    He was like a man.'
   sources:
   - id: vdtoorn
     backs: tie
@@ -30,11 +35,18 @@ variants:
   - id: wp-gilgamesh
     backs: tie
     says: Scholars compare Enkidu and Shamhat with Adam and Eve.
+- text: plato
+  where: Protagoras 321c
+  says: Every animal has fur or hooves; man alone is naked and has to be given help.
+  tie: similar
+  sure: medium
+  excerpt: … he found that the other animals were suitably furnished, but that man alone was naked and shoeless, and had neither bed nor arms of defence.
+  excerptFrom: ed-protagoras
 origin: The sequence of woman, knowledge, “like a god” and clothing is close. Whether Genesis knew the epic is debated.
 literature:
 - bailey
 - george
 related:
-- '2.4.1'
-- '3.2.1'
+- 2.4.1
+- 3.2.1
 motifs: []

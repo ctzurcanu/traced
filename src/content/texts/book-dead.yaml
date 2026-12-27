@@ -2,8 +2,11 @@ title: Book of the Dead
 tradition: Egyptian
 language: Egyptian
 start: -1550
-end: -50
-when: from c. 1550 BC on
+end: -1450
+when: oldest copies from c. 1550 BC on
+evidence:
+  kind: copy
+  source: wp-book-dead
 disputed: false
 place:
   name: Thebes
@@ -12,6 +15,6 @@ place:
   note: centre of the tradition
 about: Spells for the dead, with the weighing of the heart and the denial of sins.
 edition:
-  label: Wikipedia, “Book of the Dead”
-  url: https://en.wikipedia.org/wiki/Book_of_the_Dead
-  reproduced: false
+  label: E. A. W. Budge, The Literature of the Ancient Egyptians (1914), Project Gutenberg
+  url: https://github.com/GITenberg/The-Literature-of-the-Ancient-Egyptians_15932
+  reproduced: true

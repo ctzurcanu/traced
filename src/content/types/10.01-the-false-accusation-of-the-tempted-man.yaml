@@ -26,6 +26,8 @@ variants:
   - id: wp-two-brothers
     backs: tie
     says: The story of Joseph and Potiphar’s wife has the same pattern.
+  excerpt: Come, stay with me, and it shall be well for thee, and I will make for thee beautiful garments." Then the youth became like a panther of the south with fury at the evil speech which she had made to him
+  excerptFrom: ed-petrie-2
 - text: iliad
   where: 6.155–195
   says: The wife of Proetus accuses Bellerophon, who is sent away to be killed.
@@ -35,6 +37,8 @@ variants:
   - id: wp-bellerophon
     backs: tie
     says: The plot is compared with Joseph and Potiphar’s wife.
+  excerpt: … kill Bellerophon or die, for he would have had converse with me against my will.'
+  excerptFrom: ed-iliad
 origin: The Egyptian tale is older and set in the same country as the Joseph story, so it is often named as its model; the motif is also common in folktales.
 sources: []
 literature: []

@@ -1,0 +1,20 @@
+title: Hittite instructions for temple officials
+tradition: Hittite
+language: Hittite
+start: -1450
+end: -1350
+when: c. 1450–1350 BC
+evidence:
+  kind: copy
+  source: intertextual-hittite
+disputed: false
+place:
+  name: Hattusa
+  lat: 40.02
+  lon: 34.62
+  note: the archives of the Hittite capital
+about: Rules for priests, guards and cooks of the gods, with death for offenders.
+edition:
+  label: Instructions for Temple Officials and Leviticus 10, intertextual.bible
+  url: https://intertextual.bible/p/5383
+  reproduced: false

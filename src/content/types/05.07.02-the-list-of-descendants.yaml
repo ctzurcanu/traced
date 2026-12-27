@@ -1,5 +1,24 @@
-number: '5.7.2'
+number: 5.7.2
 title: The list of descendants
 status: draft
 ref: Genesis 25:12-18
 summary: Tribes and peoples are written down as the sons of one father.
+variants:
+- text: catalogue-women
+  where: whole poem
+  says: Peoples and tribes are named after the sons of common ancestors.
+  tie: shared
+  sure: high
+  sources:
+  - id: wp-catalogue
+    backs: telling
+    says: The poem is built on the genealogies of the Greek peoples.
+- text: assyrian-king-list
+  where: kings who were ancestors
+  says: Names of fathers and sons stand one after another back to men who lived in tents.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-assyrian-king-list
+    backs: telling
+    says: The list opens with kings who lived in tents and kings who were ancestors.

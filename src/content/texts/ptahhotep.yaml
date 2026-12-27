@@ -4,6 +4,9 @@ language: Egyptian
 start: -1990
 end: -1800
 when: probably Middle Kingdom, set c. 2400 BC
+evidence:
+  kind: copy
+  source: wp-ptahhotep
 disputed: true
 place:
   name: Memphis
@@ -12,6 +15,9 @@ place:
   note: setting of the work
 about: An old vizier teaches his son.
 edition:
-  label: Wikipedia, “The Maxims of Ptahhotep”
-  url: https://en.wikipedia.org/wiki/The_Maxims_of_Ptahhotep
-  reproduced: false
+  label: The Instruction of Ptah-hotep, translated by B. G. Gunn (1906), Project Gutenberg
+  url: https://github.com/GITenberg/The-Instruction-of-Ptah-Hotep-and-the-Instruction-of-Ke-GemniThe-Oldest-Books-in-the-World_30508
+  reproduced: true
+oldest:
+  when: Prisse Papyrus, 12th Dynasty
+  place: Thebes

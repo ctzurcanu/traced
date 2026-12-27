@@ -3,3 +3,24 @@ title: The servant who suffers for others
 status: draft
 ref: Isaiah 52:13-53:12
 summary: One chosen man bears the pain and the guilt of many.
+variants:
+- text: substitute-king
+  where: the whole rite
+  says: One man takes the king’s place and the evil meant for him, and dies.
+  tie: similar
+  sure: medium
+  sources:
+  - id: wp-substitute-king
+    backs: telling
+    says: The substitute is put to death and the king returns; the page does not mention Isaiah.
+- text: plato
+  where: Republic 361e–362a
+  says: The just man is taken for unjust, whipped, bound and killed.
+  tie: similar
+  sure: medium
+  excerpt: … the just man who is thought unjust will be scourged, racked, bound–will have his eyes burnt out; and, at last, after suffering every kind of evil, he will be impaled
+  excerptFrom: ed-republic
+  sources:
+  - id: antigone-just
+    backs: tie
+    says: The article finds clear echoes of this passage in Wisdom 2, joined with Isaiah.

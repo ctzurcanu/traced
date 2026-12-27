@@ -4,6 +4,10 @@ language: Greek
 start: -600
 end: -480
 when: 6th or early 5th century BC
+evidence:
+  kind: mention
+  source: wp-theognis
+  note: Plato cites his verses in the Meno, and Isocrates and Aristotle speak of him. The oldest manuscript is of the early 10th century AD.
 disputed: true
 place:
   name: Megara
@@ -15,3 +19,5 @@ edition:
   label: J. Corley, Ben Sira’s Teaching on Friendship (2002, open-access edition 2020)
   url: https://mural.maynoothuniversity.ie/14430/1/Corley.pdf
   reproduced: false
+oldest:
+  when: oldest manuscript 10th century AD

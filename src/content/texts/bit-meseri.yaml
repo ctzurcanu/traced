@@ -4,6 +4,8 @@ language: Akkadian and Sumerian
 start: -750
 end: -600
 when: copies 8th–7th century BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Nineveh

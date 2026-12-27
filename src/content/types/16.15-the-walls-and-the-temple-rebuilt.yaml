@@ -3,3 +3,13 @@ title: The walls and the temple rebuilt
 status: draft
 ref: Nehemiah 4:1-23
 summary: Against mockers and enemies, a returned people builds up its city again.
+variants:
+- text: esarhaddon-babylon
+  where: whole text
+  says: A ruined city and its temple are rebuilt when the god’s anger is over.
+  tie: similar
+  sure: high
+  sources:
+  - id: rinap-esarhaddon
+    backs: telling
+    says: Marduk orders Babylon to be settled again.

@@ -3,7 +3,10 @@ tradition: Egyptian
 language: Egyptian
 start: -1960
 end: -1800
-when: shortly after 1960 BC; oldest copy c. 1800 BC
+when: shortly after 1960 BC
+evidence:
+  kind: copy
+  source: wp-sinuhe
 disputed: false
 place:
   name: Lisht
@@ -12,6 +15,9 @@ place:
   note: the capital of the time; the place of writing is not known
 about: An official flees Egypt, lives among the chiefs of Syria, and comes home.
 edition:
-  label: Wikipedia, “Story of Sinuhe”
-  url: https://en.wikipedia.org/wiki/Story_of_Sinuhe
-  reproduced: false
+  label: Egyptian Tales, first series, edited by W. M. F. Petrie (1895), Project Gutenberg
+  url: https://github.com/GITenberg/Egyptian-Tales-Translated-from-the-Papyri--13-First-series-IVth-to-XIIth-dynasty_7386
+  reproduced: true
+oldest:
+  when: oldest copy c. 1800 BC
+  place: Lisht

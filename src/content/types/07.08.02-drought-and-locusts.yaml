@@ -1,5 +1,11 @@
-number: '7.8.2'
+number: 7.8.2
 title: Drought and locusts
 status: draft
 ref: Joel 1:1-7
 summary: The land dries up or is eaten bare, and the people fast and cry out.
+variants:
+- text: atrahasis
+  where: tablet II
+  says: The gods hold back rain and food until the people starve.
+  tie: similar
+  sure: high

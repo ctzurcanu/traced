@@ -1,0 +1,20 @@
+title: Prometheus Bound (Aeschylus)
+tradition: Greek
+language: Greek
+start: -479
+end: -424
+when: between 479 and 424 BC
+evidence:
+  kind: mention
+  source: wp-prometheus
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where it was performed
+about: Prometheus lists the arts he gave to humans. Scholars disagree on whether Aeschylus wrote it.
+edition:
+  label: Aeschylus, Prometheus Bound, translated by T. A. Buckley, Project Gutenberg
+  url: https://github.com/GITenberg/Aeschylus-Prometheus-Bound-and-the-Seven-Against-Thebes_27458
+  reproduced: true

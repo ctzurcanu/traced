@@ -1,5 +1,11 @@
-number: '16.2.2'
+number: 16.2.2
 title: The first of everything belongs to the god
 status: draft
 ref: Exodus 13:1-16
 summary: First-born, first fruits and a tenth go to the god and his priests.
+variants:
+- text: herodotus
+  where: '1.89'
+  says: A tenth of the spoil must be given to the god.
+  tie: similar
+  sure: medium

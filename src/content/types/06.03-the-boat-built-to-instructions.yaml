@@ -25,17 +25,31 @@ variants:
   says: A cube-shaped ship with decks, sealed with bitumen and pitch.
   tie: shared
   sure: high
-  excerpt: |-
-    The ship which thou shalt build,
+  excerpt: 'The ship which thou shalt build,
+
     The dimensions thereof shall be measured,
+
     The breadth and the length thereof shall be the same.
+
     …
+
     Six sar of bitumen I poured over the inside wall,
-    Three sar of pitch I poured into the inside.
+
+    Three sar of pitch I poured into the inside.'
   sources:
   - id: wp-gilgamesh-flood
     backs: telling
     says: The walls are 120 cubits.
+- text: berossus
+  where: in Alexander Polyhistor
+  says: A vessel five stadia long and two wide.
+  tie: shared
+  sure: high
+  excerpt: He then obeyed the divine admonition; and built a vessel 5 stadia in length, and 2 in breadth.
+  sources:
+  - id: livius-flood
+    backs: tie
+    says: Xisuthrus too is told to build a boat.
 origin: 'The Hebrew word for pitch here, kofer, matches Akkadian kupru and is used for pitch only in this passage: a good sign of a Mesopotamian background.'
 literature:
 - finkel

@@ -1,0 +1,20 @@
+title: Dialogue between a Man and his God
+tradition: Babylonian
+language: Akkadian
+start: -1650
+end: -1600
+when: tablet of c. 1650–1600 BC
+evidence:
+  kind: copy
+  source: ib-dialogue-between-a-man-and-his-god
+disputed: false
+place:
+  name: Babylonia
+  lat: 32.54
+  lon: 44.42
+  note: find-spot unknown; the tablet is in the Louvre
+about: A sufferer who does not know his sin speaks to his god, who answers and restores him.
+edition:
+  label: intertextual.bible, after W. G. Lambert (1987)
+  url: https://intertextual.bible/read/dialogue-between-a-man-and-his-god
+  reproduced: false

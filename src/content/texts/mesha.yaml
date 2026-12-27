@@ -4,6 +4,9 @@ language: Moabite
 start: -840
 end: -810
 when: c. 840 BC
+evidence:
+  kind: copy
+  source: wp-mesha
 disputed: false
 place:
   name: Dibon

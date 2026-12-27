@@ -4,6 +4,9 @@ language: Egyptian
 start: -1200
 end: -1190
 when: c. 1197 BC
+evidence:
+  kind: copy
+  source: wp-two-brothers
 disputed: false
 place:
   name: Memphis
@@ -12,6 +15,6 @@ place:
   note: home of the scribe’s circle is uncertain
 about: Bata is falsely accused by his brother’s wife.
 edition:
-  label: Wikipedia, “Tale of Two Brothers”
-  url: https://en.wikipedia.org/wiki/Tale_of_Two_Brothers
-  reproduced: false
+  label: Egyptian Tales, second series, edited by W. M. F. Petrie (1895), Project Gutenberg
+  url: https://github.com/GITenberg/Egyptian-Tales-Translated-from-the-Papyri--13-Second-series-XVIIIth-to-XIXth-dynasty_7413
+  reproduced: true

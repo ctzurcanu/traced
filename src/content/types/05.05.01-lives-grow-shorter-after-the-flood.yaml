@@ -1,4 +1,4 @@
-number: '5.5.1'
+number: 5.5.1
 title: Lives grow shorter after the flood
 status: draft
 ref: Genesis 11:10-26
@@ -19,6 +19,9 @@ variants:
   - id: wp-king-list
     backs: telling
     says: The reigns before the flood are the longest.
+  excerpt: After the flood had swept over … In Kic, Jucur became king; he ruled for 1200 years.
+  excerptBy: ETCSL
+  excerptFrom: etcsl-211
 origin: The two-part list, divided by the flood and with falling numbers, is the same in both.
 literature:
 - hallo

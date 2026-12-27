@@ -1,0 +1,20 @@
+title: Ark tablet
+tradition: Babylonian
+language: Akkadian
+start: -1900
+end: -1700
+when: 1900–1700 BC
+evidence:
+  kind: copy
+  source: bar-ark
+disputed: false
+place:
+  name: Babylonia
+  lat: 32.54
+  lon: 44.42
+  note: find place not known
+about: Instructions for a round boat to survive the flood.
+edition:
+  label: Biblical Archaeology Society, on the reading by I. Finkel
+  url: https://www.biblicalarchaeology.org/daily/news/the-animals-went-in-two-by-two-according-to-babylonian-ark-tablet/
+  reproduced: false

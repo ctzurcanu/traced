@@ -4,6 +4,8 @@ language: Ugaritic
 start: -1350
 end: -1200
 when: tablets c. 1350–1200 BC
+evidence:
+  kind: copy
 disputed: false
 place:
   name: Ugarit

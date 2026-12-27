@@ -1,0 +1,21 @@
+title: Aristotle
+tradition: Greek
+language: Greek
+start: -367
+end: -322
+when: c. 367–322 BC
+evidence:
+  kind: mention
+  source: antigone-aristotle
+  note: 'Aristotle died in 322 BC. His books are counted as older because the Library of Alexandria, where the Septuagint was made, is said to have had them: Athenaeus tells that Ptolemy II bought Aristotle’s library from Neleus. The sources disagree: Strabo and Plutarch tell that Aristotle’s own writings stayed hidden and came to Rome in the 1st century BC, and which works stood in Alexandria is not known.'
+disputed: false
+place:
+  name: Athens
+  lat: 37.98
+  lon: 23.73
+  note: where he studied and taught
+about: Treatises on nature, animals, conduct, politics and the first causes.
+edition:
+  label: Aristotle, Ethics, translated by D. P. Chase (1847), Project Gutenberg
+  url: https://github.com/GITenberg/The-Ethics-of-Aristotle_8438
+  reproduced: true

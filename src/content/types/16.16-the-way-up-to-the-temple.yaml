@@ -3,3 +3,11 @@ title: The way up to the temple
 status: draft
 ref: Psalms 122:1-9
 summary: Pilgrims long for the holy city, climb to it singing, and ask who may enter.
+variants:
+- text: book-dead
+  where: spell 125
+  says: At the door of the holy hall a person declares what evil he has not done.
+  tie: similar
+  sure: medium
+  excerpt: I have not committed murder. I have not ordered any man to commit murder for me. I have inflicted pain on no man. I have not robbed the temples of their offerings.
+  excerptFrom: ed-budge

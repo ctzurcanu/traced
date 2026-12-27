@@ -34,6 +34,18 @@ variants:
   - id: wp-theodicy
     backs: telling
     says: A dialogue between two friends.
+- text: aristotle
+  where: Nicomachean Ethics 8.1–3
+  says: Friends are the refuge in misfortune, and must first have eaten salt together.
+  tie: similar
+  sure: high
+  excerpt: And in poverty and in other misfortunes men think friends are the only refuge. … men cannot know each other till they have ‘eaten salt together’
+  excerptBy: W. D. Ross
+  excerptFrom: mit-ethics8
+  sources:
+  - id: mit-ethics8
+    backs: telling
+    says: The chapter on friendship.
 origin: 'The closest texts are Greek: the poems under the name of Theognis have much the same advice. Whether Ben Sira read them is debated.'
 sources: []
 literature: []

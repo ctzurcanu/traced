@@ -4,6 +4,9 @@ language: Akkadian
 start: -700
 end: -630
 when: copies of the 7th century BC; the king lived c. 2300 BC
+evidence:
+  kind: copy
+  source: wp-sargon
 disputed: true
 place:
   name: Nineveh
@@ -12,6 +15,6 @@ place:
   note: royal library
 about: The king of Akkad tells how he was found in a basket on the river.
 edition:
-  label: Wikipedia, “Sargon of Akkad”
-  url: https://en.wikipedia.org/wiki/Sargon_of_Akkad
-  reproduced: false
+  label: D. A. Mackenzie, Myths of Babylonia and Assyria (1915), Project Gutenberg
+  url: https://github.com/GITenberg/Myths-of-Babylonia-and-Assyria_16653
+  reproduced: true

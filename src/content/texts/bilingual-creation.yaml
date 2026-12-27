@@ -4,6 +4,8 @@ language: Sumerian and Akkadian
 start: -700
 end: -500
 when: copy c. 6th century BC; the text is older, date unknown
+evidence:
+  kind: copy
 disputed: true
 place:
   name: Sippar

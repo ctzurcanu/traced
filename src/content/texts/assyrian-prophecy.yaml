@@ -4,6 +4,9 @@ language: Akkadian
 start: -681
 end: -650
 when: 7th century BC
+evidence:
+  kind: copy
+  source: nissinen
 disputed: false
 place:
   name: Nineveh
